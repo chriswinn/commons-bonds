@@ -4,7 +4,11 @@
 been changed. Written in answer to the author's response to the formula domain audit
 (`formula-domain-audit_technical-appendix_2026-11-28_v1.0.0.html`).
 
-## The author's rule (2026-11-28, his words in substance)
+> **Correction, 2026-11-28 (same day).** The author said his words below were a reaction to the audit, not a rule,
+> and that a session should not turn one into the other. This file is one possible end point, written too quickly.
+> It cuts more than a careful sorting of the numbers may require. Read it only after the sorting list exists.
+
+## The author's reaction (2026-11-28; recorded here as a rule in error)
 
 1. No unsourced number is ever an option, unless it sits inside a clearly labelled thought experiment.
 2. Where the audit found an indefensible position or a formula that returns nonsense, the answer is to change
