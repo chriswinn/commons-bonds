@@ -53,3 +53,8 @@ its place, with alternative wording offered.
   stand, and he recalls the intended meaning as "distance makes extraction and severed cost easier to mask,"
   not a numerical scaling; to be discussed after the first is settled. Also to be walked through step by step,
   as more than prose: §11.9's "IPCC: >$1,000/ton" and §15.1.7's "cannot be re-engineered at any finite cost."
+- **2026-11-28, after the formula domain audit (a standing rule, his words in substance):** an unsourced number is
+  never an option unless it sits inside a clearly labelled thought experiment; where a position is indefensible or
+  a formula returns nonsense, the framework is changed until it is defensible and useful, however much that
+  changes. The audit's options that kept a number of the framework's own making are withdrawn. Proposal in answer
+  (not ratified): `tools/audits/framework-reduction-proposal_2026-11-28_PROPOSED.md`.
