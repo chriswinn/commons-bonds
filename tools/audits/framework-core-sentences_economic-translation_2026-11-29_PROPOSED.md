@@ -386,3 +386,104 @@ sold now. Sentence 1's subtraction is therefore established practice at that lev
 by payer and by case, in both directions, with the consent test and the no-offset rule.** This is a narrower
 claim than section 2 made and a safer one. It rests on a search of a few literatures in one session; "not
 found here" is not "does not exist," and "who else does this?" is the right question to put to an economist.
+
+## 11. Referee test of the eight sentences and the ninth (2026-11-29; report only, nothing ruled)
+
+Run on the Revision 2 wording with the author's two rulings (the date wording; "the taker"). Four parts: do the
+sentences contradict each other; where does each break at its edges; the economist's standard objections; the
+author's own two-path test. An independent critic read is in section 12.
+
+### Verdict in one table
+
+| # | Verdict | Why |
+|---|---|---|
+| 1 | Wording fix | Consent appears here and again in 2 (finding R1); "falls on" needs "caused by" (R7); no-unit cases (R9) |
+| 2 | **Needs a ruling** | Consent given by a government on a community's behalf (R4); "covered" should be "covered to the extent that" |
+| 3 | **Needs a ruling** | Money not earmarked to any cost, such as a severance tax into a general budget (R3) |
+| 4 | Holds | One addition: old payments and old harm must be carried to the reading date by the same method (R8) |
+| 5 | Wording fix | Must say in the sentence that anything beyond the rent is open, or it reads as "saving the rent settles the future" (R5) |
+| 6 | Wording fix | As written it flags everything plentiful, sunlight included; needs its limit (R10) |
+| 7 | Holds, one open word | "Too large to bear" for whom (R11) |
+| 8 | **Needs a ruling** | Who is the taker when the cost arises downstream, as carbon does at the burner (R2); taker gone (R6) |
+| 9 | Holds as revised | First clause to be checked case by case at the sorting list |
+
+### The findings, largest first
+
+**R2. Who is the taker for carbon? (Needs a ruling; the largest finding.)** The coal is taken by the miner. The
+atmosphere's capacity is taken by whoever burns it. The World Bank charges combustion carbon to the country
+where the fuel is burned (Hamilton and Clemens); the IMF charges it where the fuel is used. The framework
+charges it to the extractor: Norway's $70 a barrel is carbon from oil burned mostly abroad, which on the World
+Bank's books belongs to the importers. By the framework's own first sentence there are two commons and two
+takers here. Options: (a) the taker answers for the cost of its unit through the unit's whole life, and the
+price carries it downstream (collection at the source; defensible, and it must be said to be a choice that
+differs from the World Bank's and the IMF's); (b) each taker answers for its own commons, so combustion carbon
+moves to the burner's ledger and leaves the Norway and McDowell headlines; (c) the ledger reports the cost
+once and names every party along the chain without assigning shares. Whichever is chosen, one cost may appear
+on one ledger only. Recommendation: (a), stated as a choice, with the reason that the extractor is the one
+point at which every later cost of the unit can be reserved for.
+
+**R3. Money that was paid but not set against any named cost. (Needs a ruling.)** Read strictly, sentence 3
+gives no credit for a severance tax that goes into a general budget, a royalty, or ordinary taxes, because
+none was set against a named cost. A referee will say the framework has defined most payments away. The
+appendix's own Definition 1.7 lists a severance tax as an instrument without saying against what. Options: (a)
+strict: such money counts against nothing; (b) report it on its own line, "paid, not set against any cost,"
+so the reader sees it and it is neither credited nor hidden; (c) let it count against costs borne by the same
+community that received it. Recommendation: (b). It keeps the rule and answers the objection.
+
+**R4. Consent on someone else's behalf. (Needs a ruling.)** A county commission approves the mine; a parliament
+decides to drill. Sentence 2 speaks of "the person bearing it." Does a government's yes count as the
+community's? The appendix's Ostrom line (those who share the resource's fate and help make its rules) points
+to an answer: it counts as far as the people bearing the cost had a real hand in the decision and could see
+the cost. This is the coercion question in another form and is already with Darity.
+
+**R1. Consent is used twice.** Sentence 1 removes agreed costs from the cost side; sentence 2 counts agreement
+as coverage. The arithmetic is the same and the logic is doubled. Fix: sentence 1 counts every cost the taking
+causes; sentence 2 alone says what covers it.
+
+**R5. Sentence 5 can be read as closing the question it means to leave open.** Add the clause: whether the
+loss is larger than the rent, where nothing can replace what was taken, is open.
+
+**R6. The taker no longer exists.** Sentence 8 says the uncovered amount "is owed." Owed by whom, when the
+company is bankrupt? The ledger can report "unpaid; taker gone." Whether the debt passes to a successor, to
+those who inherited the gain, or to the state is a restitution question and belongs with Darity and Mullen's
+treatment. Fix for now: sentence 8 says "owed by the taker," and the appendix names this as open.
+
+**R7. Cause.** "The cost that falls on" should be "the cost the taking causes." A county's decline has several
+causes; the ledger can enter only what a source attributes to the taking.
+
+**R8. Old money and old harm.** A fund holds investment returns; harm done in 1960 is valued today. Payments
+and costs must be brought to the reading date by the same method, or the comparison is not like for like. How
+is one of the open questions; that it must be the same on both sides belongs in sentence 4's section.
+
+**R9. No natural unit.** One event (Deepwater) has no per-unit reading. Add "or in total where there is no
+unit, and each case says which."
+
+**R10. Sentence 6 has no stopping rule.** Imagining scarcity turns up a cost for anything. The limit is in the
+gates: a cost counts only if one party's use leaves less, or worse, for someone else. Asteroid iron shows the
+test saying no. Put the limit in the sentence.
+
+**R11. "Too large to bear" for whom?** The literature asks the same (Seidl and Tisdell). Left undefined it is a
+judgment for whoever decides; the framework's premise suggests the bearers must be among them.
+
+**R12. A line can be overpaid.** Norway's rent is covered and somewhat more. By sentence 3 the surplus cannot
+cover another line. The severed cost on a line stops at zero.
+
+**R13. The economist's five questions, rerun.** Counted twice: settled by sentence 5; one new risk, the same
+carbon on two ledgers (R2). Transfers: sound. Benefits: the scope note covers it; jobs and wages to the same
+community are not set against its costs, which is the no-offset rule applied and should be said. Cause: R7.
+Nearest method: sections 4 and 10.
+
+**R14. The author's two-path test.** Path 1 (who takes the value, who bears the cost) is carried by sentences
+1 to 3. Path 2 (distance as the shield) is **not named in any of the eight.** The appendix says cost severance
+requires distance between the gain and the cost: of place, of time, of standing, of knowledge. Sentence 2
+carries it by implication (cannot see; not at the table). For the author: should distance be named, as its
+own sentence or inside sentence 2? Recommendation: one clause in sentence 2.
+
+### Norway's carbon tax, verified
+
+Norway has taxed CO2 from petroleum operations on its continental shelf since 1991; the 2025 rate is given as
+NOK 944 per tonne of CO2, and the sector is also in the European emissions market (Norwegian Offshore
+Directorate / norskpetroleum.no, as returned by search; the pages were not opened). It covers burning and
+releases during production. It does not cover the burning of the exported oil. On the ledger it is its own
+line: money set against production carbon, by the taker. It does not touch the $70 line, and under R2 it
+sharpens the question of whose line the $70 is.
