@@ -353,3 +353,36 @@ to the sorting list.
 **A caution on the ninth sentence.** "Most of what was paid came afterwards and not from the taker" is the
 McDowell finding and fits Libby in part. It does not fit Deepwater, where the appendix has the taker paying
 most of what was paid. The sentence must not claim it of every case.
+
+## 10. A nearer relative than genuine savings: the IMF's fuel-subsidy accounts (found 2026-11-29)
+
+**Source:** Black, Liu, Parry and Vernon, "IMF Fossil Fuel Subsidies Data: 2023 Update," IMF Working Paper
+23/169. Read through a fetch of the IMF's own text: the first two-thirds verbatim, the rest as a machine summary.
+The quotations below are from the verbatim part. The session has not read the PDF directly; read it before citing.
+
+**What it does.** For each fuel, sector and country: "Economically efficient price ... = [unit supply cost +
+unit environmental cost] × [1 + general consumption tax rate]," and "Total (explicit + implicit) subsidy =
+[sectoral efficient fuel price − fuel user price] × [sectoral fuel consumption]." Environmental cost is
+climate damage (a carbon value of $60 per tonne of CO2 in 2020, rising $1.50 a year; $185 as an alternative),
+local air pollution, and road costs. Taxes already charged narrow the gap, because they are in the user price.
+Total for 2022: $7 trillion, 82 percent of it the "implicit" part, which is undercharging for environmental cost.
+
+**What this means for the report.** Section 1 said of sentence 1 that no standard method subtracts what was
+paid from the cost per unit. That was too strong. The IMF does it per unit of fuel, by country, for fuel being
+sold now. Sentence 1's subtraction is therefore established practice at that level, and should be credited.
+
+**What the IMF accounts do not do** (each "not found" in the text read):
+
+| The IMF accounts | The framework |
+|---|---|
+| A country, a fuel, a year | A case and a named taker |
+| Any tax on the fuel counts against any cost, including general sales tax | Money counts only against the cost it was set against (sentence 3) |
+| No record of who paid, or of where the tax money went | Payer split; reserve held for those who bear the cost (3, 8) |
+| Fuel being sold now | Also harm already done, against repair actually paid (4, 8) |
+| Price is the only route to coverage | Also the bearer's informed and free agreement (2) |
+| Fuels | Any commons, including a person's own years (1) |
+
+**Revised statement of what is the framework's own:** not the per-unit gap itself, but the gap kept **by cost,
+by payer and by case, in both directions, with the consent test and the no-offset rule.** This is a narrower
+claim than section 2 made and a safer one. It rests on a search of a few literatures in one session; "not
+found here" is not "does not exist," and "who else does this?" is the right question to put to an economist.
