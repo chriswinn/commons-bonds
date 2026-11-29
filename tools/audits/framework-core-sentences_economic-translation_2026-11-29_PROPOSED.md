@@ -487,3 +487,109 @@ Directorate / norskpetroleum.no, as returned by search; the pages were not opene
 releases during production. It does not cover the burning of the exported oil. On the ledger it is its own
 line: money set against production carbon, by the taker. It does not touch the $70 line, and under R2 it
 sharpens the question of whose line the $70 is.
+
+## 12. Independent critic read (2026-11-29), and what it adds to section 11
+
+One independent read was run by a separate agent given only the sentences, the premise, the scope note and
+the list of cases, with the brief of a hostile but fair resource economist. It did not see sections 1 to 11.
+Run once. Its literature remarks were from memory and are not relied on here.
+
+**Where the two reads agree:** who is charged for combustion carbon (R2); unearmarked money (R3); consent by a
+government (R4); consent used twice (R1); taker gone or taker also bearer (R6); "too large to bear" for whom
+(R11); overpaid lines (R12); cause and counterfactual (R7); old money against present-value cost (R8).
+
+**What the critic found that section 11 missed:**
+
+- **K1. A shortfall by construction (the critic's lead objection).** A ledger that counts costs gross, allows
+  no offsets and no consent for the absent will show a shortfall for almost any activity. So "the cost was
+  larger than what was paid in every case" is not evidence of anything. Also: "owed" (8) and "keep the option"
+  (7) are prescriptions, and the scope note says the framework gives no verdict. *Session's view:* correct.
+  The ledger is a measure of liability, not of welfare, and should say so. The evidence is not that a gap
+  exists but its size, who paid and when. The ninth sentence should lead with that. The scope note should say
+  the framework does not weigh benefits; it does say that an uncovered cost is owed.
+- **K2. Two balances, not one.** Sentences 2, 3 and 8 collide: public repair "covers" the cost (2), the taker's
+  debt is not reduced (3), and restitution goes "to whoever bore the cost" (8), who would then be paid twice.
+  Fix: each cost carries two balances, the harm still unrepaired and the taker's debt still unpaid. Public
+  repair lowers the first only. What the taker still owes is owed to those still bearing harm and to whoever
+  paid in its place. (Definition 1.12 already half says this.)
+- **K3. Sentence 5 fails outside owned, priced resources.** On an open-access reef the rent has been competed
+  away and the measure reads zero where the loss is largest. A worker's hour has no owner's rent. Rent also
+  moves with cartels. Hamilton and Clemens say the same of fish stocks ("near-zero rental values resulting
+  from overfishing"). *Session's view:* correct; section 11 rated this a wording fix and that was too light.
+  The sentence holds only where what is taken has an owner and a price.
+- **K4. A carbon tax paid by the burner.** If the burner pays a full carbon price, sentence 3 as written still
+  leaves the taker's debt untouched, which is absurd. Fix, with R2: money paid against a cost by anyone along
+  the unit's chain counts against that cost; "someone other than the taker" should read "the public, or those
+  who bear the harm."
+- **K5. Expected against realised cost.** A taker who reserved the full expected cost of a blowout shows a
+  shortfall if the blowout happens and a surplus if it does not. A per-unit reserve sized to expected cost
+  does not cover a catastrophe; that is why assurance bonds are sized to the worst case. Open; affects the
+  sizing rule in sentence 8.
+- **K6. Undefined words that carry weight:** commons (used of a privately owned seam, the atmosphere and a
+  worker's own hour); "set against" (a bond, a book entry, insurance, a statute?); "owed" (in law or in
+  morals?); cost (the premise implies the price the bearer would accept, which standard figures do not use).
+- **K7. Sentence 6 gives no number** and the critic would move it out of the core. *Session's view:* disagree
+  in part. It is a method of discovery and the author's stated epistemic core; it stays, with its stopping
+  rule (R10), described as a method.
+- **K8. The finding contradicts itself:** "in every case the cost was larger" and "the ledger can come back
+  clean: Norway." Fix: Norway's rent line is clean; its carbon line is not.
+
+### Revised verdicts
+
+| # | After both reads |
+|---|---|
+| 1 | Wording fix |
+| 2 | Wording fix, plus one question left open and named (consent by a government) |
+| 3 | **Needs rulings:** unearmarked money (R3); two balances (K2) |
+| 4 | Holds |
+| 5 | **Narrow it** to owned, priced resources (K3) |
+| 6 | Stays as a method, with its stopping rule |
+| 7 | Holds |
+| 8 | **Needs rulings:** the taker for downstream cost (R2); owed to whom (K2); catastrophe (K5, left open) |
+| 9 | Rewrite to lead with who paid and when (K1, K8) |
+
+### Revision 3: the set with the session's recommendations written in (PROPOSED; for yes, no or rewording)
+
+*Premise.* The claim to be free of a cost one did not agree to lies with the person who would bear it.
+*Scope.* The ledger measures what is owed and unpaid. It does not weigh benefits, and it does not say whether
+a taking was worth it.
+
+1. For every unit taken (a ton, a barrel, an hour, a year of a life), or for the whole where there is no
+   unit, set every cost the taking causes beside what has been paid or set aside toward that cost. The
+   difference is the severed cost. A cost that is known but has no sourced figure is named and left open, not
+   entered as zero.
+2. A cost is covered only as far as money was set against it, or the person bearing it could see it and was
+   free to refuse it. Distance is what prevents both: people far away, downstream or not yet born cannot see
+   or refuse, so their cost can be covered only by money set aside.
+3. Money counts only against the cost it was set against; money paid toward no named cost is shown on its own
+   line. Each cost carries two balances: the harm still unrepaired, and the taker's debt still unpaid. When
+   the public pays for repair, the first falls and the second does not.
+4. The ledger reads in both directions. After the fact: harm done, against repair actually paid. Before a
+   deal: cost expected, against what is reserved or knowingly accepted, so that anyone deciding whether to
+   mine, reserve or accept can see costs they would not otherwise see. The date of the reading divides the
+   two, so that no cost is counted on both sides.
+5. Where what is taken has an owner and a price, the owner's rent is the standard measure of what later
+   people lose, and saving it for them covers that loss. Whether they lose more than the rent, and what they
+   lose where there is no owner and no rent, is open. Saving the rent pays none of the cost that falls on
+   others.
+6. While something is plentiful its use costs nothing anyone can see; to find what is being used up for free,
+   imagine it scarce. A cost found this way counts only if one party's use leaves less, or worse, for someone
+   else.
+7. When a loss cannot be priced and cannot be undone, the ledger leaves the line open, and before a deal the
+   choice passes to a rule: keep the option, unless what is given up by keeping it is itself too large to bear.
+8. The taker owes what is uncovered on its unit, wherever along the unit's life the cost arises; the price
+   carries it to those who buy, and each cost is charged once. Before a deal it is a reserve set aside per
+   unit. After the fact it is restitution, to those still bearing the harm and to whoever paid in the taker's
+   place.
+
+*The finding (with the cases, outside the core).* In the cases read here, who paid and when says more than the
+totals. In McDowell, most of what was paid came after the damage was done, and from the public, not the
+taker. The ledger can also come back clean on a line: Norway saved all the rent its oil earned, and set
+nothing against the carbon from burning it. The cases were chosen, not drawn at random. They show that this
+happens, not how often. (Case names to be confirmed at the sorting list.)
+
+### Left open and named, not settled by any wording
+
+Consent given by a government for a community; when a "yes" is free; the taker that no longer exists; a
+reserve against catastrophe; who judges "too large to bear"; how old money and old harm are brought to the
+reading date; a definition of "commons" that covers a seam, the air and a person's own years.
