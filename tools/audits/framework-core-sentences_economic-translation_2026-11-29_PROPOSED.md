@@ -68,17 +68,59 @@ free, imagine it scarce.**
 - *Left over:* a procedure for discovery, written down so it can be repeated and can say no. It is not a
   theorem and needs no formula.
 
-**7. When one mistake can be undone and the other cannot, choose the one that can be undone.**
-- *Standard terms:* minimax regret (Savage 1951); quasi-option value (Arrow and Fisher 1974; Henry 1974); the
-  precautionary principle.
-- *Left over:* nothing. Borrowed and credited.
+**7. When a loss cannot be priced and cannot be undone, the question passes from the ledger to a rule: keep
+the option open, unless the cost of keeping it is itself too large to bear.** *(Revised after the author's
+question of 2026-11-29; see section 1a.)*
+- *Standard terms:* the safe minimum standard (Ciriacy-Wantrup 1952; Bishop 1978): avoid irreversible loss
+  "unless the social costs are unacceptably large." Behind it, minimax regret (Savage 1951) and quasi-option
+  value (Arrow and Fisher 1974; Henry 1974).
+- *Left over:* nothing. Borrowed and credited. Two cautions from the literature itself. The "unless" clause
+  carries real weight: keeping helium-3 on the Moon costs nothing today, keeping coal in the ground in 1960
+  did not. And Ready and Bishop (1991) argued the rule cannot be derived from game theory, so it is a stated
+  rule, like sentence 3, not a proof. The appendix already shows it can point the other way (the comet that
+  passes once).
 
-**8. The remedy is a reserve set aside per unit as the resource is taken, sized to the uncovered figure and
-held for the people who bear the cost.**
-- *Standard terms:* a Pigouvian charge paid into a trust; an assurance bond (Costanza and Perrings 1990); a
-  per-ton reclamation fee.
-- *Left over:* the sizing rule (the per-unit uncovered figure, not the worst-case total). It is shown once, as
-  a thought experiment, and not on a real case.
+**8. The same ledger can be drawn up before a deal: a country, company, community or person deciding whether
+to mine, reserve or accept can list the costs they would not otherwise see, and a reserve set aside per unit,
+sized to the uncovered figure, is how those costs are covered in advance.** *(Revised: the before-a-deal use
+is now the sentence; the reserve is its instrument.)*
+- *Standard terms:* assessment before the fact (the cost side of a cost-benefit study; an impact assessment;
+  due diligence), with the informed-consent condition of sentence 2. The reserve is a Pigouvian charge paid
+  into a trust, an assurance bond (Costanza and Perrings 1990), or a per-ton fee.
+- *Left over:* a ledger the weaker party can run for itself, and the sizing rule (the per-unit uncovered
+  figure, not the worst-case total). It needs no pricing model. It is shown once, as a thought experiment
+  (Scenario 8), and not on a real case. It counts costs and no benefits, so it informs a decision and does
+  not make one, except where sentence 7 applies.
+
+## 1a. The author's question of 2026-11-29, tested
+
+*His question (not a ruling): does the thinking behind the asteroid case help with the open question on
+foreclosure? And the before-a-deal use is what made the book worth writing.*
+
+**The split holds.** Pricing what the far future loses stays an open question. Deciding without a price is an
+established move with a name. When no one can say what will be needed or when, economists stop pricing and
+state a rule; that is what the safe minimum standard is, and it is the same turn his asteroid thinking took.
+So an Open foreclosure line is not silent: before a deal it is handed to sentence 7. Three limits found in
+testing it:
+
+1. It works forward only. For extraction already done, an Open line stays open in dollars; the rule decides
+   nothing after the fact.
+2. The rule is not free. Sentence 7 as first drafted ("choose the one that can be undone") left out the cost
+   of waiting, which is the first thing an economist would raise. The revised sentence carries it.
+3. It is a rule the framework states, not a result. Said that way it is defensible.
+
+**The before-a-deal use survives the slimming whole.** It is sentences 1, 2 and 6 run forward and uses no
+formula of the framework's own. One consequence the author should rule on knowingly: under sentence 2, a party
+that sees a cost on the ledger and freely accepts it has covered that cost by consent. Used before a deal,
+the ledger can therefore bring the severed cost to zero with no money changing hands, as the colony in
+Scenario 5 does. That is consistent, and it is also what the framework's promise to a person "accepting work
+with open eyes" amounts to. It holds only where the party was free to refuse.
+
+**Checked for this section:** Bishop (1978), *American Journal of Agricultural Economics* 60(1): 10–18, and
+Ready and Bishop (1991), same journal 73(2), from abstracts and listings; Ciriacy-Wantrup, *Resource
+Conservation* (1952; later editions), from secondary sources only. Bodies not read. Neither is in the
+appendix or its bibliography. The link between the informed-consent condition and the "free, prior and
+informed consent" standard in extractive-industry law is from memory and unverified.
 
 **A ninth sentence that is a finding, not part of the core:** in every case examined, what was paid fell
 short, and most of it came afterwards and from people other than those who had gained. In standard terms this
@@ -89,8 +131,8 @@ in the set because it failed.
 
 | Kind | Item |
 |---|---|
-| The framework's own | The per-unit ledger of cost against payment actually made, by component and by payer (1, 3, 4). The consent test with its two conditions (2). The no-offset rule, stated as a choice (3). The open state (1). The inversion test as a procedure (6). The sizing rule for the reserve (8). |
-| Established, to be credited | External cost; user cost and rent; investing the rent; discounting; irreversibility; the damage figures; bonding; restitution; the decision rule. |
+| The framework's own | The per-unit ledger of cost against payment actually made, by component and by payer, usable before a deal as well as after (1, 3, 4, 8). The consent test with its two conditions (2). The no-offset rule, stated as a choice (3). The open state (1). The inversion test as a procedure (6). The sizing rule for the reserve (8). |
+| Established, to be credited | The safe minimum standard; external cost; user cost and rent; investing the rent; discounting; irreversibility; the damage figures; bonding; restitution; the decision rule. |
 | Open, in the field's own words | Whether the future's loss exceeds the rent (weak against strong sustainability). How past harm is carried forward. |
 
 In one line: **the framework is a measurement and attribution convention laid over established quantities, with
@@ -172,3 +214,5 @@ resource economist notices first.
 3. **Sentence 3:** is the no-offset rule stated as the framework's choice, in those words?
 4. **The gap in question 3 above:** who is "whoever took the gain" (the company, the owner, the buyer)?
 5. Whether the ninth sentence (the finding) is stated with its limits, or left to the cases.
+6. **Sentences 7 and 8 as revised** after his question: the rule with its cost clause; the before-a-deal use as
+   a core sentence, with the consequence in section 1a (a cost seen and freely accepted is covered).
