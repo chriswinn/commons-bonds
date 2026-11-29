@@ -721,3 +721,39 @@ with his two rulings applied.
 ### Still for the author, outside any sentence
 Who answers for a cost that arises later in the unit's life (carbon at the burner): the taker, the burner, or
 the chain named without shares. The current cases charge the taker.
+
+## 14. Discussion pass with the author, 2026-11-29 (open discussion; NOT rulings)
+
+The author went through section 13 sentence by sentence and said this pass is discussion, not decision.
+Recorded so the next session has it. Nothing here is a ruling.
+
+- **1.** "Or for the whole where there is no unit": he agrees. "The taking causes to": he thinks he agrees,
+  and noted the cost: proof can be withheld, never collected, or manipulated. Session's answer: the open line
+  is the framework's reply (a cost known but unproven is named and left open, with the reason it is unproven);
+  "causes" means attributed by a source, not proved in court. He wants the sentence less clunky. Working draft:
+  "Take any unit drawn from a commons: a ton, a barrel, an hour, a year of a life. Where there is no unit,
+  take the whole. On one side put the cost the taking causes to anyone who did not knowingly and freely agree
+  to bear it. On the other put what has been paid or set aside toward that cost. The difference is the severed
+  cost. A cost that is known but has no sourced figure is named and left open, not entered as zero."
+- **2.** He rejects "Distance is what prevents both": read plainly, distance is often zero (his own commute).
+  The appendix uses "distance" in four senses, one of them informational, but the plain reading misleads, so
+  the word comes out of the sentence. "Not at the table when the deal is made" stays (his instruction in
+  discussion). Working draft: "Only two things cover a cost: money set against it, or the agreement of the
+  person who bears it. Agreement counts only if that person was at the table when the deal was made, could see
+  the cost, and was free to refuse it. Neither covers more than it reaches."
+- **3.** "Money paid toward no named cost is shown on its own line": he agrees. "The public" for "someone other
+  than the taker": not settled. His concern: a government stepping in for a vanished taker is one thing; a
+  government that is itself the responsible party (Darity and Mullen's position on the United States) is
+  another. Session's view: keep "someone other than the taker" for now; the open question is whether "the
+  taker" can be more than one party, including a government that authorized and enforced the taking.
+- **5.** The two additions: he agrees. He reads the sentence as: saving the rent cannot settle what the future
+  is owed unless every cost is accounted for (the Norway case). Wording under discussion: "denies it to" for
+  "takes it from." He raised succession: whether a debt or a claim passes to descendants. Not settled; ties to
+  sentence 8.
+- **8.** Both versions kept until sentence 5 is settled. "Uncovered" to be replaced; session suggests using the
+  framework's own term: "The severed cost is owed by the taker."
+- **The finding.** He does not regard Norway as balanced. Session agrees: only the rent line is covered, and
+  only as far as rent measures it. "Come back clean" overstates. Working draft of the Norway clause: "The
+  ledger can show a line covered: Norway saved all the rent its oil earned. The same ledger shows nothing set
+  against the carbon from burning that oil."
+- **Still undecided:** who answers for a cost that arises later in the unit's life (carbon at the burner).
