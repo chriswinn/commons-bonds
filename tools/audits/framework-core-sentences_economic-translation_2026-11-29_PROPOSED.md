@@ -216,3 +216,64 @@ resource economist notices first.
 5. Whether the ninth sentence (the finding) is stated with its limits, or left to the cases.
 6. **Sentences 7 and 8 as revised** after his question: the rule with its cost clause; the before-a-deal use as
    a core sentence, with the consequence in section 1a (a cost seen and freely accepted is covered).
+
+## 6. Revision 2 (2026-11-29, after the author's first read; PROPOSED, nothing ruled)
+
+The author's points: "unit" for "ton or barrel" (the unit changes with the commons; in coercion the unit taken
+is itself years of life); sentence 3 read as backward only; sentence 8 read as forward only; every sentence
+should be tested in both directions; Open lines work in both directions. All accepted as tests. The wording of
+section 1a limit 1 was wrong: Open lines work in both directions; it is the decision rule of sentence 7 that
+exists only before a deal.
+
+### The eight, reworded so each holds in both directions
+
+1. For every unit taken from a commons (a ton, a barrel, an hour, a year of a life), set the cost that falls on
+   anyone who did not knowingly and freely agree to bear it beside what has been paid or set aside toward that
+   cost; the difference is the severed cost. A cost that is known but has no sourced figure is named and left
+   open, not entered as zero.
+2. A cost counts as covered only if money was set against it, or if the person bearing it could see it and was
+   free to refuse it. People who are not at the table when the deal is made (those downstream, those not yet
+   born) can do neither, so their cost can be covered only by money set aside.
+3. Money counts only against the cost it is set against, and who pays is part of the result: when someone
+   other than whoever gains pays for repair, the harm is reduced but the gainer's debt is not.
+4. The ledger reads in both directions. After the fact: harm done, against repair actually paid. Before a
+   deal: cost expected, against what is reserved or knowingly accepted, so that anyone deciding whether to
+   mine, reserve or accept can see costs they would not otherwise see. One date divides the two.
+5. Taking a unit also takes it from the people who come later. The owner's rent is the standard measure of
+   that loss; even if all the rent were saved for them, the cost that falls on others would still be unpaid.
+6. While a commons is plentiful its use costs nothing anyone can see; to find what is being used up for free,
+   imagine it scarce. (Unchanged.)
+7. When a loss cannot be priced and cannot be undone, the ledger leaves the line open, and before a deal the
+   choice passes to a rule: keep the option, unless what is given up by keeping it is itself too large to bear.
+8. What is uncovered is owed. Before a deal it is a reserve set aside per unit as the resource is taken; after
+   the fact it is restitution, paid by whoever gained to whoever bore the cost.
+
+### Each sentence tested in both directions
+
+| # | After the fact | Before a deal | Holds? |
+|---|---|---|---|
+| 1 | Cost done, against what was paid | Cost expected, against what is set aside or agreed | Both, once "paid" reads "paid or set aside" |
+| 2 | Was money set against it; could the bearer see and refuse | Is money set aside; can the bearer see and refuse; absent parties cannot | Both; the absent-party clause was missing and is added |
+| 3 | Who paid for repair | Each reserve tied to a named cost; who funds it | Both, once the tense is neutral |
+| 4 | Is the two-direction sentence | Carries the before-a-deal use | Both |
+| 5 | Was the rent saved (Norway: yes) | Save the rent as the unit is taken | Both |
+| 6 | Which costs were being used for free | Which costs will be | Both |
+| 7 | The line stays open and named; no rule can decide the past | The rule decides | Open: both. Rule: before a deal only, by its nature |
+| 8 | Restitution | Reserve | Both, once split |
+
+### What sentence 5 removes and what it keeps
+
+Removed: the foreclosure term as a priced formula of the framework's own, and with it the substitution curve,
+its ceiling and rate, the utility bound, and the integral as a computed headline. Kept: every equation that is
+accounting and not estimation (severed cost = cost − what was set against it; the backward and forward halves;
+the payer split; the Hotelling split; division per unit). The integral can stay as the definition of what is
+owed, with its damage term filled from borrowed figures and its foreclosure term read as the rent or left open.
+
+### Clarifications of the session's earlier wording
+
+- "The rule is not free" meant: keeping the option has a cost, namely whatever is given up by not taking the
+  resource now (power, wages, revenue). The rule has to say when that is too much.
+- On game theory: the framework can be used to decide whether to mine or reserve. The narrower point is that
+  "keep the option" is not proved by game theory as the one rational choice (Ready and Bishop 1991; abstract
+  and listings only, body not read). Minimax regret (Savage) is a criterion one chooses. So the rule is stated
+  as the framework's rule, with its reason, and not as a theorem.
