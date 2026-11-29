@@ -593,3 +593,131 @@ happens, not how often. (Case names to be confirmed at the sorting list.)
 Consent given by a government for a community; when a "yes" is free; the taker that no longer exists; a
 reserve against catastrophe; who judges "too large to bear"; how old money and old harm are brought to the
 reading date; a definition of "commons" that covers a seam, the air and a person's own years.
+
+## 13. Revision 4: current sentence beside recommended sentence, clarifying only (2026-11-29; PROPOSED)
+
+The author's concern: some of Revision 3's changes answered a misreading by changing what the sentence claims,
+where clearer wording would have done. Checked sentence by sentence, that is right in four places. Revision 3
+dropped "from a commons" (1, 6), dropped "Taking a unit also takes it from the people who come later" (5),
+dropped "What is uncovered is owed" (8), and wrote an undecided question into sentence 8 (the taker answering
+for the unit's whole life). It also restated sentence 3's plain second half as "two balances," which the
+current sentence already says. Revision 4 keeps every premise and changes only wording. **Revision 3 is
+withdrawn in favour of this.** "Current" below is the version the author last read before the referee test,
+with his two rulings applied.
+
+### Sentence 1
+- **Current:** For every unit taken from a commons (a ton, a barrel, an hour, a year of a life), set the cost
+  that falls on anyone who did not knowingly and freely agree to bear it beside what has been paid or set
+  aside toward that cost; the difference is the severed cost. A cost that is known but has no sourced figure
+  is named and left open, not entered as zero.
+- **Recommended:** For every unit taken from a commons (a ton, a barrel, an hour, a year of a life), or for
+  the whole where there is no unit, set the cost **the taking causes to** anyone who did not knowingly and
+  freely agree to bear it beside what has been paid or set aside toward that cost; the difference is the
+  severed cost. A cost that is known but has no sourced figure is named and left open, not entered as zero.
+- **Changes:** two additions. "Or for the whole where there is no unit" (Deepwater is one event). "The taking
+  causes to" for "that falls on" (a county's decline has several causes; the ledger enters what a source
+  attributes to the taking).
+- **Premise changed?** No. Revision 3 had moved the agreement test out of this sentence; it stays, because
+  this sentence has to define "severed cost" on its own.
+
+### Sentence 2
+- **Current:** A cost counts as covered only if money was set against it, or if the person bearing it could
+  see it and was free to refuse it. People who are not at the table when the deal is made (those downstream,
+  those not yet born) can do neither, so their cost can be covered only by money set aside.
+- **Recommended:** A cost is covered only **as far as** money was set against it, or the person bearing it
+  could see it and was free to refuse it. **Distance is what prevents both:** people far away, downstream or
+  not yet born cannot see or refuse, so their cost can be covered only by money set aside.
+- **Changes:** "as far as" for "if" (coverage can be partial). "Distance" named, because it is the author's
+  own second test (the shield) and no sentence said the word.
+- **Premise changed?** No. The apparent doubling with sentence 1 is answered by reading this sentence as the
+  explanation of sentence 1's "knowingly and freely," not as a second rule.
+
+### Sentence 3
+- **Current:** Money counts only against the cost it is set against, and who pays is part of the result: when
+  someone other than the taker pays for repair, the harm is reduced but the taker's debt is not.
+- **Recommended:** Money counts only against the cost it is set against, and who pays is part of the result:
+  when **the public** pays for repair, the harm is reduced but the taker's debt is not. **Money paid toward no
+  named cost is shown on its own line.**
+- **Changes:** "the public" for "someone other than the taker" (so that a payment by a later party in the
+  chain, such as a burner's carbon tax, is not ruled out by the wording). One added sentence for money such as
+  a general severance tax, which the current sentence leaves with nowhere to go.
+- **Premise changed?** No. The critic's "two balances" is what the current sentence already says in plain
+  words; Revision 3's rewording is dropped. The added last sentence is new and is the author's to accept or
+  strike.
+
+### Sentence 4
+- **Current and recommended, identical:** The ledger reads in both directions. After the fact: harm done,
+  against repair actually paid. Before a deal: cost expected, against what is reserved or knowingly accepted,
+  so that anyone deciding whether to mine, reserve or accept can see costs they would not otherwise see. The
+  date of the reading divides the two, so that no cost is counted on both sides.
+
+### Sentence 5
+- **Current:** Taking a unit also takes it from the people who come later. The owner's rent is the standard
+  measure of that loss; even if all the rent were saved for them, the cost that falls on others would still be
+  unpaid.
+- **Recommended:** Taking a unit also takes it from the people who come later. **Where the unit has an owner
+  and a price,** the owner's rent is the standard measure of that loss; **where it has neither, or where
+  nothing can replace what was taken, the loss is left open.** Even if all the rent were saved for them, the
+  cost that falls on others would still be unpaid.
+- **Changes:** the measure is limited to where a rent exists (a dredged reef open to all has no rent; a
+  person's hour has none), and the open part is said in the sentence.
+- **Premise changed?** No: the first sentence, which is the premise, is restored word for word. What narrows
+  is only where the borrowed measure applies. This is the one change that is more than wording, and it comes
+  from a real gap, not a misreading.
+
+### Sentence 6
+- **Current:** While a commons is plentiful its use costs nothing anyone can see; to find what is being used
+  up for free, imagine it scarce.
+- **Recommended:** While a commons is plentiful its use costs nothing anyone can see; to find what is being
+  used up for free, imagine it scarce. **A cost found this way counts only if one party's use leaves less, or
+  worse, for someone else.**
+- **Changes:** one added sentence, so that the test can say no (asteroid iron; sunlight).
+- **Premise changed?** No. The critic wanted this sentence out of the core for giving no number. That misreads
+  it: it is a method for finding costs, not a measure.
+
+### Sentence 7
+- **Current and recommended, identical:** When a loss cannot be priced and cannot be undone, the ledger leaves
+  the line open, and before a deal the choice passes to a rule: keep the option, unless what is given up by
+  keeping it is itself too large to bear.
+- **Note:** the critic said "all extraction is irreversible, so the rule swallows the framework." That misreads
+  "and." Burned coal cannot be undone but its costs can be priced, so it stays on the ledger.
+
+### Sentence 8
+- **Current:** What is uncovered is owed. Before a deal it is a reserve set aside per unit as the resource is
+  taken; after the fact it is restitution, paid by the taker to whoever bore the cost.
+- **Recommended:** What is uncovered is owed **by the taker.** Before a deal it is a reserve set aside per
+  unit as the resource is taken; after the fact it is restitution, **to whoever still bears the harm and to
+  whoever paid in the taker's place.**
+- **Changes:** "by the taker" moved up. The receiving side widened, so that where the public has already paid
+  for repair the bearer is not paid twice and the public is repaid.
+- **Premise changed?** No. Revision 3 had written in "wherever along the unit's life the cost arises; the
+  price carries it to those who buy." That is an undecided question (who answers for carbon released when the
+  fuel is burned) and an explanation; neither belongs in the sentence. The question stays for the author,
+  separately.
+
+### The finding (kept with the cases)
+- **Current:** In every case read here, the cost was larger than what was paid toward it. In some, most of the
+  payment came after the damage was done, and from the public, not the taker. The cases were chosen, not drawn
+  at random: they show that this happens, not how often. The ledger can also come back clean. Norway saved all
+  the rent its oil earned.
+- **Recommended:** In every case read here, **some** cost was larger than what was paid toward it. In some,
+  most of the payment came after the damage was done, and from the public, not the taker. The cases were
+  chosen, not drawn at random: they show that this happens, not how often. The ledger can also come back clean
+  **on a line:** Norway saved all the rent its oil earned.
+- **Changes:** "some cost" and "on a line," so the first and last sentences no longer contradict each other.
+- **Premise changed?** No. The critic's "a shortfall by construction" is partly a misreading (the ledger does
+  return zero: the colony, asteroid iron, Norway's rent). Its fair part is answered in the scope note below,
+  not by rewriting the finding.
+
+### Premise and scope note (both new in this session; neither ruled)
+- **Premise:** The claim to be free of a cost one did not agree to lies with the person who would bear it.
+- **Scope, current:** The framework does not say whether an extraction should have happened; it counts costs
+  and what was paid, not benefits.
+- **Scope, recommended:** The ledger measures what is owed and unpaid. It does not weigh benefits, and it does
+  not say whether a taking was worth it.
+- **Why:** says in the framework's own voice what the critic said against it: this is a measure of what is
+  owed, not of whether society came out ahead.
+
+### Still for the author, outside any sentence
+Who answers for a cost that arises later in the unit's life (carbon at the burner): the taker, the burner, or
+the chain named without shares. The current cases charge the taker.
