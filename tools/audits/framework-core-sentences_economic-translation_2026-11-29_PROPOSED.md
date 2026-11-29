@@ -757,3 +757,51 @@ Recorded so the next session has it. Nothing here is a ruling.
   ledger can show a line covered: Norway saved all the rent its oil earned. The same ledger shows nothing set
   against the carbon from burning that oil."
 - **Still undecided:** who answers for a cost that arises later in the unit's life (carbon at the burner).
+
+## 15. Smooth-prose working draft of the eight (2026-11-29; discussion draft, NOT ruled)
+
+Same claims as section 13 with the section 14 discussion folded in; shorter sentences. Brackets mark wording
+still undecided.
+
+1. Take any unit drawn from a commons: a ton, a barrel, an hour, a year of a life. Where there is no unit,
+   take the whole. On one side put the cost the taking causes to anyone who did not knowingly and freely agree
+   to bear it. On the other put what has been paid or set aside toward that cost. The difference is the severed
+   cost. A cost that is known but has no sourced figure is named and left open, not entered as zero.
+2. Only two things cover a cost: money set against it, or the agreement of the person who bears it. Agreement
+   counts only if that person was at the table when the deal was made, could see the cost, and was free to
+   refuse it. Neither covers more than it reaches.
+3. Money counts only against the cost it was set against. Money paid toward no named cost is shown on its own
+   line. And who pays matters: when someone other than the taker pays for repair, the harm shrinks but the
+   taker's debt does not.
+4. The ledger reads both ways. Looking back, it sets harm done against repair actually paid. Looking ahead,
+   before a deal, it sets the cost expected against what is reserved or knowingly accepted, so that anyone
+   deciding whether to mine, reserve or accept can see costs they would otherwise miss. The date of the reading
+   divides the two, so that no cost is counted on both sides.
+5. Taking a unit also [denies it to / takes it from] the people who come later. Where the unit has an owner and
+   a price, the owner's rent is the standard measure of that loss. Where it has neither, or where nothing can
+   replace what was taken, the loss is left open. Saving the rent covers the rent and nothing more: the cost
+   that falls on others is still unpaid.
+6. While a commons is plentiful, using it seems to cost nothing. To find what is being used up for free,
+   imagine it scarce. A cost found this way counts only if one party's use leaves less, or worse, for someone
+   else.
+7. Some losses cannot be priced and cannot be undone. The ledger leaves those lines open. Before a deal, the
+   choice then passes to a rule: keep the option, unless what is given up by keeping it is itself too large to
+   bear.
+8. (Held until sentence 5 is settled.) The severed cost is owed by the taker. Before a deal it is a reserve set
+   aside per unit as the resource is taken. After the fact it is restitution, [to whoever bore the cost / to
+   whoever still bears the harm and to whoever paid in the taker's place].
+
+### Decisions still open, in suggested order
+
+1. Sentence 5: the rent as the measure of what later people lose (and with it, no priced foreclosure figure).
+2. The headline: the ledger reading, or the integral. Follows from 1.
+3. Carbon released when the fuel is burned: the taker's ledger, the burner's, or the chain named without shares.
+4. Whether "the taker" can be more than one party, including a government that authorized and enforced a taking.
+5. Whether a debt passes on when the taker is gone (to whoever holds the gain; to a lasting responsible
+   institution; or it ends and is reported unpaid). Decides sentence 8's last clause.
+6. Whether the premise and the no-offset rule are stated in the appendix as the framework's choices.
+7. The finding's wording; the premise and scope note's wording.
+
+Named and left open, with no decision needed now: when a "yes" is free; consent by a government for a
+community; a reserve against catastrophe; who judges "too large to bear"; how old money and old harm are
+brought to the reading date.
