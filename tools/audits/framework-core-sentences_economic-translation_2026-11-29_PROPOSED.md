@@ -277,3 +277,38 @@ owed, with its damage term filled from borrowed figures and its foreclosure term
   "keep the option" is not proved by game theory as the one rational choice (Ready and Bishop 1991; abstract
   and listings only, body not read). Minimax regret (Savage) is a criterion one chooses. So the rule is stated
   as the framework's rule, with its reason, and not as a theorem.
+
+## 7. Session recommendations on the author's second set of questions (2026-11-29; PROPOSED, nothing ruled)
+
+1. **"One date divides the two" (sentence 4).** It is the date the ledger is drawn up: "today" for whoever
+   reads it. Proposed wording: "The date of the reading divides the two, so that no cost is counted on both
+   sides."
+2. **"Whoever gained."** Replace with **the taker**: the party that takes the unit from the commons and sells
+   it, named in each case. The debt sits with the taker; when a reserve is charged per unit the price carries
+   it to the buyers, who gained too. After the fact, where the taker is gone, the ledger reports who paid and
+   what stays unpaid. This is a stated choice (accounts that charge the consumer exist). Sentences 3 and 8
+   then read "the taker" for "whoever gains / whoever gained".
+3. **The integral as headline: no.** Under the working approach a headline rests only on measured facts and
+   borrowed estimates. The computed integral carries the framework's own foreclosure term (about 7 percent of
+   the figure on the appendix's own account), which is where audit findings A4 and A8 sit. Headline instead:
+   the ledger reading (sourced cost per unit, what was paid against it, by whom). The integral stays as the
+   definition of what is owed. This reverses the 2026-11-11 decision; the audit is the trigger.
+4. **The ninth sentence.** Keep it out of the core, with the cases, stated with its limits and with how it
+   could fail: "In each case read here, less was paid than the sourced cost, and most of what was paid came
+   afterwards and not from the taker. The cases were chosen, not sampled, so this is not a rate. Norway shows
+   the ledger can also say 'covered': its rent is fully saved."
+5. **Premise, stated once before sentence 1:** the claim to be free of a cost one did not agree to lies with
+   the person who would bear it (the same assumption Hamilton and Clemens state for carbon).
+6. **What the framework is not, stated once:** it does not say whether an extraction should have happened; it
+   counts costs and what was paid, not benefits.
+
+### Deliverables for the slim core phase, in order
+
+| # | Deliverable | Who |
+|---|---|---|
+| 1 | Referee test of the eight sentences (consistency; edge cases; the economist's five questions; one strongest-critic read; the unread source bodies) | Session; report only |
+| 2 | The eight sentences, ruled once, after the test | Author |
+| 3 | Sorting list: every number and formula in the appendix as core, supporting, open or cut; five kinds; edge tests | Session; author rules |
+| 4 | Slim appendix draft (.html), engines trimmed to match, prior-art section citing genuine savings and the safe minimum standard | Session; author redline |
+| 5 | One-page statement of the open questions, for Darity or a later collaborator | Session; author's wording |
+| Later | Ledger, gate patterns, Chapters 2, 5, 6 and 8, the Harper's essay, the McDowell op-ed; what goes to Darity | Second pass |
