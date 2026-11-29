@@ -10,6 +10,25 @@ the chapter stops showing a severed cost and asks the reader to grieve; cut it, 
 note or handoff about Chapter 1 was read. **No chapter text was changed. The author decides.** Line numbers
 are the chapter as it stands on main today (they match the kickoff's).
 
+## Author's ruling, 2026-11-29: the read's recommendations accepted in full
+
+**Ruled:** keep line 106 as written; keep the hospital scene (lines 110-120) whole; **cut line 140** (the
+estrangement sentence, with the blank line after it); **cut line 62**. His words: the read "voiced the same thing
+I was feeling when I read that chapter through one more time."
+
+**Reasons on record (the read's, adopted by him):** line 140 claims more than the chapter shows (the chapter
+earns "the early years," and he refuses the same kind of claim about the marriage at line 122); it leaves the
+reader asking why there is no contact, not what their own accounting would be; it puts the opening chapter's
+last weight on the author; "The house is not the thing I miss" already says it; and his son is a living person
+who cannot be asked, so the consent policy's safe default is to leave it out. Line 62 carried weight only as a
+shadow of line 140. Line 106 and the hospital scene stay because they are the chapter's argument made visible.
+
+**Not yet applied to the chapter.** Cutting line 62 leaves the next sentence needing the words "my grandfather,"
+which is his edit to make. The session that applies it deletes line 140 and its blank line, deletes line 62,
+takes his wording for the following sentence, and rebuilds the Chapter 1 print copies. The copy Darity holds
+(2026-11-15) has both lines; the corrected copy carries this change. Still his to weigh, not ruled: line 126
+("surgery and rehabilitation" does not say whose) and the stock phrase "the stuff of daydreams."
+
 ## Passage by passage
 
 | Lines | What it is | Call |

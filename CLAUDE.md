@@ -50,6 +50,14 @@ what's waiting on the author · the exact next paste line.
 > memo; `..._session-C_portfolio-strategy.md`) starts only when A or B has closed or after the Nov 16
 > reset, so at most two run at once. After the expiry the one-session rule applies again.
 
+> **DATED EXCEPTION (author's instruction 2026-11-29; ends when the Darity-note session closes).** Two
+> sessions may run in parallel. **The slim-core session** owns STATE.md, `tools/audits/`, the Technical
+> Appendix, the engines, the ledger and the gate files (handoff
+> `tools/workstream-handoffs/commons-bonds-session-handoff-2026-11-29_v1.0.5.html`). **The Darity-note
+> session** writes only one new file of its own under `research/outreach/subjects/darity/` and touches nothing
+> else; it reports its status in chat and leaves the STATE.md line to the slim-core session (kickoff
+> `tools/workstream-handoffs/darity-note-kickoff_2026-11-29.md`). Neither session sends anything.
+
 Live plan: [`tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md`](tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md).
 
 Doctrine routing (the four homes, canonical→summary):
