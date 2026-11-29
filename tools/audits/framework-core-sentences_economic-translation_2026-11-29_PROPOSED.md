@@ -312,3 +312,44 @@ owed, with its damage term filled from borrowed figures and its foreclosure term
 | 4 | Slim appendix draft (.html), engines trimmed to match, prior-art section citing genuine savings and the safe minimum standard | Session; author redline |
 | 5 | One-page statement of the open questions, for Darity or a later collaborator | Session; author's wording |
 | Later | Ledger, gate patterns, Chapters 2, 5, 6 and 8, the Harper's essay, the McDowell op-ed; what goes to Darity | Second pass |
+
+## 8. Author's rulings, 2026-11-29 (given in chat; recorded as given)
+
+1. **Sentence 4, closing words: AGREED.** "The date of the reading divides the two, so that no cost is counted
+   on both sides."
+2. **"The taker": AGREED**, in place of "whoever gains / whoever gained" (sentences 3 and 8).
+3. **The ninth sentence: disposition AGREED as recommended** (a finding, kept with the cases, outside the
+   core). **Its wording is NOT agreed**: he found the proposed text too clunky to read. To be revised.
+4. **Instruction:** find and read the source papers seen only as abstracts before any referee test.
+
+Not ruled: the eight sentences as a whole; the integral as headline (he asked for more on the ledger reading).
+
+## 9. Sources read in full or in part, 2026-11-29 (second pass)
+
+| Source | What was read | What it says that matters here |
+|---|---|---|
+| Arrow, Dasgupta, Goulder, Mumford and Oleson (2012), *Environment and Development Economics* 17(3): 317–353 | The published article, full text | Wealth is assets weighted by shadow prices. For a depleted resource, "if we abstract from externalities ... the rental value will correspond to the resource's shadow price" (§4.1): support for sentence 5. Carbon at $50 per ton of carbon (Tol 2009). **They charge climate damage to the countries that bear it**, not to the emitter, and say Hamilton and Clemens's emitter-pays procedure "would be valid if each country were engaged in maximizing global welfare, an unrealistic scenario." So the field has both a bearer account and an emitter account. Neither records what was paid. |
+| World Bank, World Development Indicators metadata for "Adjusted savings: carbon dioxide damage" | The Bank's own indicator note | US$40 per ton of CO2 (2017 dollars, for emissions in 2020) times tons emitted. Confirms the figure seen second hand. |
+| Bishop (1977), University of Wisconsin staff paper no. 123, "The Economics of Endangered Species" | Full text of the working paper that became the 1978 article | The rule: adopt the safe minimum standard "unless its costs are unacceptably large." Bishop himself says strict minimax is "ultra-conservative" and that with unknown payoffs "whether the safe minimum standard is in fact the minimax solution may be unclear." He rests the practical rule on an insurance analogy (Ciriacy-Wantrup), and ties the cost question to fairness between generations. |
+| Bishop (1978), *American Journal of Agricultural Economics* 60(1): 10–18 | Abstract only; the article is behind a paywall | "calls for avoidance of extinction unless the social costs are unacceptably large. The level at which costs become excessive is a matter of intergenerational distribution." |
+| Ready and Bishop (1991), same journal 73(2): 309–312 | Abstract only; paywall | Two equally plausible games give opposite answers; the standard "cannot be motivated by game theory." |
+| Seidl and Tisdell (2000), University of Queensland working paper no. 38 (a review of the standard) | Full text | Confirms the Ready and Bishop result and names the two games (insurance, lottery); "the choice of the decision rule is value-laden." Notes a later defence (Palmini 1999; not read). Asks "for whom unacceptable?" |
+| Vaughn (1997), *Choices*, profile of Ciriacy-Wantrup | Full text | Ciriacy-Wantrup's *Resource Conservation* (1952): keep each flow resource above the level at which decline becomes "economically irreversible"; the standard applies "except when the social costs of its application are unacceptably large." Secondary; the book itself was not read. |
+| Hamilton and Clemens (1999) | Full text (first pass) | As in section 4. |
+| Dietz and Neumayer, critical appraisal | Full text (first pass) | As in section 4. |
+| Pearce and Atkinson (1993), *Ecological Economics* 8(2): 103–108 | **Abstract only.** Paywalled; no open copy found | Nothing beyond the abstract. On the library list if it is to be cited for more than its existence. |
+
+**Effect on the sentences.** Sentence 7 stands and is better supported than before: its "unless" clause is
+Bishop's own, and stating it as a chosen rule and not a proof is what the literature itself concludes.
+Sentence 5 gains a direct quotation. Section 4's table needs one correction: Arrow et al. do say who bears
+climate damage (by country). What no source read here does is record what was paid against a cost.
+
+**A correction to this report's own earlier text.** Section 1 gave Norway's uncovered carbon as "about $34 a
+barrel." That figure subtracts the fund from the carbon cost, which sentence 3 forbids (the fund saves rent;
+it was not set against carbon). Read by the rule: carbon about $70 a barrel with nothing set against it; rent
+about $32 to $36 a barrel with about $36 saved, so covered. Figures are the current appendix's and are subject
+to the sorting list.
+
+**A caution on the ninth sentence.** "Most of what was paid came afterwards and not from the taker" is the
+McDowell finding and fits Libby in part. It does not fit Deepwater, where the appendix has the taker paying
+most of what was paid. The sentence must not claim it of every case.
