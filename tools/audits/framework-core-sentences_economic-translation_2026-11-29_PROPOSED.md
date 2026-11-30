@@ -1073,3 +1073,27 @@ $350 million still owed by the taker to the public). The name "severed cost" can
 7. (Held.) The severed cost is owed by the taker. Before a deal it is a reserve set aside per unit as the
    resource is taken, or as a single sum where there is no unit. After the fact it is restitution, to whoever
    is carrying the cost.
+
+## 21. Author's rulings, 2026-11-30 (third set; recorded as given)
+
+9. **The reading date sorts by the taking: YES.** Sentence 5 gains: "Harm still to arrive from what has already
+   been taken belongs to the look back."
+10. **One ledger per unit, each cost charged once to the party whose act causes it: YES.** This settles the
+    question of carbon released when fuel is burned: the cost stays on the unit's ledger and is owed by the
+    burner. The author's example that decided it: coal dust from a transfer site, a cost caused by handling.
+    Consequences for the text: "the taker" is named at each stage of a unit's life; sentence 1's "every cost
+    the taking causes" reads over the unit's whole life. Consequences for the cases (to be re-read at the
+    sorting list): Norway's and McDowell's carbon lines stay on the ledger and are owed by those who burned the
+    fuel.
+11. **The Newport News coal transfer site on the sources list: YES** (added; nothing verified yet).
+
+*Taker, as it now stands:* the party whose act takes from a commons, to sell or to use, named at each stage of
+the unit's life.
+
+### Decisions still open after the three sets of rulings
+
+1. The headline: the ledger reading in place of the computed integral.
+2. Sentence 7's last part: what happens to the debt when the taker no longer exists.
+3. Whether a government that authorized and enforced a taking is itself a taker (for Darity).
+4. Whether the appendix states the premise and the rule against offsetting as the framework's choices.
+5. Wording: the finding; the premise; the scope note; smoothing sentence 1.

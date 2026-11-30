@@ -326,3 +326,8 @@ To find or request; nothing below has been read in full unless it says so. Conte
 - Black, Liu, Parry and Vernon (2023), IMF Working Paper 23/169. Read through a fetch (two-thirds verbatim);
   the PDF itself to be read before it is cited.
 - **2026-11-30.** Six items added from the slim-core session.
+- **Coal transfer site, Newport News, Virginia, near the Monitor-Merrimac Bridge** (author's yes, 2026-11-30;
+  operator possibly Dominion Terminal Associates, his recollection with a question mark, to verify). Candidate
+  case for a cost that arises in handling, not burning. To source before any use: who operates the site; what
+  the neighbourhood air sensors measure and who runs them; any health findings; any finding on the water or
+  the fishery nearby. Nothing verified yet; the description so far is the author's own.
