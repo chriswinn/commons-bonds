@@ -1235,3 +1235,17 @@ Wording only; no claim changed. Nothing applied to the appendix.
     beside this one; that comes from sentence 1. The note's "the loss may be larger than the rent" is narrower:
     it is about this one line only, the unit gone for later people, where nothing can replace what was taken.
     For the sorting list: what counts as rent "saved" (a fund clearly; public spending arguable).
+
+    **Addendum, same day.** Gordon (1954) has now been read in full text, and the World Bank page numbers are
+    printed pages (58, 52, 30), at the author's instruction to download and cite both. Quotations, pages and
+    how to cite: `research/citations/open-access-rent_gordon-1954_sunken-billions_verification-and-quotes_2026-11-30.md`.
+    This replaces the "still to do" sentence above. Two cautions carried there: Gordon shows no rent beside a
+    lower stock, not collapse; and Munro's "10 percent" is of the economically optimal level, not of the
+    unfished stock. Three entries added to the tentative list (bibliography section 19).
+
+    **Discussion (not a ruling), 2026-11-30.** The author connected "the loss may be larger than the rent" to
+    a thought experiment: rare earths that might one day be needed to leave an Earth that can no longer
+    support life, which would make them priceless to humanity whatever the market says. Session's reply: it
+    fits, as a labelled thought experiment. On the ledger the market rent is the floor; the rest of the line
+    is open, not entered as a large number; and because the loss could be neither priced nor undone, sentence
+    6 governs before a deal (keep the option).
