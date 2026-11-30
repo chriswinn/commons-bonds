@@ -1122,3 +1122,24 @@ the unit's life.
 
 Open after this ruling: the debt when the taker no longer exists (sentence 7); whether a government that
 authorized and enforced a taking is a taker; stating the framework's choices openly; final wording.
+
+### Discussion, 2026-11-30: "the taker" as a role (NOT a ruling)
+
+Author's idea: the ledger sets the debt against a role, "the taker," and who fills the role (every party that
+caused a cost along the unit's life; defunct companies; companies formed from the old ones' profits; owners'
+descendants, with or without money left; lasting responsible institutions) is assigned by law and politics,
+case by case. He would like to ask Darity for a phone conversation on it.
+
+Session's view: sound, with one line to hold. Two different things fill the role. (1) Who caused each cost is
+a matter of record, and the ledger names that party itself (ruling 10); without it the ledger cannot tell the
+taker's payments from anyone else's. (2) Who answers for that party when it is gone, or beside it, is the part
+left to law and politics. A convention is needed for payments: a party that answers for the taker in law (a
+successor, a bankruptcy trust, an insurer) pays as the taker. Draft for sentence 7: "The severed cost is owed
+by the taker: the party whose act caused the cost, and whoever answers for that party in law. ... Where the
+taker no longer exists, the debt does not end with it. The ledger still carries it, and shows who bears the
+cost and who holds what was gained. Who then answers for it is decided by law and politics, case by case."
+
+On Darity: the question is squarely his field and is a question of substance, not a publishing ask. Session's
+suggestion: one message, not an extra one; the question written out on one page first (slim-core deliverable
+5); the timing and wording are the author's. Anything he says on a call needs his review before use. The
+Darity-note session owns the note file; this session sends nothing.
