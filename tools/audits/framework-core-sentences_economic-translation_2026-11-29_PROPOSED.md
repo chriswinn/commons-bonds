@@ -1160,3 +1160,15 @@ Darity-note session owns the note file; this session sends nothing.
 
 Open after this: whether the appendix states the framework's choices openly; final wording (the finding, the
 premise, the scope note, smoothing sentence 1).
+
+## 24. Author's rulings, 2026-11-30 (sixth set; recorded as given)
+
+15. **The appendix states the framework's choices openly ("these are the framework's choices, not its
+    findings"): YES.** He wants the wording of the choices refined and made clearer; that is for the final
+    wording phase.
+16. **Darity page: question 4 ("Is the ledger right to stop where it does?") flagged for his review** (done in
+    the draft). **The unified message to Darity is to include all of Darity's relevant positions and
+    quotations** (annex added to the draft; the message itself belongs to the Darity-note session).
+
+Session closed here on the session's recommendation that final wording start fresh. Handoff:
+`tools/workstream-handoffs/commons-bonds-session-handoff-2026-11-30_v1.0.6.html`.

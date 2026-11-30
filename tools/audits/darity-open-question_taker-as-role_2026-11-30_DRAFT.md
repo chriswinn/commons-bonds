@@ -39,8 +39,36 @@ my question are in that sentence.
 3. On the side that is owed: I treat a third party that pays for repair as now carrying the cost, and so owed
    by the taker. Does that fit how you think about heirs and about public spending on repair, or does it run
    two different things together?
-4. Is the ledger right to stop where it does? Or does leaving succession to law and politics give away
-   something it ought to say?
+4. **[FLAGGED FOR THE AUTHOR'S REVIEW, 2026-11-30: reword or cut before use.]** Is the ledger right to stop
+   where it does? Or does leaving succession to law and politics give away something it ought to say?
 
 If you have [twenty minutes] for a phone call on this, I would be grateful. I will not use anything you say
 without showing it to you first.
+
+---
+
+## Annex: Darity's positions and quotations on record in this project (for the unified message)
+
+**Author's instruction, 2026-11-30:** the single message to Darity is to include all of his relevant positions
+and quotations. The message itself belongs to the Darity-note session
+(`tools/workstream-handoffs/darity-note-kickoff_2026-11-29.md`); this annex is the material for it. Only
+published writing is listed. Nothing from the May 2026 call is here; that needs his review before any use.
+
+| His words or position | Source | Standing in the project |
+|---|---|---|
+| Reparations defined as "a program of acknowledgment, redress, and closure for a grievous injustice" | Darity and Mullen, *From Here to Equality* (UNC Press, 2020); the appendix cites pp. 2–4 | Quoted in the appendix (§5.1.1) and Chapter 5. `research/citations/darity-mullen-arc-quotes_2026-11-10.md` says the page in the book is not yet confirmed. |
+| "Redress is the act of restitution, the specific steps taken by the culpable party or their successors to provide compensation for damages to the victims or their heirs." | Darity, Craemer, Berry and Francis, "Black Reparations in the United States, 2024: An Introduction," *RSF* 10(2) (2024): 1–28 | Verified via the journal page on 2026-11-10 (same citations file). The anchor for the question above. |
+| "Restitution, compensation, and rehabilitation all fall under the category of redress in the Darity and Mullen definition." | Same article, note 1 | Verified 2026-11-10; not used in prose so far. Bears on question 3. |
+| The method for pricing realized harm (the racial wealth gap); the appendix adopts it for the backward direction "and adds nothing to it" | *From Here to Equality* | Appendix §5.5; Chapter 5. |
+| Racial wealth inequity related to disparity in longevity; the role of reparations payments modelled | Himmelstein et al. (2022), Darity among the authors | Cited in the appendix; the framework cites it and prices nothing from it. |
+| Matched comparison across achievement categories | Hamilton, Darity, Price, Sridharan and Tippett, *Umbrellas Don't Make It Rain* (2015) | Chapter 5. The cover note of 2026-11-15 called the borrowed method "your method of matched comparison"; the rulings of 2026-11-27 mark that wording for correction. |
+
+**From the session's memory only; verify in *From Here to Equality* before any use, and do not state to him as
+his view:** that the book holds the federal government to be the party that owes; and that it does not count
+local or piecemeal payments as reparations. If verified with pages, both bear directly on questions 1 and 2.
+
+**Already asked of him on 2026-11-15 (do not repeat as new):** whether the Restitution Bond is grounded
+correctly in his and Mullen's account; whether it holds up to carry past harm forward as a debt kept on the
+books; whether the name "reparations bond" fits their program; and two passages for close reading (the pricing
+of coerced labor; slavery in Chapter 1). The question above follows from the second of those: the debt is kept
+on the books, and the new question is who answers for it.
