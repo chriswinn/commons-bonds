@@ -853,3 +853,41 @@ no money set aside. "Outside the framework" was too strong; "read by the framewo
 accurate. A sourced case from her book would give the finding a real-world zero reading in place of the
 thought-experiment colony (candidate cases to be taken from the book itself, not from memory). Limit: agreement
 inside the group does not cover a cost the group places on outsiders.
+
+## 17. The seven, assembled (2026-11-30)
+
+**Author, 2026-11-30: the seven-sentence order "sounds correct."** Recorded as agreement on the order. The
+wording below is the working text sent to the rigor test; it is not ruled.
+
+*Taker:* the party that takes the unit from the commons and sells it, named in each case.
+*Premise.* The claim to be free of a cost one did not agree to lies with the person who would bear it.
+*Scope.* The ledger measures what is owed and unpaid. It does not weigh benefits, and it does not say whether
+a taking was worth it.
+
+1. Take any unit drawn from a commons: a ton, a barrel, an hour, a year of a life. Where there is no unit,
+   take the whole. On one side put the cost the taking causes to anyone who did not knowingly and freely agree
+   to bear it. On the other put what has been paid or set aside toward that cost. The difference is the severed
+   cost. A cost that is known but has no sourced figure is named and left open, not entered as zero.
+2. The costs are found, not assumed. While a commons is plentiful, using it seems to cost nothing; to find what
+   is being used up for free, imagine it scarce. A cost found this way counts only if one party's use leaves
+   less, or worse, for someone else. The list is never finished: a cost not yet found is not a cost of zero.
+   *Note.* One line belongs on the ledger of any stock taken faster than it can replace itself: the unit itself
+   is gone for those who come later. Where the unit has an owner and a price, the owner's rent is the standard
+   measure of that line. Where no rent can be measured, or the loss may be larger than the rent, the line is
+   left open.
+3. Only two things cover a cost: money set against it, or the agreement of the person who bears it. Agreement
+   counts only if that person was at the table when the deal was made, could see the cost, and was free to
+   refuse it. Neither covers more than it reaches.
+4. Money counts only against the cost it was set against. Money paid toward no named cost is shown on its own
+   line. And who pays matters: when someone other than the taker pays for repair, the harm shrinks but the
+   taker's debt does not.
+5. The ledger reads both ways. Looking back, it sets harm done against repair actually paid. Looking ahead,
+   before a deal, it sets the cost expected against what is reserved or knowingly accepted, so that anyone
+   deciding whether to mine, reserve or accept can see costs they would otherwise miss. The date of the reading
+   divides the two, so that no cost is counted on both sides.
+6. Some losses cannot be priced and cannot be undone. The ledger leaves those lines open. Before a deal, the
+   choice then passes to a rule: keep the option, unless what is given up by keeping it is itself too large to
+   bear.
+7. (Held.) The severed cost is owed by the taker. Before a deal it is a reserve set aside per unit as the
+   resource is taken. After the fact it is restitution, [to whoever bore the cost / to whoever still bears the
+   harm and to whoever paid in the taker's place].
