@@ -1143,3 +1143,20 @@ On Darity: the question is squarely his field and is a question of substance, no
 suggestion: one message, not an extra one; the question written out on one page first (slim-core deliverable
 5); the timing and wording are the author's. Anything he says on a call needs his review before use. The
 Darity-note session owns the note file; this session sends nothing.
+
+## 23. Author's rulings, 2026-11-30 (fifth set; recorded as given)
+
+13. **"The taker" is a role; sentence 7 as drafted: YES.** Text: "The severed cost is owed by the taker: the
+    party whose act caused the cost, and whoever answers for that party in law. Before a deal it is a reserve
+    set aside per unit as the resource is taken, or as a single sum where there is no unit. After the fact it
+    is restitution, to whoever is carrying the cost. Where the taker no longer exists, the debt does not end
+    with it. The ledger still carries it, and shows who bears the cost and who holds what was gained. Who then
+    answers for it is decided by law and politics, case by case." Sentence 7 is no longer held. Convention that
+    goes with it: a party that answers for the taker in law (a successor, a bankruptcy trust, an insurer) pays
+    as the taker. This also disposes of the separate question of whether a government that authorized a taking
+    is a taker: it is among the things law and politics assign, and it is put to Darity.
+14. **Draft the one-page question for Darity: YES.** Drafted, not sent:
+    `tools/audits/darity-open-question_taker-as-role_2026-11-30_DRAFT.md`.
+
+Open after this: whether the appendix states the framework's choices openly; final wording (the finding, the
+premise, the scope note, smoothing sentence 1).
