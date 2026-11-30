@@ -805,3 +805,28 @@ still undecided.
 Named and left open, with no decision needed now: when a "yes" is free; consent by a government for a
 community; a reserve against catastrophe; who judges "too large to bear"; how old money and old harm are
 brought to the reading date.
+
+## 16. Discussion, 2026-11-30: sentence 5 folded in; a seven-sentence order (discussion draft, NOT ruled)
+
+The author read sentences 1 and 5 as each covering all costs, then saw that 5 covers one cost only (the unit
+itself, gone for later people). His suggestion: reorganize so the specific cost sits under sentence 1, say that
+the list of costs is not exhaustive, and point to the inversion test as the way costs are found. Proposed order:
+
+1. The ledger (all costs; unchanged from section 15).
+2. How costs are found (was 6): "The costs are found, not assumed. While a commons is plentiful, using it seems
+   to cost nothing; to find what is being used up for free, imagine it scarce. A cost found this way counts
+   only if one party's use leaves less, or worse, for someone else. The list is never finished: a cost not yet
+   found is not a cost of zero."
+3. What covers a cost (was 2).
+4. Money counts only against its own cost; who pays (was 3). Norway's rent is its example.
+5. Both directions (was 4).
+6. The rule for what cannot be priced or undone (was 7).
+7. What is owed (was 8; still held).
+
+Note placed under sentences 1 and 2, not a sentence of its own: "One line belongs on the ledger of any stock
+that will not replace what is taken: the unit itself is gone for those who come later. Where the unit has an
+owner and a price, the owner's rent is the standard measure of that line. Where no rent can be measured, or
+the loss may be larger than the rent, the line is left open."
+
+Caution for the sorting list: a damage line can be filled by the damage done or by the cost of putting things
+back, never both for the same harm.
