@@ -1203,3 +1203,35 @@ Wording only; no claim changed. Nothing applied to the appendix.
     > what is being used up for free, imagine it scarce. Imagining only turns up candidates. A candidate counts
     > only if the taking would in fact leave less of the commons, or leave it worse, for someone else, now or
     > later. The list stays open: a cost not yet found is not a cost of zero.
+
+19. **The note to sentence 2, final wording: YES.** This yes covers the three clauses added after his earlier
+    yes: the scarcity rent, with a gloss in the note itself; only rent saved for those who come later covers
+    the line; and the open-access line, which he made conditional on a source being found (found; below). He
+    chose the split of the third sentence so that a measured rent stands as a floor. His understanding, which
+    the session confirmed: no meaning changed; the split states the intention.
+
+    > *Note.* When that test is met for a stock taken faster than it can replace itself, one line is the unit
+    > itself: it is gone for those who come later. If the unit has an owner and a price, the standard measure
+    > of that line is the scarcity rent (the price less the cost of getting the next unit out), and only rent
+    > saved for those who come later covers it. If no rent can be measured, the line is left open. If the loss
+    > may be larger than the rent, the rent is entered as a floor and the rest is left open. And if the stock
+    > is open to all, a rent of zero is not a loss of zero.
+
+    **Source for the open-access line (read in the fetched text, 2026-11-30).** World Bank and FAO, *The
+    Sunken Billions: The Economic Justification for Fisheries Reform* (Washington, DC: World Bank, 2009; ISBN
+    978-0-8213-7790-1). Appendix 1: "Under conditions of open access, the supply is not restricted and the
+    quantity of extraction will be at y0 which corresponds to no rents at all" (PDF page 84). Section 5.2.3:
+    "the net benefits from use of common pool resources, such as fish stocks, will tend to dissipate (Gordon
+    1954; Hardin 1968)" (PDF page 78). For rent near zero beside a depleted stock: Gordon R. Munro, *From Drain
+    to Gain in Capture Fisheries Rents: A Synthesis Study* (Rome: FAO, 2010), p. 20, on the Japanese squid
+    fishery: "The rent from the fishery is negligible and the biomass is estimated to be no more than 10
+    percent of the economically optimal level (Hoshino and Matsuda, 2007, p. 25)." **Still to do before the
+    appendix cites it:** printed page numbers for the World Bank book (the numbers above are PDF pages);
+    Gordon (1954), *Journal of Political Economy* 62(2), is the origin and has **not** been read, only its
+    description in a 2024 history-of-thought article and the World Bank's citation.
+
+    **Discussion with the ruling (not a ruling).** He noted that in almost every case here the cost exceeds the
+    rent. Session's reply: true of the whole ledger, because other lines (health, land, water, carbon) sit
+    beside this one; that comes from sentence 1. The note's "the loss may be larger than the rent" is narrower:
+    it is about this one line only, the unit gone for later people, where nothing can replace what was taken.
+    For the sorting list: what counts as rent "saved" (a fund clearly; public spending arguable).
