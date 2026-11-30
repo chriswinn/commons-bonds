@@ -891,3 +891,119 @@ a taking was worth it.
 7. (Held.) The severed cost is owed by the taker. Before a deal it is a reserve set aside per unit as the
    resource is taken. After the fact it is restitution, [to whoever bore the cost / to whoever still bears the
    harm and to whoever paid in the taker's place].
+
+## 18. Rigor test of the seven (2026-11-30): economist referee and mathematician's check
+
+Two independent agents, each given only the section 17 text, each told to sort every problem as M (a misreading
+clearer wording prevents; claim sound), G (a genuine gap), or C (a choice or convention to state), and not to
+propose changing a claim where M applies. Literature remarks by either reader were from memory and are not
+relied on. Report only; nothing ruled.
+
+### Result in one line
+
+No sentence fails. The identity behind sentences 4 and 7 checks out exactly. Two words are doing double duty
+and need the author's decision; the rest is wording, plus a list of computing conventions that belong in the
+appendix and not in the sentences.
+
+### Found by both readers independently
+
+| Finding | Kind | Fix |
+|---|---|---|
+| **"Severed cost" names two amounts.** Sentence 1 subtracts what anyone paid (harm still unrepaired). Sentence 7 says the taker owes it (the taker's unpaid debt). They differ whenever someone else paid. | **Author's decision** | Pick which amount carries the name. Session's recommendation: the taker's unpaid debt. A cost the public paid was still cut off from the taker, which is what "severed" means; the harm still unrepaired is shown beside it. Note: the current appendix subtracts both and reports the payer split, so this is a change to its definition. |
+| **Agreement sits on both sides.** Sentence 1 leaves agreed costs off the cost side; sentences 3 and 5 count agreement as cover. The shortfall comes out the same, the reported cost does not. Flagged in every read so far. | M | Sentence 1 counts every cost and puts agreement with the cover. The sentence still defines the term on its own. One test for agreement, stated once (sentence 3's). |
+| **Open lines.** With any line open the total is a floor, not a figure. Sentence 7 says an open line "is owed" with no amount. | M | Say "the total is a floor." Say an open line is a debt without a figure. |
+| **Overpaid lines.** Paid more than the cost gives a negative difference. | M | The shortfall is never below zero on a line; any excess is shown on its own line. |
+| **The reading date.** Does it sort by when the unit was taken or when the harm arrives? Harm still to come from a ton already burned fits neither "harm done" nor "before a deal." | C | State it. Session's recommendation: by the taking. Looking back covers everything already taken, including harm yet to arrive; looking ahead covers what has not been taken. |
+
+### Economist's further findings
+
+- **Sentence 2 lets in ordinary market losses (G, fixed by wording).** A mine that undercuts its neighbour leaves
+  the neighbour "worse." The loss must come through the commons itself, not through prices. Also say in which
+  world the test is run: imagining finds candidates; a candidate counts only in the world as it is.
+- **Sentence 2's benchmark (C).** "Less than before" or "less than otherwise." For a fishery fished below its
+  renewal rate, later people lose nothing, but other boats today catch less per day's work than they otherwise
+  would. So the earlier answer "no cost" holds for later people only. Among present users there can be a cost,
+  which a self-governing fishery settles by agreement.
+- **The note opens a line for asteroid iron (M).** It applied to any non-renewing stock regardless of the test.
+  Add "where that test is met."
+- **The note: which rent, and who is covered (M).** Scarcity rent (price less the cost of getting the next unit
+  out), not all profit. Rent paid to a present owner does not reach later people; only rent saved for them
+  covers the line. Under open access a rent of zero is not a loss of zero.
+- **Taker "and sells it" (M).** Excludes anyone who takes and uses, and quietly settles the burner question the
+  author holds open. "Takes it, to sell or to use."
+- **Sentence 3: repair in kind (M).** Rebuilding a reef is not "money." "Money or repair set against it."
+- **"Commons" used of the source and of the thing harmed (C).** Coal is owned. Already on the open list: define
+  the word once.
+- **Appendix conventions, not sentences (C):** the baseline for "causes" (a town's decline against which
+  alternative); the discount rate and the treatment of uncertain harm; whether a reserve is a pooled premium or
+  a deposit topped up (Deepwater); whether a statistical life is a priced line or an open one.
+
+### Mathematician's further findings
+
+- **The identity holds.** With cost counted k, taker's repair p, taker's reserve r, others' repair q: harm
+  remaining h = k − p − q; debt remaining d = k − p − r; and d + r = h + q. Sentence 7's two payees (those still
+  bearing harm; those who paid in the taker's place) receive exactly the taker's debt, nothing twice, given
+  three conventions: repair is counted at the cost it removes, not the money spent; reimbursement of others is
+  capped at the cost; a bearer who repairs for himself is counted once.
+- **Line size matters (C).** Because lines are never netted and never go below zero, splitting a line can only
+  raise the total and merging can only lower it. The smallest line must be defined: one cost, one bearer or
+  class of bearers, one side of the reading date.
+- **Per unit (M).** The ledger is kept for the whole case; a per-unit figure is the case total divided by the
+  units taken in the same period. A per-unit figure is an allocation where harm is not proportional to units.
+- **Two kinds of open (M).** Open pending a source (sentence 1) and open for good (sentence 6). Same arithmetic,
+  different standing; tag them.
+- **Seventeen conventions** two people would need in order to compute the same ledger from the same sources
+  (line size; entry types; price year, rate and valuation date; splitting a payment that names two costs;
+  several takers; the taker's own costs; rent definition; and others). These go to the sorting list as the
+  outline of a "how the ledger is computed" section.
+
+### Verdict by sentence
+
+| # | Verdict |
+|---|---|
+| Taker | Wording |
+| 1 | Wording, after the author decides which amount is "the severed cost" |
+| 2 | Wording (through the commons, not through prices; in the world as it is); one benchmark to state |
+| Note | Wording |
+| 3 | Wording |
+| 4 | Holds |
+| 5 | One convention to state (sort by the taking) |
+| 6 | Wording |
+| 7 | Holds by the identity; held for the author's other decisions |
+
+### Revision 5: the seven with the wording fixes written in (PROPOSED; brackets are the author's decisions)
+
+*Taker:* the party that takes the unit, to sell or to use, named in each case.
+
+1. Take any unit drawn from a commons: a ton, a barrel, an hour, a year of a life. Where there is no unit,
+   take the whole. On one side put every cost the taking causes. On the other put what [the taker / anyone]
+   has paid or set aside toward that cost, and what the person bearing it knowingly and freely agreed to bear.
+   The shortfall, never below zero on any line, is the severed cost. [What others have paid is shown beside
+   it.] A cost that is known but has no sourced figure is named and left open, not entered as zero, so the
+   total is a floor.
+2. The costs are found, not assumed. While a commons is plentiful, using it seems to cost nothing; to find what
+   is being used up for free, imagine it scarce. Imagining only finds candidates. A candidate counts only if,
+   in the world as it is, one party's use leaves less of the commons, or leaves it worse, for someone else, now
+   or later. The list is never finished: a cost not yet found is not a cost of zero.
+   *Note.* Where that test is met for a stock taken faster than it can replace itself, one line is the unit
+   itself, gone for those who come later. Where the unit has an owner and a price, the scarcity rent is the
+   standard measure of that line, and only rent saved for those who come later covers it. Where no rent can be
+   measured, or the loss may be larger than the rent, the line is left open. Where a stock is open to all, a
+   rent of zero is not a loss of zero.
+3. Only two things cover a cost: money or repair set against it, or the agreement of the person who bears it.
+   Agreement counts only if that person was at the table when the deal was made, could see the cost, and was
+   free to refuse it. Neither covers more than it reaches.
+4. Money counts only against the cost it was set against. Money paid toward no named cost is shown on its own
+   line. And who pays matters: when someone other than the taker pays for repair, the harm shrinks but the
+   taker's debt does not. (Unchanged.)
+5. The ledger reads both ways. Looking back, it sets the cost of what has been taken against what has actually
+   been paid or set aside. Looking ahead, before a deal, it sets the cost expected against what is reserved or
+   knowingly accepted, so that anyone deciding whether to mine, reserve or accept can see costs they would
+   otherwise miss. The date of the reading divides the two, so that no cost is counted on both sides. [Harm
+   still to arrive from what has already been taken belongs to the look back.]
+6. Some losses cannot be priced and cannot be undone. The ledger leaves those lines open for good. An open
+   line is a debt without a figure: nothing on the ledger discharges it. Before a deal, the choice passes to a
+   rule: keep the option, unless what is given up by keeping it is itself too large to bear.
+7. (Held.) The severed cost is owed by the taker. Before a deal it is a reserve set aside per unit as the
+   resource is taken, or as a single sum where there is no unit. After the fact it is restitution, [to whoever
+   bore the cost / to whoever still bears the harm and to whoever paid in the taker's place].
