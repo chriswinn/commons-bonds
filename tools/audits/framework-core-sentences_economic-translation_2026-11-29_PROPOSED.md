@@ -1024,3 +1024,52 @@ party steps in, the debt does not shrink, it becomes owed to that party; where a
 part of the harm, the harm still unrepaired is less than the total. Session's reply: the mechanics are right,
 and they imply two different amounts once anyone other than the taker pays (Libby cleanup: harm repaired, about
 $350 million still owed by the taker to the public). The name "severed cost" can sit on only one of them.
+
+## 20. Author's rulings, 2026-11-30 (second set; recorded as given), and Revision 6
+
+5. **Severed cost = total cost less what the taker has covered, owed to whoever carries it: YES.** "Covered"
+   means paid or set aside by the taker, or knowingly and freely agreed to by the bearer. When someone else
+   pays, the cost has moved onto them, not gone; it stays in the severed cost. (This replaces the current
+   appendix's definition, which subtracts everyone's payments; case figures to be re-read at the sorting list.)
+6. **Sentence 2: "would in fact leave less" for "in the world as it is": YES.**
+7. **Sentence 3: "what is set against it" for "money or repair set against it": YES.** Sentence 4 follows.
+8. The taker "to sell or to use": he raised the same point himself (Ostrom's fishers eat part of the catch).
+
+**Not ruled:** whether the reading date sorts by the taking (he asked for an explanation).
+
+### Revision 6: the seven with the rulings written in (remaining brackets are undecided)
+
+*Taker:* the party that takes the unit, to sell or to use, named in each case.
+
+1. Take any unit drawn from a commons: a ton, a barrel, an hour, a year of a life. Where there is no unit,
+   take the whole. On one side put every cost the taking causes. On the other put what the taker has covered:
+   what the taker has paid or set aside toward that cost, and what the person bearing it knowingly and freely
+   agreed to bear. What is left, never below zero on any line, is the severed cost. It is owed by the taker to
+   whoever is carrying it. When someone else pays, the cost has moved, not gone. A cost that is known but has
+   no sourced figure is named and left open, not entered as zero, so the total is a floor.
+2. The costs are found, not assumed. While a commons is plentiful, using it seems to cost nothing; to find what
+   is being used up for free, imagine it scarce. Imagining only finds candidates. A candidate counts only if
+   the use would in fact leave less of the commons, or leave it worse, for someone else, now or later. The list
+   is never finished: a cost not yet found is not a cost of zero.
+   *Note.* Where that test is met for a stock taken faster than it can replace itself, one line is the unit
+   itself, gone for those who come later. Where the unit has an owner and a price, the scarcity rent is the
+   standard measure of that line, and only rent saved for those who come later covers it. Where no rent can be
+   measured, or the loss may be larger than the rent, the line is left open. Where a stock is open to all, a
+   rent of zero is not a loss of zero.
+3. Only two things cover a cost: what is set against it, or the agreement of the person who bears it.
+   Agreement counts only if that person was at the table when the deal was made, could see the cost, and was
+   free to refuse it. Neither covers more than it reaches.
+4. What is set against a cost counts only against that cost. What is paid toward no named cost is shown on its
+   own line. And who pays matters: when someone other than the taker pays for repair, the harm shrinks but the
+   taker's debt does not.
+5. The ledger reads both ways. Looking back, it sets the cost of what has been taken against what has actually
+   been paid or set aside. Looking ahead, before a deal, it sets the cost expected against what is reserved or
+   knowingly accepted, so that anyone deciding whether to mine, reserve or accept can see costs they would
+   otherwise miss. The date of the reading divides the two, so that no cost is counted on both sides. [Harm
+   still to arrive from what has already been taken belongs to the look back.]
+6. Some losses cannot be priced and cannot be undone. The ledger leaves those lines open for good. An open
+   line is a debt without a figure: nothing on the ledger discharges it. Before a deal, the choice passes to a
+   rule: keep the option, unless what is given up by keeping it is itself too large to bear.
+7. (Held.) The severed cost is owed by the taker. Before a deal it is a reserve set aside per unit as the
+   resource is taken, or as a single sum where there is no unit. After the fact it is restitution, to whoever
+   is carrying the cost.
