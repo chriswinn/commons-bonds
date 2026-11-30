@@ -1172,3 +1172,23 @@ premise, the scope note, smoothing sentence 1).
 
 Session closed here on the session's recommendation that final wording start fresh. Handoff:
 `tools/workstream-handoffs/commons-bonds-session-handoff-2026-11-30_v1.0.6.html`.
+
+## 25. Final wording phase (begun 2026-11-30, new session): rulings recorded as given
+
+Wording only; no claim changed. Nothing applied to the appendix.
+
+17. **Sentence 1, final wording: YES** (the split into a five-sentence definition and four sentences after it;
+    "of a ledger"; "anywhere along the unit's life," which states ruling 10's reading in the sentence itself).
+    His note with the yes: he assumes a ledger is also a good way to give an example equation. Session's
+    answer: yes; the ledger is the equation, line by line (severed cost = the sum, over the lines, of each
+    cost less what the taker has covered on that line, with no line below zero).
+
+    > Take any unit drawn from a commons: a ton, a barrel, an hour, a year of a life. Where there is no unit,
+    > take the whole. On one side of a ledger, put every cost the taking causes, anywhere along the unit's
+    > life. On the other, put what the taker has covered: what the taker has paid or set aside toward each
+    > cost, and what the person bearing a cost knowingly and freely agreed to bear. What is left is the
+    > severed cost.
+    >
+    > It is counted line by line, and no line falls below zero. The taker owes it to whoever is carrying it.
+    > When someone else pays, the cost has moved, not gone. A known cost with no sourced figure is named and
+    > left open, not entered as zero, so the total is a floor.
