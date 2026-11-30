@@ -830,3 +830,16 @@ the loss may be larger than the rent, the line is left open."
 
 Caution for the sorting list: a damage line can be filled by the damage done or by the cost of putting things
 back, never both for the same harm.
+
+### Renewable stocks tested against section 16 (2026-11-30; discussion)
+
+Fish taken slower than the stock renews: no line for the unit itself; the second sentence's stopping rule says
+no cost (no one is left with less). Other costs of the fishing (bycatch, damaged seabed) are still sentence 1.
+Fish taken faster than the stock renews: the line applies. One wording gap found: the note said "any stock that
+will not replace what is taken," which reads as coal only. Proposed: "any stock taken faster than it can
+replace itself." Measure: rent where there is an owner or a traded quota (quota prices as a rent measure: from
+memory, unverified); open where the fishery is open to all, because the rent has been competed away. Past the
+point where the stock can no longer recover: before a deal, the rule for losses that cannot be undone; after
+the fact, a damage line under sentence 1 (the oyster reef in §11.12 is this case). The per-unit loss is not
+constant near collapse; such a case is read as a whole. Fishers who govern their own fishery are Ostrom's
+ground, which the appendix already sets outside the framework.
