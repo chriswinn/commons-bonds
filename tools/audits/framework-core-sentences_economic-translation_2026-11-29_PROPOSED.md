@@ -843,3 +843,13 @@ point where the stock can no longer recover: before a deal, the rule for losses 
 the fact, a damage line under sentence 1 (the oyster reef in §11.12 is this case). The per-unit loss is not
 constant near collapse; such a case is read as a whole. Fishers who govern their own fishery are Ostrom's
 ground, which the appendix already sets outside the framework.
+
+### Ostrom's ground (2026-11-30; discussion)
+
+Author's question: can the framework speak about what Ostrom covered, and does it agree with her? Session's
+view: yes and yes. Read on the ledger, her working commons are cases where those who take are those who bear,
+they can see the cost, and they make the rules, so agreement covers the cost and the severed cost is zero with
+no money set aside. "Outside the framework" was too strong; "read by the framework as covered by agreement" is
+accurate. A sourced case from her book would give the finding a real-world zero reading in place of the
+thought-experiment colony (candidate cases to be taken from the book itself, not from memory). Limit: agreement
+inside the group does not cover a cost the group places on outsiders.
