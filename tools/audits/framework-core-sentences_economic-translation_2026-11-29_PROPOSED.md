@@ -1097,3 +1097,15 @@ the unit's life.
 3. Whether a government that authorized and enforced a taking is itself a taker (for Darity).
 4. Whether the appendix states the premise and the rule against offsetting as the framework's choices.
 5. Wording: the finding; the premise; the scope note; smoothing sentence 1.
+
+### Two corrections after ruling 10 (2026-11-30; session's own)
+
+- **A unit still has one total.** Section 21's discussion said there would be no single per-unit figure. Wrong:
+  the unit's ledger adds every sourced line along its life into one figure, read as "at least," with the open
+  lines named beside it. What changed is that the debt is owed by more than one party.
+- **Norway's carbon line must be re-read.** With carbon owed by the burner, what burners have paid toward it
+  counts (carbon taxes and emission permits in the countries where the oil is burned). "Nothing set against
+  the carbon" may no longer be true for all of it. The IMF's fuel accounts are a candidate source for what was
+  charged. For the sorting list; not yet checked.
+- No figure is entered for costs not yet found. The total is stated as a floor and the open lines are named;
+  a number for unknown costs would be an unsourced number.
