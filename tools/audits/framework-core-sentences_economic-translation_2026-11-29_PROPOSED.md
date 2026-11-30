@@ -1192,3 +1192,14 @@ Wording only; no claim changed. Nothing applied to the appendix.
     > It is counted line by line, and no line falls below zero. The taker owes it to whoever is carrying it.
     > When someone else pays, the cost has moved, not gone. A known cost with no sourced figure is named and
     > left open, not entered as zero, so the total is a floor.
+
+18. **Sentence 2, final wording: YES** (the body; the note is ruled separately). This yes includes the two
+    clauses added after his earlier yes: "Imagining only turns up candidates" (reworded from "only finds
+    candidates") and "of the commons." Discussion before the ruling: "The list is never finished" made him
+    pause; "stays open" replaces it. "Found" is kept over "sourced": the line is about costs nobody has yet
+    identified, and sentence 1 already covers costs that are known but have no sourced figure.
+
+    > The costs are found, not assumed. While a commons is plentiful, using it seems to cost nothing. To find
+    > what is being used up for free, imagine it scarce. Imagining only turns up candidates. A candidate counts
+    > only if the taking would in fact leave less of the commons, or leave it worse, for someone else, now or
+    > later. The list stays open: a cost not yet found is not a cost of zero.
