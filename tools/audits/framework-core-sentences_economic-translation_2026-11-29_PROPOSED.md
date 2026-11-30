@@ -1109,3 +1109,16 @@ the unit's life.
   charged. For the sorting list; not yet checked.
 - No figure is entered for costs not yet found. The total is stated as a floor and the open lines are named;
   a number for unknown costs would be an unsourced number.
+
+## 22. Author's ruling, 2026-11-30 (fourth set; recorded as given)
+
+12. **The headline is the ledger reading, led by price against full cost; the integral stays as a definition
+    only: YES.** This reverses the 2026-11-11 decision that the integral is the headline; the trigger is the
+    formula domain audit and rulings 3, 5 and 10. The price-against-cost pairing for McDowell stays in form
+    (1960 mine-mouth price beside a sourced floor in today's dollars, no ratio taken); the figure is fixed at
+    the sorting list. Author's stated use: price per unit against full cost per unit, compared across
+    alternatives, for a person, community, company or country deciding before a deal. Session's two conditions
+    for that use: the alternative gets its own ledger; the ledger shows cost, not benefit.
+
+Open after this ruling: the debt when the taker no longer exists (sentence 7); whether a government that
+authorized and enforced a taking is a taker; stating the framework's choices openly; final wording.
