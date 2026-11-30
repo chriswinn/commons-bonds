@@ -308,3 +308,21 @@ The log now names 138 requests by sessions and the author together (126 + 12).
 - **2026-11-26.** The 2026 Trustees Report read; A7 done.
 - **2026-11-26.** Zhang et al. (2022) read in full; three leads added to B1.
 - **2026-11-26.** List started.
+
+## Added 2026-11-30 (slim core, step 1)
+
+To find or request; nothing below has been read in full unless it says so. Context:
+`tools/audits/framework-core-sentences_economic-translation_2026-11-29_PROPOSED.md`.
+
+- **Ostrom, *Governing the Commons* (1990): a pair of cases** (author's yes, 2026-11-30). One commons that works
+  under its users' own rules, to read as zero on the ledger by agreement; and one fishery or other commons
+  taken past renewal, from her book if it has one, otherwise a documented collapse from another source. Cases to
+  be chosen from the book itself, not from memory.
+- Pearce and Atkinson (1993), *Ecological Economics* 8(2): 103–108. Abstract only so far; paywalled.
+- Bishop (1978), *American Journal of Agricultural Economics* 60(1): 10–18. Abstract only; the 1977 Wisconsin
+  staff paper behind it has been read in full.
+- Ready and Bishop (1991), *American Journal of Agricultural Economics* 73(2): 309–312. Abstract only.
+- Ciriacy-Wantrup, *Resource Conservation: Economics and Policies* (1952; later editions). Secondary accounts only.
+- Black, Liu, Parry and Vernon (2023), IMF Working Paper 23/169. Read through a fetch (two-thirds verbatim);
+  the PDF itself to be read before it is cited.
+- **2026-11-30.** Six items added from the slim-core session.

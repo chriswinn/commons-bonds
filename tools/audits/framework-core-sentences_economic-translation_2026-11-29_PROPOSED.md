@@ -1007,3 +1007,20 @@ appendix and not in the sentences.
 7. (Held.) The severed cost is owed by the taker. Before a deal it is a reserve set aside per unit as the
    resource is taken, or as a single sum where there is no unit. After the fact it is restitution, [to whoever
    bore the cost / to whoever still bears the harm and to whoever paid in the taker's place].
+
+## 19. Author's rulings, 2026-11-30 (given in chat; recorded as given)
+
+1. **Seven-sentence order: YES.**
+2. **New second sentence: YES.** Given to the section 16 wording. Revision 5 (section 18) later added three
+   clarifying clauses to it ("Imagining only finds candidates"; "in the world as it is"; "of the commons");
+   those have not had his yes.
+3. **Reworded note (replacing the old sentence 5): YES.** Given to the wording "any stock taken faster than it
+   can replace itself." Revision 5's additions to the note (scarcity rent; only rent saved covers; open access)
+   have not had his yes.
+4. **Ostrom pair on the sources list: YES.** Added to `sources-to-find_master-list_2026-11-26.md`.
+
+**Not a ruling; his understanding, stated for checking:** unrepaired harm is the taker's debt; when a third
+party steps in, the debt does not shrink, it becomes owed to that party; where a bond or a third party repairs
+part of the harm, the harm still unrepaired is less than the total. Session's reply: the mechanics are right,
+and they imply two different amounts once anyone other than the taker pays (Libby cleanup: harm repaired, about
+$350 million still owed by the taker to the public). The name "severed cost" can sit on only one of them.
