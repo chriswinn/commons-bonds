@@ -1263,3 +1263,16 @@ cost"); (b) sentence 4's last sentence against sentence 1's "the cost has moved,
 place that says nothing else covers a cost) and sentence 4's opening (the rule against offsetting, one of the
 framework's stated choices). Sentence 3's old last line ("Neither covers more than it reaches") is proposed
 for cutting as redundant with sentence 1; not yet ruled.
+
+20. **Sentence 3, final wording: YES (2026-12-01).** "In only two ways… or" replaces "Only two things… or";
+    the last line ("Neither covers more than it reaches") is cut as redundant with sentence 1. "Alone or
+    together" was considered and left out for readability. With it goes a line for the economic translation
+    beside the sentence, not for the plain text: cover may be partial, and the two may combine on one cost.
+
+    > A cost can be covered in only two ways: by what is set against it, or by the agreement of the person who
+    > bears it. Agreement counts only if that person was at the table when the deal was made, could see the
+    > cost, and was free to refuse it.
+
+    **To word with the premise and the scope note (his suggestion, 2026-12-01; session agrees):** one line
+    ahead of the seven saying they are read as a set, so that no sentence is quoted against the others.
+    Session's working draft: "The seven are read together; none stands alone."
