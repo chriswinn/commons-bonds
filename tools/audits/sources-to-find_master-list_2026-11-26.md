@@ -350,3 +350,10 @@ To find or request; nothing below has been read in full unless it says so. Conte
   state's site refused the session twice (HTTP 403, "Access Denied"). The author says it studies two sites in
   this area; that is his description, unverified. Needs his saved PDF of the page and of any report or data
   file it links to.
+  **Read 2026-12-01 from his saved PDF, with EPA's 2014 assessment results page (which a session can open):**
+  `research/citations/newport-news-coal-dust_deq-tame-and-epa-nata_verification-and-quotes_2026-12-01.md`.
+  The two sites are Lambert's Point (Norfolk) and the Southeast Community (Newport News). DEQ says
+  particulates are below the national standard and the metals are what the project will measure; no results
+  on the page. **Still to get:** the page's ten FAQ answers and the meeting materials (collapsed in his copy;
+  expand each before saving); the census tracts for both communities, then EPA's tract files, to check
+  "approximately 30 per million."
