@@ -1276,3 +1276,12 @@ for cutting as redundant with sentence 1; not yet ruled.
     **To word with the premise and the scope note (his suggestion, 2026-12-01; session agrees):** one line
     ahead of the seven saying they are read as a set, so that no sentence is quoted against the others.
     Session's working draft: "The seven are read together; none stands alone."
+
+21. **Sentence 4, final wording: YES, as it stands (2026-12-01).** No change. The session proposed two
+    rewordings and withdrew both after his correction, recorded here as a rule for this phase: **the check is
+    whether each word adds value, not whether a phrase repeats; helpful repetition stays; a sentence that
+    already works is left alone and the session says so.**
+
+    > What is set against a cost counts only against that cost. What is paid toward no named cost is shown on
+    > its own line. And who pays matters: when someone other than the taker pays for repair, the harm shrinks
+    > but the taker's debt does not.
