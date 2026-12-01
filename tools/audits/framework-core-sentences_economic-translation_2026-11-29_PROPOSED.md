@@ -1312,3 +1312,20 @@ for cutting as redundant with sentence 1; not yet ruled.
     and no one is left to decide (an abandoned mine draining acid).
     **For the economic translation, not the plain text:** the stockpile example; a cost from an act not yet
     done belongs to the look ahead even where the unit has already been taken.
+
+24. **Sentence 6, final wording: YES, as discussed and recommended (2026-12-01).** This yes covers "open for
+    good" (added after his earlier yes). "Nothing on the ledger discharges it" is cut: it repeated "open for
+    good," it was untrue of sentence 1's open lines (which can be sourced and paid), and it sat badly with
+    sentence 3 (the bearer's agreement covers a cost). "An open line is a debt without a figure" is folded
+    into the second sentence at his suggestion, so that it speaks of these lines only. "Priced" is kept over
+    "figure" in the first sentence: he judged, and the session agreed, that the two draw the same objection
+    from an economist; the answer to that objection is that this is one of the framework's stated choices,
+    with the safe minimum standard as prior work, not a choice of word. "Keep the option open" was considered
+    and rejected, because "open" is the set's word for a line with no figure.
+
+    > Some losses cannot be priced and cannot be undone. The ledger leaves those lines open for good, as debts
+    > without a figure. Before a deal, the choice passes to a rule: keep the option, unless what is given up
+    > by keeping it is itself too large to bear.
+
+    **For the economic translation, not the plain text:** "cannot be priced" means no sourced figure exists
+    or can exist.
