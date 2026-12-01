@@ -1285,3 +1285,30 @@ for cutting as redundant with sentence 1; not yet ruled.
     > What is set against a cost counts only against that cost. What is paid toward no named cost is shown on
     > its own line. And who pays matters: when someone other than the taker pays for repair, the harm shrinks
     > but the taker's debt does not.
+
+22. **Sentence 5, final wording: YES, as recommended and discussed (2026-12-01).** Six changes, all his yes:
+    "take" for "mine"; "or knowingly accepted" added to the look back (both directions now count agreement, as
+    sentence 1 does); a purpose clause for the look back ("so that what is still owed can be seen"; his point
+    that the backward use deserved stating); "what has been done" for "what has been taken"; and the last
+    line reworded, "harm" becoming "a cost" and "what has already been taken" becoming "an act already done."
+
+    > The ledger reads both ways. Looking back, it sets the cost of what has been done against what has
+    > actually been paid, set aside or knowingly accepted, so that what is still owed can be seen. Looking
+    > ahead, before a deal, it sets the cost expected against what is reserved or knowingly accepted, so that
+    > anyone deciding whether to take, reserve or accept can see costs they would otherwise miss. The date of
+    > the reading divides the two, so that no cost is counted on both sides. A cost still to arrive from an
+    > act already done belongs to the look back.
+
+23. **Ruling 9 amended (2026-12-01): "Each cost is sorted by the date of the act that causes it"** (his
+    wording), in place of "the reading date sorts by the taking." Reason, his: costs keep being created at
+    each point along a unit's life, and each later act can still be decided. Ruling 9 was given before ruling
+    10 made the ledger follow the unit through several acts; the two had not been reconciled. Where the taking
+    is the only act the result is unchanged. The same item in the list of the framework's choices takes this
+    wording. Cases worked in discussion: coal burned last year, damage still unfolding (look back); dust
+    breathed, illness later (look back); coal mined and stockpiled (mining and holding so far, look back;
+    burning, look ahead). **His correction, recorded:** holding is not "doing nothing"; a stockpile sheds dust
+    for as long as it sits (Newport News). A continuing act is split at the reading date like any other.
+    **For the sorting list (computing conventions):** a source that keeps causing cost after the taker is gone
+    and no one is left to decide (an abandoned mine draining acid).
+    **For the economic translation, not the plain text:** the stockpile example; a cost from an act not yet
+    done belongs to the look ahead even where the unit has already been taken.
