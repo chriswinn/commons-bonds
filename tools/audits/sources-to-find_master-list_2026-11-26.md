@@ -345,3 +345,8 @@ To find or request; nothing below has been read in full unless it says so. Conte
   the Dust Solutions study (the 80-foot fence, 89 percent, $12 to $22 million); the health studies behind the
   *Virginian-Pilot* editorial; DEQ's Tidewater Air Monitoring Evaluation project; an export-volume figure;
   anything on the water, the fishery or Hampton (the column says nothing on these).
+  **DEQ project page, link supplied by the author 2026-12-01 (not read):**
+  deq.virginia.gov/news-info/shortcuts/topics-of-interest/tidewater-air-monitoring-evaluation-project. The
+  state's site refused the session twice (HTTP 403, "Access Denied"). The author says it studies two sites in
+  this area; that is his description, unverified. Needs his saved PDF of the page and of any report or data
+  file it links to.
