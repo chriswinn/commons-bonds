@@ -1329,3 +1329,51 @@ for cutting as redundant with sentence 1; not yet ruled.
 
     **For the economic translation, not the plain text:** "cannot be priced" means no sourced figure exists
     or can exist.
+
+25. **The taker, redefined by the act that causes a cost: YES (2026-12-01).** Replaces "the party whose act
+    takes from a commons." Reason: ruling 10 charges each cost to the party whose act causes it (the transfer
+    site handles coal; it does not take it from a commons), and sentence 7 already said "caused the cost."
+    His point, written in: the taker is a long list (slaver, ship's captain, plantation owner; the mining
+    company and the chain after it), so the definition says the role is filled by many. The last clause went
+    through "answers for such a party in law" (he feared it could read as a lawyer), "answers for that party's
+    debts" (he feared it could read as a debt already paid), to plain words.
+
+    > *Taker:* a role, filled by every party whose act causes a cost along the unit's life (whoever takes it,
+    > handles it, sells it or uses it), each for the costs its own act causes, and by whoever is legally
+    > required to pay that party's debts.
+
+    **Two layers, as discussed.** Layer 1, on the ledger as a matter of record: every party whose own act
+    causes a cost. Layer 2, shown but not charged by the ledger: parties who authorized, made possible or
+    gained (a government; a buyer down the chain; an heir); whether they answer is for law and politics
+    (ruling 13; the question drafted for Darity). A party legally required to pay the taker's debts (a
+    successor, a bankruptcy trust, an insurer) pays *as* the taker; anyone else who pays does so *instead of*
+    the taker, and the taker's debt does not shrink (sentence 4).
+
+26. **Sentence 7, final wording: YES (2026-12-01).** Changes: the clause after the colon cut (it repeated the
+    definition); "set aside for each unit" for "set aside per unit as the resource is taken" (his point: when
+    the money is set aside is for policy; "for each unit" says how the amount is measured, not how it is
+    collected); "to whoever is carrying the cost" cut from the restitution line (sentence 1 says who is owed;
+    the form, money or repair, is left open as it is for the reserve); "The ledger still shows" for "The
+    ledger still carries it, and shows"; and the last line widened to "or alongside the taker," restoring
+    "when it is gone, or beside it" from the discussion recorded with ruling 13.
+
+    > The severed cost is owed by the taker. Before a deal it is a reserve set aside for each unit, or as a
+    > single sum where there is no unit. After the fact it is restitution. Where the taker no longer exists,
+    > the debt does not end with it. The ledger still shows who bears the cost and who holds what was gained.
+    > Who answers for it then, or alongside the taker, is decided by law and politics, case by case.
+
+    **For the scope note or the choices (his yes to listing it):** costs are counted as they fall on people,
+    now or later; a harm to a place is counted through those it leaves with less. His prompt: a reef is not a
+    person or a legal entity, so "whoever is carrying the cost" needed checking. "Who" stands because
+    sentence 2 counts a cost only where it leaves less "for someone else."
+    **For the economic translation beside sentence 7:** a unit left in place is not a reserve; it is a unit
+    not taken, and no cost arises on it; in the look ahead it is the alternative, with its own ledger; for
+    losses that cannot be priced or undone it is the option sentence 6 says to keep. A reserve may be in
+    money or in kind. Examples of a party required to pay as the taker: a successor, a bankruptcy trust, an
+    insurer.
+    **For the sorting list:** how Norway's fund is actually fed (session's memory, unverified: the state's
+    yearly net petroleum income through the budget, not a charge per barrel; if so, "$36 a barrel" is an
+    average worked out afterwards); several parties whose acts cause the same cost (count once; how shared).
+
+**All seven sentences, the note and the taker definition now have his yes on final wording. He has not yet
+ruled on the seven as a set.**
