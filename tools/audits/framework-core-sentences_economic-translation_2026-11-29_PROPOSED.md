@@ -1249,3 +1249,17 @@ Wording only; no claim changed. Nothing applied to the appendix.
     fits, as a labelled thought experiment. On the ledger the market rent is the floor; the rest of the line
     is open, not entered as a large number; and because the loss could be neither priced nor undone, sentence
     6 governs before a deal (keep the option).
+
+### Standing step for the final wording phase (author's instruction, 2026-12-01)
+
+At the end of each sentence's questions (and the note's), check that sentence on its own and against all
+seven and the note for anything redundant that can be cut. Report the result with the proposal. First scan of
+the whole set, 2026-12-01 (discussion; nothing ruled): candidates to take up at their own sentences are
+(a) sentence 7's opening, which repeats sentence 1 ("the taker owes it to whoever is carrying it") and the
+taker definition, and the two differ in one word that matters ("takes from a commons" against "caused the
+cost"); (b) sentence 4's last sentence against sentence 1's "the cost has moved, not gone"; (c) sentence 6's
+"open for good" beside "nothing on the ledger discharges it"; (d) sentence 7's "does not end with it" beside
+"the ledger still carries it." Repeats judged deliberate and worth keeping: sentence 3's opening (the only
+place that says nothing else covers a cost) and sentence 4's opening (the rule against offsetting, one of the
+framework's stated choices). Sentence 3's old last line ("Neither covers more than it reaches") is proposed
+for cutting as redundant with sentence 1; not yet ruled.
