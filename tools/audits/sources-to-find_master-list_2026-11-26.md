@@ -331,3 +331,10 @@ To find or request; nothing below has been read in full unless it says so. Conte
   case for a cost that arises in handling, not burning. To source before any use: who operates the site; what
   the neighbourhood air sensors measure and who runs them; any health findings; any finding on the water or
   the fishery nearby. Nothing verified yet; the description so far is the author's own.
+  **Source supplied by the author, 2026-12-01 (not yet read):** *Virginia Mercury*, 13 October 2026,
+  virginiamercury.com/2026/10/13/study-provides-a-remedy-for-coal-dust-in-newport-news-good-luck-getting-terminal-operators-to-pay/
+  (title taken from the address only). The site refused the session twice (HTTP 403, a block on automated
+  readers), so nothing in it is verified; the archive copy was not tried. Needs the author to paste the text
+  or save the page as a PDF, or a later session to try other routes. It names a study; find and read the
+  study itself before any figure is used. His point that it bears on (discussion, sentence 5): a stockpile
+  that is only being held still sheds dust onto the city and the water, so holding is not a cost-free act.
