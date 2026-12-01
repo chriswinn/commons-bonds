@@ -338,3 +338,10 @@ To find or request; nothing below has been read in full unless it says so. Conte
   or save the page as a PDF, or a later session to try other routes. It names a study; find and read the
   study itself before any figure is used. His point that it bears on (discussion, sentence 5): a stockpile
   that is only being held still sheds dust onto the city and the water, so holding is not a cost-free act.
+  **Read 2026-12-01 from the author's saved PDF:**
+  `research/citations/newport-news-coal-dust_chesley-2026_verification-and-quotes_2026-12-01.md`. It is a
+  commentary column. Confirmed there: two terminals, owned by Kinder Morgan and Dominion Terminal Associates
+  (DTA owned by Alpha Metallurgical Resources and Core Natural Resources). **Still to find:** WHRO's report and
+  the Dust Solutions study (the 80-foot fence, 89 percent, $12 to $22 million); the health studies behind the
+  *Virginian-Pilot* editorial; DEQ's Tidewater Air Monitoring Evaluation project; an export-volume figure;
+  anything on the water, the fishery or Hampton (the column says nothing on these).
