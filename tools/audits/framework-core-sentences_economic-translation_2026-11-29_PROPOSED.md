@@ -1789,3 +1789,17 @@ the drafts above.
   Session's caution on the tie meaning: "most people share" is a claim about how widespread bearing is, which
   the chosen cases cannot support (ruling 40); it is the author's framing for the chapters, not a line for
   the seven or the finding.
+- **Names a reader should carry away: session's recommendation (2026-12-02; PROPOSED, nothing ruled).**
+  Three coined names, one per stage, plus "the taker" as a defined plain word: "the inversion test" (find;
+  carried by a guide title beside sentence 2, the sentence unchanged), "severed cost" (count; already in
+  sentences 1 and 7), "commons bond" (owe). Plain handles, not coinages, for the three unnamed contributions:
+  the agreement test, no offsetting, an open line. Nothing named for the two items not yet checked against
+  the literature (rulings 10 and 25; ruling 36). **Found while checking (appendix v2.0.1, text search):**
+  "Commons Bond" is never defined in the appendix; it appears only as the title. The appendix defines an
+  Accountability Bond (what was set against the cost, by an instrument or by the bearer's informed and free
+  consent, Def 1.7), a Restitution Bond (backward, Def 1.12) and a Foreclosure Bond (forward), and lists
+  "accountability gap" beside "severed cost" among its defined terms. So carrying "commons bond" needs a
+  definition first, which is a ruling on substance (session's suggestion as a point only: the name for what
+  sentence 7 describes, a reserve before a deal and restitution after). **For the sorting list:** whether
+  "accountability gap" and "severed cost" are two names for one thing; what becomes of Accountability Bond,
+  Restitution Bond and Foreclosure Bond beside the seven's plain words ("covered," "reserve," "restitution").
