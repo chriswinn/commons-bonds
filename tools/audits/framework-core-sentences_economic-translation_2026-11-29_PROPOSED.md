@@ -1408,6 +1408,20 @@ opening line.
     which he did not change: for people who come later only the first half can apply (they cannot be at the
     table, so the taker must cover the cost); sentence 3 already says this, so nothing is added to the choice.
 
+28. **Choice 2: YES, it belongs among the choices, in new wording (2026-12-02, second session).** Replaces
+    "Costs are counted as they fall on people, now or later."
+
+    > **A cost is counted only if someone bears it, now or later.** A harm to a place is counted through
+    > those it leaves with less.
+
+    Two gaps he found. (a) "As they fall" can be read as "when they fall," which contradicts sentence 5 and
+    choice 5 (expected costs are entered before they arrive; costs are sorted by the date of the act). (b)
+    "People" or "a person" decides which beings can bear a cost; his point was that the framework should work
+    whoever is made to carry the cost, on Earth or on an asteroid (Chapter 7). "Someone" is sentence 2's own
+    word and draws only the intended boundary: a cost needs a bearer, and a place is not a bearer.
+    **Session's suggestions, NOT ruled:** put "who counts as someone" (animals are the earthly case) on the
+    list of questions named and left open; leave "the person" in sentences 1 and 3 as it is.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
