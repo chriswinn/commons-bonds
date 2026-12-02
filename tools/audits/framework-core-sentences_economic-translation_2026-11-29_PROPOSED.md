@@ -1610,6 +1610,14 @@ is personal and cannot be given on another's behalf. Full exchange:
     (Norway's rent line; a sourced Ostrom case, section 16), and Norway's carbon line (section 21's
     correction). The drafts in sections 12, 13 and 14 are superseded as to shape.
 
+41. **The premise is stated once: option A, YES (2026-12-02, third session). The point only; no wording is
+    ruled.** The premise appears as choice 1 and gets no line of its own ahead of the seven. The line ahead
+    of the seven (working draft: "The seven are read together; none stands alone") also tells the reader that
+    the framework's choices follow the seven: a pointer, not a second statement. Reason: sentences 1 and 3
+    already work from the premise; a second wording of the most contested line gives a critic two targets;
+    the pointer meets the wish to have the choice visible up front. Section 13's separate premise line is
+    superseded.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
