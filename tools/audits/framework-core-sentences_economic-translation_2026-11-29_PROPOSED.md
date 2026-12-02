@@ -1745,3 +1745,34 @@ question says why a reader would ask.
 
 **Open for his ruling when he returns:** print titles, questions, both or neither; the name; then his marks on
 the drafts above.
+
+### Discussion, 2026-12-02 (third session, continued; NOT rulings): what the seven are, and coined terms
+
+- **What the seven are, his words:** the summary of the entire framework, the thing one would go over with a
+  class, a colleague or at dinner, then go deeper where warranted. A reader should be able to follow them to
+  draw up a ledger, but the discussion of the seven is also where "cost severance" and "the inversion test"
+  get explained. Session's reading: sentence 1 is the whole in small; 2 to 7 each answer a question it
+  raises (which costs; what covers; as of when; what if it can never be priced; who owes). The seven are not
+  one kind of thing (a definition, a method with a test, a test, an accounting rule, a reading instruction, a
+  limit with a rule, a consequence), so "steps," "rules" or "tests" is each true of some and false of
+  others. The session withdrew its claim that "steps" fails for want of an order; it fails because sentence 1
+  is the result and because it promises a mechanical answer.
+- **Coined terms in the seven as worded:** "the severed cost" (defined in place) and "the taker" (defined
+  beside the seven). Not in the seven: "the inversion test" (sentence 2 does it in plain words), "commons
+  bond," "restitution bond," "cost severance," the taxonomy. **Gap raised, not checked against the appendix's
+  definition:** the book's title term, "bond," is absent from the summary.
+- **Session's view on placement:** a few names in the seven or their guide titles (vocabulary adoption is his
+  first goal, and a term living only in the appendix is not adopted); technical coinages in the appendix;
+  the appendix gives, for each coined term, the nearest standard term and the difference. A guide title can
+  carry a name without changing a ruled sentence. **Open question put to him:** which names a reader should
+  carry away.
+- **"Extractor" and "extraction" for "taker" and "taking" (his question):** session's view, keep "taker."
+  "Extractor" names only the first stage, and ruling 25 makes the taker whoever takes, handles, sells or
+  uses; it does not fit an hour or a year of a life; it carries a political register. From memory,
+  unverified: "value extraction" is Mazzucato's term with another meaning. Cautions on "taker" itself:
+  "price taker" is a standard term in economics with an unrelated meaning; "makers and takers" is a political
+  phrase.
+- **His second question, what is the framework's own:** answered from sections 2 and 10 of this report; the
+  list given in chat adds two items from later rulings that have NOT been checked against any literature (one
+  ledger per unit along its whole life, each cost charged by act, rulings 10 and 25; agreement as personal,
+  ruling 36).
