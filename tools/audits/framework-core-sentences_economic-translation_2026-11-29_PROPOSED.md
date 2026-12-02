@@ -1681,6 +1681,20 @@ is personal and cannot be given on another's behalf. Full exchange:
     sentence 2 and the taker definition, is the framework; the appendix's methods, formulas and cases are
     support. Consistent with the direction agreed 2026-11-29; the sorting list must honour it.
 
+46. **The line ahead of the seven, amended: "the core of the framework" (2026-12-02, third session). Amends
+    ruling 45, which he reopened the same hour.**
+
+    > The seven sentences are read together as the core of the framework. The choices they rest on are
+    > listed after them.
+
+    Replaces "as the whole framework." Reason: the line's own second sentence points to choices outside the
+    seven, and the taker definition and the scope note also sit outside them, so "whole" was not quite true.
+    "The core of the framework" was taken over "the core framework," which can be read as one framework
+    among several. Cost accepted: the guard against quoting one sentence as the whole is a little weaker;
+    "read together" carries it. **Consequence, replacing the note under ruling 45:** the appendix's methods
+    and cases may still be called part of the framework, as support. The session reversed its own advice on
+    "whole."
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
