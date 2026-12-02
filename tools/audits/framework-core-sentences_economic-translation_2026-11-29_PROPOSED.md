@@ -1618,6 +1618,30 @@ is personal and cannot be given on another's behalf. Full exchange:
     the pointer meets the wish to have the choice visible up front. Section 13's separate premise line is
     superseded.
 
+42. **Sentence 6 and the scope note, how they are squared: option A, YES (2026-12-02, third session). The
+    points only; no wording is ruled.**
+    - The scope note speaks of the ledger: it measures what is owed and unpaid, and does not say whether a
+      taking was worth it.
+    - It names sentence 6 as the one place the framework goes beyond the ledger, and gives the reason: where
+      a cost has a figure the reader can weigh it; where a loss has no figure and cannot be undone there is
+      nothing to weigh with, and an open line that a decision ignores is treated as zero, which sentence 1
+      forbids. The rule keeps that line from counting as zero at the moment of deciding.
+    - It admits that sentence 6's "unless" clause weighs what is given up, so "does not weigh benefits" is
+      not claimed of that one place.
+
+    The conflict was in both halves of the scope draft ("does not weigh benefits"; "whether a taking was
+    worth it"), not one. Option B (drop both claims from the scope note) was not taken.
+
+    **Discussion before the ruling (NOT rulings).** His view: the framework is stronger for the exception in
+    sentence 6, which guides the handling of a commons needed for survival, on an asteroid or anywhere.
+    Session agreed, for the rule and for its "unless" clause (an absolute rule cannot be followed where the
+    commons is needed to live; keeping an option has a cost too; the "safe minimum standard" of
+    Ciriacy-Wantrup and Bishop has the same form, known here only from abstracts and secondary sources, to
+    be read before any text leans on it). Session's cautions: "too large to bear" does not say who decides
+    or who must show it (candidate point for the economic translation, not proposed as wording: the case is
+    made by whoever wants to take; survival is the clear case); and sentence 6 should not be presented as the
+    headline, which he ruled is the ledger reading.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
