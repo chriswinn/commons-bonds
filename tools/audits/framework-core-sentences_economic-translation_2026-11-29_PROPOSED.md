@@ -1642,6 +1642,20 @@ is personal and cannot be given on another's behalf. Full exchange:
     made by whoever wants to take; survival is the clear case); and sentence 6 should not be presented as the
     headline, which he ruled is the ledger reading.
 
+43. **Weak sustainability: no named stand in the core; option A, YES (2026-12-02, third session). The points
+    only; no wording is ruled.**
+    - The scope note and the seven name no stand on weak or strong sustainability.
+    - The economic translation, beside the note to sentence 2 and beside sentence 6, says where the framework
+      sits: a used-up stock always gets a line; a substitute counts only when it is actually set aside or has
+      a sourced figure, never when it is assumed; where a loss can never be priced or undone, no substitute
+      is accepted and the rule decides. Daly and Hartwick are cited once each has been read for this purpose.
+    - His fish and rare-earth examples go there only with cited cases.
+
+    Reason put to him: the note to sentence 2 counts rent saved for those who come later as cover for a
+    depleted stock (Norway's rent line), which is the weak-sustainability position (Hartwick's rule, section
+    1). A stand "against weak sustainability" by name would contradict that line. The framework accepts a
+    shown substitute and refuses an assumed one. Option B (a named stand in the scope note) was not taken.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
