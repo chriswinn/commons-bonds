@@ -1588,6 +1588,13 @@ is personal and cannot be given on another's behalf. Full exchange:
     a rule about evidence, already in the plain text of sentence 1 with its reason ("so the total is a
     floor"), and it gives the smaller total, so rejecting it cannot be used to say the ledger overstates.
 
+39. **A point the economic translation must cover: YES (2026-12-02, second session).** A payment by someone
+    other than the taker does not reduce the taker's debt, and a party legally required to pay the taker's
+    debts pays as the taker. **The point only; no wording is ruled.** He caught that the session's draft line
+    carried working notes ("this follows from choice 1 and from sentence 1"); wording comes when the
+    translation is drafted, and he sees it then. Why it matters: McDowell's unpaid figure turns on it (the
+    black-lung money came mostly from an excise tax and Treasury loans).
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
