@@ -1440,6 +1440,17 @@ benefited in addition to the taker or takers; he keeps the definition of takers 
 supply chain as written. **His instruction:** flag that point for the conversation with Darity, which also
 covers the taker definition (flag added to `darity-open-question_taker-as-role_2026-11-30_DRAFT.md`).
 
+30. **Choice 4: YES, in the short form (2026-12-02, second session).**
+
+    > **Each cost is charged to the party whose act causes it.**
+
+    Replaces "Each cost is charged once, to the party whose act causes it. When anyone else pays, that
+    party's debt remains." Reasons are in the discussion paragraph above; in addition, "anyone else"
+    contradicted ruling 25 (a successor, a bankruptcy trust or an insurer pays as the taker).
+    **Session's suggestion, NOT ruled:** state in the economic translation beside sentence 4 that a payment
+    by someone other than the taker leaves the taker's debt in place, as a consequence of choice 1, because
+    McDowell's unpaid figure turns on it.
+
 **Parked by the author for review after the six choices (2026-12-02; discussion, NOT ruled):** (a) his
 view that "who counts as someone" is already answered (whoever bears the cost), and whether that needs to be
 made clearer; (b) and (c) his inclination to change "the person" to "someone" in sentences 1 and 3.
