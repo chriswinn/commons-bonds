@@ -1495,13 +1495,13 @@ covers the taker definition (flag added to `darity-open-question_taker-as-role_2
     facts." Edge accepted with the proposal: for the rule in choice 6, a different choice gives the same
     ledger and a different decision.
 
-**The list as ruled (rulings 27 to 33):**
+**The list as ruled (rulings 27 to 33, and 37):**
 
 > These are the framework's choices, not its findings. A reader who chooses differently will get a different
 > ledger from the same facts.
 >
 > 1. The right not to bear a cost belongs to the person who would bear it. The taker must cover the cost or
->    have that person's agreement. (Sentences 1 and 3.)
+>    have that person's knowing and free agreement. (Sentences 1 and 3. As amended by ruling 37.)
 > 2. A cost is counted only if someone bears it, now or later. A harm to a place is counted through those it
 >    leaves with less. (Sentence 2.)
 > 3. What is set against one cost does not count against another. Good on one line does not cancel harm on
@@ -1570,6 +1570,19 @@ is personal and cannot be given on another's behalf. Full exchange:
     decision as a cost not agreed to. Answer given: the ledger does not judge the decision (scope note); it
     reports who carries a cost they did not themselves agree to (those who voted no, could not vote, or are
     not yet born). The discussion paragraph above is superseded by this ruling as to status.
+
+37. **Choice 1 amended: "knowing and free" added (2026-12-02, second session). Amends ruling 27.**
+
+    > **The right not to bear a cost belongs to the person who would bear it.** The taker must cover the cost
+    > or have that person's knowing and free agreement.
+
+    Reason: the strictness of the standard for agreement is itself something a reader can reject (the
+    objection: hazard pay already shows a worker's agreement), and rejecting it changes the ledger a great
+    deal. The two words are sentence 1's ("knowingly and freely agreed"); sentence 3 still holds the test.
+    A seventh choice restating sentence 3 was considered and not taken. His example with the ruling, recorded
+    as given and not sourced here: an offshore oil worker who is not aware of the real risk of psychosocial
+    harm, depression or divorce cannot have agreed to it. **The list as ruled, above, now reads with this
+    wording for choice 1.**
 
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
