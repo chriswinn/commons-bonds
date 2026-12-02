@@ -1431,6 +1431,15 @@ opening line.
     geographic (good done in the same place for a different cost still does not count), and "place" now
     carries choice 2's meaning. "Line" is sentence 1's word.
 
+**Choice 4, discussion and one instruction (2026-12-02; the wording of the choice is NOT yet ruled).** He
+asked whether the choice is needed beside the seven. Session's answer: "charged once" is arithmetic, not a
+choice; "when anyone else pays, the debt remains" follows from choice 1 and sentence 1's "moved, not gone";
+the one real choice is charging by act and not by gain. Shortest form offered: "Each cost is charged to the
+party whose act causes it." **His position, recorded as given:** he can see an argument for charging those who
+benefited in addition to the taker or takers; he keeps the definition of takers and cost bearers along the
+supply chain as written. **His instruction:** flag that point for the conversation with Darity, which also
+covers the taker definition (flag added to `darity-open-question_taker-as-role_2026-11-30_DRAFT.md`).
+
 **Parked by the author for review after the six choices (2026-12-02; discussion, NOT ruled):** (a) his
 view that "who counts as someone" is already answered (whoever bears the cost), and whether that needs to be
 made clearer; (b) and (c) his inclination to change "the person" to "someone" in sentences 1 and 3.

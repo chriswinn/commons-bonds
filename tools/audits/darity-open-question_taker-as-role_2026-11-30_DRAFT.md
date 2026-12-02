@@ -9,6 +9,10 @@ it rests on: `framework-core-sentences_economic-translation_2026-11-29_PROPOSED.
   Technical Appendix (the passage on the Restitution Bond), not from the paper.
 - Square it with the heads-up note about the appendix's formulas, which is drafted and unsent. One message is
   better than two.
+- **Flagged by the author, 2026-12-02, for the conversation with him:** whether a cost should also be charged
+  to those who benefited from the taking, in addition to the taker or takers. The author sees an argument for
+  it and, for now, keeps the ledger charging by act (the taker definition, ruling 25; report section 26). This
+  belongs with the discussion of how the taker is defined. Re-read this page against rulings 25 and 26 first.
 - The length of call asked for, and whether to ask for a call at all, are the author's.
 - Anything he says on a call needs his review before use.
 
