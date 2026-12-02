@@ -20,6 +20,13 @@ it rests on: `framework-core-sentences_economic-translation_2026-11-29_PROPOSED.
   count as their agreement, and what if most of them disagree? For now the author keeps "person" and has ruled (ruling 36,
   open to revision after this conversation) that a government's agreement is shown on the ledger but not
   counted as its people's.
+- **Flagged by the author, 2026-12-02, on ruling the seven concepts as a set: a point to review in AND AFTER
+  the conversation with him.** Whether the definition of "the taker" should include those who benefit. The
+  set was ruled with the definition as it stands (a role filled by every party whose act causes a cost, and
+  whoever is legally required to pay that party's debts; ruling 25), and this point is held open on purpose.
+  It goes with the flag above on charging those who benefited. After the conversation, bring the taker
+  definition, choice 4 ("Each cost is charged to the party whose act causes it") and concept 7's last
+  sentence back to the author for review, whatever Darity says.
 - The length of call asked for, and whether to ask for a call at all, are the author's.
 - Anything he says on a call needs his review before use.
 

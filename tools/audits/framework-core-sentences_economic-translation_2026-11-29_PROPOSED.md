@@ -1985,3 +1985,23 @@ unchecked: accounting discloses in the notes a liability it cannot measure relia
 **State before the set ruling (2026-12-02):** every part is worded and ordered; all four names are defined
 in the text; the session's check found no contradiction and nothing to cut. **Confirmed by him the same day:** ruling 53 includes the reworded sentence about the taker ("The debt does
 not end if the taker no longer exists") as well as the bond sentence.
+
+55. **THE SEVEN CONCEPTS ARE RULED AS A SET: YES (2026-12-02, third session).** His words: "Yes, I rule on the
+    seven concepts as a set." The set is the text in
+    `tools/audits/slim-core_seven-concepts_assembled-for-set-ruling_2026-12-02.pdf`, in the order of ruling
+    54: the line ahead; the taker's definition; the seven concepts with their titles and questions and the
+    note after concept 2; the six choices with their opening line; the scope note. That copy is the
+    reference text of the core from now on; where an earlier section of this report or an earlier handoff
+    differs, the copy governs (concepts 1 and 7 differ from the v1.0.7 handoff by rulings 52 and 53).
+
+    **Held open by him with the ruling (his instruction): whether the definition of "the taker" should
+    include those who benefit, a point to review in and after the conversation with Darity.** Flag added to
+    `tools/audits/darity-open-question_taker-as-role_2026-11-30_DRAFT.md`. After that conversation the taker
+    definition, choice 4 and concept 7's last sentence come back to him for review.
+
+    **Not closed by the set ruling:** the finding's wording (sorting list; ruling 40); the names of the
+    commons bond's two forms and the appendix's bond definitions (ruling 48); the agreement test and the open
+    line in the appendix; renaming "Three kinds of not knowing"; the "person" question (ruling 35) and
+    ruling 36, both open to revision after Darity; the marker that says titles and questions are a guide
+    (appendix draft). **Nothing is applied** to the appendix, the engines, the ledger or any chapter.
+    **Next:** the sorting list (report only), then the slim appendix draft and the economic translation.
