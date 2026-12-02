@@ -1913,3 +1913,28 @@ to cut. **Put to him with it, NOT ruled:** (a) the order of the parts (proposed:
 the seven, the choices, the scope note); (b) "commons bond" has a ruled meaning (ruling 48) and no worded
 definition, and appears only in a guide title; suggested as a point, a one-line definition beside the
 taker's.
+
+**Discussion, 2026-12-02 (third session; NOT rulings unless marked): "open line" as a fourth name.** On
+re-reading the assembled set he proposed naming the open line, first by rewording concept 2's last sentence
+("Open lines: a cost not yet found…" or "The 'open cost': …"), and said a fourth name is fine if it is
+useful to the field. Session agreed on the fourth name and withdrew its limit of three. Session's points:
+the term belongs to a known cost with no figure (concept 1, the note, concept 6), not to a cost not yet
+found (concept 2), which has no line; "open line" over "open cost"; the appendix already has the state
+("Filled where it can be measured, Open where it cannot"), so this is the plain name for it. From memory,
+unchecked: accounting discloses in the notes a liability it cannot measure reliably, a near relative.
+- **Concept 2's "The list stays open" needs no change** (his point; session withdrew its suggestion): both
+  uses of "open" mean not closed.
+- **A name for the cost not yet found ("hidden figures," "hidden numbers," "hidden lines"): abandoned by
+  him.** Reasons he accepted: every estimate leaves out what nobody has seen, so the field has little to
+  engage with; it is a category one cannot point into (once found, a cost is a candidate, then a line).
+  Also put to him: the appendix uses "hidden" for a cost hidden from the person who bears it; "Hidden
+  Figures" is a known book and film title. His view, recorded: the appendix's passage is in substance about
+  the same thing, a number not yet discovered, though he sees the difference between one person not knowing
+  and another hiding it.
+- **FLAG, his instruction: the appendix heading "Three kinds of not knowing" is to be renamed** when the
+  appendix is revised ("it just never set right with me… clunky"). No new name chosen.
+- **Found in that passage, unread by this session:** Parker et al. 2018 (distress among workers on long
+  rotations) and Asare et al. 2023 (review, families of rotation workers), candidates for sourcing his
+  oil-rig example (ruling 37). The appendix also cites Kant 1785 under the autonomy commons; whether that
+  citation was read at the source is not known here.
+- **Not yet ruled:** whether "open line" is adopted, and the wording of concept 1's last sentence.
