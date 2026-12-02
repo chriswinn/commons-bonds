@@ -1377,3 +1377,36 @@ for cutting as redundant with sentence 1; not yet ruled.
 
 **All seven sentences, the note and the taker definition now have his yes on final wording. He has not yet
 ruled on the seven as a set.**
+
+## 26. The framework's choices: PROPOSED 2026-12-02, not ruled
+
+Opening line (his phrase, with one sentence added): "These are the framework's choices, not its findings. A
+reader who chooses differently will get a different ledger from the same facts."
+
+1. **The right not to bear a cost belongs to the person who would bear it.** The taker must cover the cost or
+   have that person's agreement. (Sentences 1 and 3. The premise. Published parallel, read 2026-11-29: Hamilton
+   and Clemens 1999, p. 342, "the property right to a clean environment lies with the pollutee.")
+2. **Costs are counted as they fall on people, now or later.** A harm to a place is counted through those it
+   leaves with less. (Sentence 2. New 2026-12-01, from his reef question; proposed here as a choice in place
+   of a scope-note line.)
+3. **What is set against one cost does not count against another.** Good done in one place does not cancel
+   harm in another. (Sentence 4.)
+4. **Each cost is charged once, to the party whose act causes it.** When anyone else pays, that party's debt
+   remains. (Sentences 1, 4 and 7.)
+5. **Each cost is sorted by the date of the act that causes it.** (Sentence 5; ruling 23.)
+6. **A loss that cannot be priced or undone is given no figure.** Before a deal it passes to a rule: keep the
+   option. (Sentence 6.)
+
+Test used for belonging on the list: a reasonable person can reject the line, and rejecting it changes the
+ledger. "Only two things cover a cost" follows from 1 and 3 and gets no line of its own. Three questions put
+to him and unanswered: is choice 1 clear and his meaning; does choice 2 belong here; marks on 3 to 6 and the
+opening line.
+
+### Task flagged by the author, 2026-12-02 (to decide, not decided)
+
+Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
+like the question lines in the status page ("What is being measured?", "What counts as paid?"). To weigh when
+he rules on the set: it helps a first-time reader and gives each sentence a handle; against it, a label can
+be quoted in place of the sentence, and every word added to the core must earn its place. Session's lean,
+not a ruling: yes, as margin labels or a small table beside the seven, marked as a guide and not part of the
+text.
