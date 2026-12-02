@@ -2005,3 +2005,26 @@ not end if the taker no longer exists") as well as the bond sentence.
     ruling 36, both open to revision after Darity; the marker that says titles and questions are a guide
     (appendix draft). **Nothing is applied** to the appendix, the engines, the ledger or any chapter.
     **Next:** the sorting list (report only), then the slim appendix draft and the economic translation.
+
+56. **The plan for the sorting list: the shape APPROVED (2026-12-02, third session).** His words: "I approve
+    the shape." A report; nothing applied. The present appendix is v2.0.1 (about 50,000 words; by text search
+    15 definitions, 3 theorems, 4 observations, 2 corollaries, 6 methods, 8 scenarios, 12 walkthroughs).
+    - **Four bins** for every definition, formula, method and named term: core (already said by the seven
+      concepts; restated in technical form); supporting (needed to apply them: a measuring method, a case, a
+      convention); open question (named and left open in the field's own words); cut.
+    - **Five kinds** for every number, each with its own standard (agreed 2026-11-28): measured fact;
+      borrowed estimate; judgment parameter; the framework's own formula; illustration.
+    - **Edge tests** on every formula that survives: low edge, middle, high edge, with a real case or a
+      labelled thought experiment.
+    - **Five passes, in this order:** (1) terms and formulas, a table with a proposed bin and a one-line
+      reason for each (first, because a number that belongs to a cut formula needs no sorting); (2) numbers,
+      folding in the rulings of 2026-11-27 and 11-28; (3) the cases re-read on the seven concepts as ledgers
+      (filled, open, covered, who paid), which the finding's wording waits on; (4) how the ledger is computed
+      (the seventeen conventions, section 18) as the outline of one section; (5) edge tests.
+    - **He rules by exception:** the session proposes a bin for every row; he marks only the rows he
+      disagrees with or wants to discuss; the hard calls come one at a time (expected: the integral, the
+      three methods, the two-part decomposition, the bond names).
+    - **Feeds in:** the formula audit of 2026-11-28; the claims-check rulings, unapplied; the items marked
+      "for the sorting list" in this report and the handoffs v1.0.6 to v1.0.16.
+    - **Not promised:** how long it takes. Pass 1 shows the real size.
+    **Next:** pass 1, in a new session.
