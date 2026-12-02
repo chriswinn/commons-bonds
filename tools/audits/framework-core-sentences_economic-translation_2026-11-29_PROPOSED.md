@@ -1519,6 +1519,43 @@ made clearer; (b) and (c) his inclination to change "the person" to "someone" in
     stands: someone is whoever bears the cost. Nothing goes on the open-questions list and no line is added
     to the economic translation. The session withdrew its suggestion.
 
+35. **Parked items (b) and (c), and choice 1: KEEP "person" in all three places, for now (2026-12-02, second
+    session).** His words: "for now you have convinced me that we should keep 'person' in all." Rulings 17,
+    20 and 27 stand unchanged. He agreed the three places change together or not at all. **His instruction:**
+    keep both versions on file and raise the question in the conversation with Darity (flag added to
+    `darity-open-question_taker-as-role_2026-11-30_DRAFT.md`). He asked the session to give no weight to his
+    earlier decisions when weighing this; the session did, and reversed its own lean.
+
+    | Place | With "person" (as ruled; KEPT) | With "whoever" and "the bearer" (on file, not adopted) |
+    |---|---|---|
+    | Choice 1 | The right not to bear a cost belongs to the person who would bear it. The taker must cover the cost or have that person's agreement. | The right not to bear a cost belongs to whoever would bear it. The taker must cover the cost or have the bearer's agreement. |
+    | Sentence 1 (third sentence, second half) | …and what the person bearing a cost knowingly and freely agreed to bear. | …and what the bearer of a cost knowingly and freely agreed to bear. |
+    | Sentence 3 | A cost can be covered in only two ways: by what is set against it, or by the agreement of the person who bears it. Agreement counts only if that person was at the table when the deal was made, could see the cost, and was free to refuse it. | A cost can be covered in only two ways: by what is set against it, or by the agreement of whoever bears it. Agreement counts only if the bearer was at the table when the deal was made, could see the cost, and was free to refuse it. |
+
+    His own first suggestion for choice 1, also on file: "…The taker must cover the cost or have that
+    bearer's agreement" (second sentence only).
+
+    **Reason for keeping "person."** All three places are about agreement. Where the core counts a cost or
+    says who is owed, it already uses the wide words ("someone," sentence 2 and choice 2; "whoever is carrying
+    it," sentence 1). So the set distinguishes who can bear a cost (anyone) from who can agree to bear it (a
+    person, for themselves). "The bearer" can name a group, which would let a reader argue the group agreed
+    through whoever spoke for it.
+
+**Agreement given by a government for its people (discussion, 2026-12-02; NOT ruled; the session asked for a
+ruling on substance and none has been given).** His points: a government that agrees for its people had
+standing at the table; and what of a majority that disagrees with its government? Session's answer: as
+worded, nobody agrees by proxy (sentence 3's tests are personal); the government was at the table as a party
+in its own right and is shown under the taker definition's second layer (ruling 25). Counting proxy agreement
+would empty the ledger (most takings in the book were lawful and licensed; slavery was authorized by
+governments) and would make the framework judge which governments speak for whom. Session's proposal,
+following sentence 7's pattern: a government's agreement is shown on the ledger as a fact (who agreed, on
+whose behalf); it is not counted as the agreement of those who bear the cost; whether it binds them is for
+law and politics, case by case. **For the sorting list:** a cost that falls on the public as a whole (a
+treasury), where only a government can speak for the bearer; agreement that must be given for someone (a
+parent for a child). **For the economic translation, if he rules so:** bearing is open to anyone; agreement
+is personal and cannot be given on another's behalf. Full exchange:
+`tools/audits/slim-core_choices-session_conversation_2026-12-02.pdf`.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,

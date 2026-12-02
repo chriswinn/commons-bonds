@@ -13,6 +13,12 @@ it rests on: `framework-core-sentences_economic-translation_2026-11-29_PROPOSED.
   to those who benefited from the taking, in addition to the taker or takers. The author sees an argument for
   it and, for now, keeps the ledger charging by act (the taker definition, ruling 25; report section 26). This
   belongs with the discussion of how the taker is defined. Re-read this page against rulings 25 and 26 first.
+- **Flagged by the author, 2026-12-02, for the conversation with him:** who can agree to bear a cost. The
+  core says "the person" wherever agreement is at issue and "someone" or "whoever" wherever a cost is counted
+  or owed. A version with "whoever" and "the bearer" in the three agreement places is on file beside it
+  (report section 26, ruling 35). The question underneath: when a government agrees for its people, does that
+  count as their agreement, and what if most of them disagree? For now the author keeps "person"; whether a
+  government's agreement counts is not ruled.
 - The length of call asked for, and whether to ask for a call at all, are the author's.
 - Anything he says on a call needs his review before use.
 
