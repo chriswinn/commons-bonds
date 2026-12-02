@@ -1983,5 +1983,5 @@ unchecked: accounting discloses in the notes a liability it cannot measure relia
     set. The alternative (scope note directly after the concepts) was not taken.
 
 **State before the set ruling (2026-12-02):** every part is worded and ordered; all four names are defined
-in the text; the session's check found no contradiction and nothing to cut. One confirmation asked and not
-yet answered: that ruling 53 covers the reworded sentence about the taker as well as the bond sentence.
+in the text; the session's check found no contradiction and nothing to cut. **Confirmed by him the same day:** ruling 53 includes the reworded sentence about the taker ("The debt does
+not end if the taker no longer exists") as well as the bond sentence.
