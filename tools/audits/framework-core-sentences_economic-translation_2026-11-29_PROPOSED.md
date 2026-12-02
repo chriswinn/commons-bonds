@@ -1595,6 +1595,21 @@ is personal and cannot be given on another's behalf. Full exchange:
     translation is drafted, and he sees it then. Why it matters: McDowell's unpaid figure turns on it (the
     black-lung money came mostly from an excise tax and Treasury loans).
 
+40. **The finding, what it claims: option A, YES (2026-12-02, third session). The shape only; no wording is
+    ruled.** The finding says three things and claims no pattern across the cases:
+    - in each case read, at least one cost was left uncovered;
+    - the ledger can also read covered, and the finding names where;
+    - the cases were chosen, not sampled: they show that this happens, not how often.
+
+    Who paid, when, and who gained are told in each case's own section, only of the case they are true of.
+    **Why no pattern:** each one in the drafts fails for a case. "Paid later, and from the public" does not
+    fit Deepwater (section 10's caution), and for McDowell needs re-reading under ruling 39. "The many for the
+    few" runs the other way at McDowell by head count. "No say" is true by definition of an uncovered cost,
+    not found by the cases. "No recourse" is the session's reading, unchecked, and does not hold for all of
+    Deepwater. **Waits for the sorting list:** the case names, any figure, where the ledger reads covered
+    (Norway's rent line; a sourced Ostrom case, section 16), and Norway's carbon line (section 21's
+    correction). The drafts in sections 12, 13 and 14 are superseded as to shape.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
