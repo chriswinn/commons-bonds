@@ -1938,3 +1938,17 @@ unchecked: accounting discloses in the notes a liability it cannot measure relia
   oil-rig example (ruling 37). The appendix also cites Kant 1785 under the autonomy commons; whether that
   citation was read at the source is not known here.
 - **Not yet ruled:** whether "open line" is adopted, and the wording of concept 1's last sentence.
+
+52. **"Open line" is a fourth name, defined in concept 1: option A, YES (2026-12-02, third session). Amends
+    ruling 47 (four names with "the taker," not three) and the wording of concept 1 (ruling 17).** Concept
+    1's last sentence now reads:
+
+    > A known cost with no sourced figure is named and left as an open line, not entered as zero, so the
+    > total is a floor.
+
+    Replaces "…is named and left open, not entered as zero…" (three words added). Concept 2 stays exactly
+    as ruled, including "The list stays open." The cost not yet found gets no name. The note to concept 2
+    ("the line is left open") and concept 6 ("leaves those lines open for good") are unchanged and now pick
+    up the term. No title or question changes (ruling 51 stands). The appendix's "Open" state is the same
+    thing; the two are joined when the appendix is revised. **The names to carry away are now:** the
+    inversion test, severed cost, open line, commons bond, and "the taker" as a defined plain word.
