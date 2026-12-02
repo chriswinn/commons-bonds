@@ -1975,3 +1975,13 @@ unchecked: accounting discloses in the notes a liability it cannot measure relia
     (option B) was not taken. **Ruling 48 still governs the meaning** (the instrument only; agreement is not
     part of the bond); the appendix definition carries that line when the appendix is revised. All four
     names of ruling 52 are now defined in the text of a concept.
+
+54. **The order of the parts: as printed, YES (2026-12-02, third session).** The line ahead; the taker; the
+    seven concepts (each with its title and question, the note after concept 2); the framework's choices;
+    the scope note. Reason: the line ahead says the choices are listed after the concepts; the choices
+    matter most to a critical reader and should not sit behind another passage; the scope note closes the
+    set. The alternative (scope note directly after the concepts) was not taken.
+
+**State before the set ruling (2026-12-02):** every part is worded and ordered; all four names are defined
+in the text; the session's check found no contradiction and nothing to cut. One confirmation asked and not
+yet answered: that ruling 53 covers the reworded sentence about the taker as well as the bond sentence.
