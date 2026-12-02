@@ -1881,3 +1881,35 @@ paragraph. Extract: `research/citations/fasb-concepts-statement-8_verification-a
     Kant's definition of autonomy is unsourced here; a source must be read before the appendix says so).
     **Not yet ruled:** the form (title and question both printed, marked as a guide) and the rest of the
     table; the session asked him to confirm.
+
+51. **The guide lines: the form and the whole table, YES (2026-12-02, third session). Settles his flagged
+    task.** A title and a question are both printed with each concept: the title as a heading, the question
+    beneath it, both marked as a guide and not part of the concept's text. The wording of that marker comes
+    with the appendix draft. Titles carry the names of ruling 47; names stay in lower case.
+
+    | | Title | Question |
+    |---|---|---|
+    | 1 | The severed cost | What is being measured? |
+    | 2 | How costs are found: the inversion test | How do you know a cost is real? |
+    | Note to 2 | The unit itself | Is the thing taken itself a cost? |
+    | 3 | What counts as covered | When is a cost no longer owed? |
+    | 4 | No offsetting | Can what is paid toward one cost cancel another? |
+    | 5 | The ledger reads both ways | Is the ledger for past harm or for future decisions? |
+    | 6 | What cannot be priced and cannot be undone | What if a loss can be neither priced nor undone? |
+    | 7 | The commons bond | Who owes the severed cost, and in what form? |
+
+    Row 2 is ruling 50. Reasons for each change from the status page's lines are in the table of the earlier
+    discussion; two later changes: concept 6's question says "neither priced nor undone" ("has no price" could
+    mean not yet priced); concept 7's question no longer asks "what if they no longer exist" (length; the
+    concept still covers it). **"An open line" has no place in the titles or questions (discussion, his
+    question):** it is a thread through concepts 1, 2, the note and 6, not one concept; any single home would
+    misplace it; it is named in the appendix when that is revised, with the agreement test.
+
+**Assembled for the set ruling (2026-12-02):**
+`tools/audits/slim-core_seven-concepts_assembled-for-set-ruling_2026-12-02.pdf` (and its .html source; render
+with `tools/scripts/render-html-pdf-paged.js`). The concept texts were checked word for word against the
+ruled wording in the v1.0.7 handoff. Session's check of the set: no part contradicts another; nothing found
+to cut. **Put to him with it, NOT ruled:** (a) the order of the parts (proposed: the line ahead, the taker,
+the seven, the choices, the scope note); (b) "commons bond" has a ruled meaning (ruling 48) and no worded
+definition, and appears only in a guide title; suggested as a point, a one-line definition beside the
+taker's.
