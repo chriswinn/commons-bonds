@@ -1812,3 +1812,22 @@ the drafts above.
     the reverse bonds ("Restitution Bonds"); he asked whether that is a bad idea and could not recall whether
     the appendix defines it. Session's answer: the appendix does not define it; its umbrella is the
     "Accountability Bond" (B = B1 + B2).
+
+48. **What "commons bond" means: option A, YES (2026-12-02, third session). A ruling on substance; the points
+    only, no wording is ruled.**
+    - "Commons bond" is the umbrella: the instrument by which the severed cost is covered, as a reserve
+      before a deal and as restitution after the fact (sentence 7).
+    - It takes the place of "Accountability Bond" in the appendix.
+    - It names the instrument only. The bearer's agreement stays a separate way of covering a cost (sentence
+      3) and is not part of the bond. **This changes the appendix's Definition 1.7,** which lets the
+      Accountability Bond be met "by an instrument or by the bearer's informed and free consent."
+    - The names of its two forms are settled at the sorting list.
+
+    Put to him with the ruling: the bond has two amounts and the definition must keep them apart (what has
+    been posted is entered on the ledger as set against the cost; what should be posted is the severed cost).
+    **For the sorting list:** "Foreclosure Bond" may be too narrow a name for the forward form, since the
+    appendix pairs it with one kind of cost and the seven's reserve covers every cost expected from the unit
+    (forward and backward are divided by the date of the act, ruling 23, not by the kind of cost); "bond"
+    fits the forward form better than the backward one, which is near the question already with Darity.
+    Option B (keep "Accountability Bond" in the appendix, "commons bond" in the summary and chapters only)
+    was not taken. Nothing applied to the appendix.
