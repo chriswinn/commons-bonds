@@ -1669,6 +1669,18 @@ is personal and cannot be given on another's behalf. Full exchange:
     the loss. Put to him and left as is: "a line left out of a decision is treated as zero" leans on
     sentence 1 for why a zero is wrong; saying so outright would cost one more clause.
 
+45. **The line ahead of the seven: YES as worded; his wording (2026-12-02, third session).**
+
+    > The seven sentences are read together as the whole framework. The choices they rest on are listed
+    > after them.
+
+    Replaces the working draft "The seven are read together; none stands alone." The second sentence is the
+    pointer of ruling 41. Two session drafts were withdrawn ("No one of them is complete without the others":
+    clunky and overstated; "none is the whole framework": a negative where his states what the seven are).
+    **What "whole" commits to, put to him before the ruling:** nothing outside the seven, with the note to
+    sentence 2 and the taker definition, is the framework; the appendix's methods, formulas and cases are
+    support. Consistent with the direction agreed 2026-11-29; the sorting list must honour it.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
