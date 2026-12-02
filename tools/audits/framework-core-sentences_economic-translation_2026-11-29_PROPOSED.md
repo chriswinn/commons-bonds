@@ -1831,3 +1831,11 @@ the drafts above.
     fits the forward form better than the backward one, which is near the question already with Darity.
     Option B (keep "Accountability Bond" in the appendix, "commons bond" in the summary and chapters only)
     was not taken. Nothing applied to the appendix.
+
+**Name for the seven, discussion continued (2026-12-02; the name is NOT ruled).** He asked whether the set
+needs a name at all and raised "the core 7." Session's view: no proper name for the set; a plain noun is
+needed only to cite one of them; numbers stay. **"The core seven": dropped by him** ("you convinced me").
+Adjacent sets, from memory and unchecked except Ostrom and Daly: a count plus a plain noun (Ostrom's eight
+design principles; Rawls's two principles; Koch's postulates; the Bradford Hill criteria; accounting
+standards cited by paragraph number); the noun makes a claim, so it must be true of all seven. "Statements"
+remains the session's proposal.
