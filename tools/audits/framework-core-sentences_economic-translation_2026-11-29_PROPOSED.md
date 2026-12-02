@@ -1402,6 +1402,12 @@ ledger. "Only two things cover a cost" follows from 1 and 3 and gets no line of 
 to him and unanswered: is choice 1 clear and his meaning; does choice 2 belong here; marks on 3 to 6 and the
 opening line.
 
+### Rulings on the choices (recorded as given)
+
+27. **Choice 1 (the premise): YES as worded (2026-12-02, second session).** Session's note with the proposal,
+    which he did not change: for people who come later only the first half can apply (they cannot be at the
+    table, so the taker must cover the cost); sentence 3 already says this, so nothing is added to the choice.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
