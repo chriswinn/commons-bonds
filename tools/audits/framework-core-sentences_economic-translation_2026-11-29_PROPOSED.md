@@ -1584,6 +1584,10 @@ is personal and cannot be given on another's behalf. Full exchange:
     harm, depression or divorce cannot have agreed to it. **The list as ruled, above, now reads with this
     wording for choice 1.**
 
+38. **"No sourced figure means no entry" stays OFF the list of choices (2026-12-02, second session).** It is
+    a rule about evidence, already in the plain text of sentence 1 with its reason ("so the total is a
+    floor"), and it gives the smaller total, so rejecting it cannot be used to say the ledger overstates.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
