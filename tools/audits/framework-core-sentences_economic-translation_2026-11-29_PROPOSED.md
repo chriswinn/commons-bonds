@@ -1952,3 +1952,26 @@ unchecked: accounting discloses in the notes a liability it cannot measure relia
     up the term. No title or question changes (ruling 51 stands). The appendix's "Open" state is the same
     thing; the two are joined when the appendix is revised. **The names to carry away are now:** the
     inversion test, severed cost, open line, commons bond, and "the taker" as a defined plain word.
+
+53. **Concept 7 amended: "commons bond" defined in the text, and one sentence reworded (2026-12-02, third
+    session). Amends ruling 26.**
+
+    > The severed cost is owed by the taker. Before a deal it is a reserve set aside for each unit, or as a
+    > single sum where there is no unit. After the fact it is restitution. Reserve and restitution are the two
+    > forms of the commons bond. The debt does not end if the taker no longer exists. The ledger still shows
+    > who bears the cost and who holds what was gained. Who answers for it then, or alongside the taker, is
+    > decided by law and politics, case by case.
+
+    Two changes. (a) Added: "Reserve and restitution are the two forms of the commons bond." His words on
+    ruling: it will be heavily quoted and has to stand on its own. It came from his lighter form ("Both are
+    forms of the commons bond"), with the two named so the sentence reads alone and "both" cannot be taken
+    for the per-unit reserve and the single sum. Two session drafts were withdrawn ("The commons bond is what
+    the taker sets against it"; "What the taker sets against it, in either form, is the commons bond"):
+    heavier, and they raised whether a cost with a bond set against it is still severed. (b) Reworded, his
+    wording: "The debt does not end if the taker no longer exists," replacing "Where the taker no longer
+    exists, the debt does not end with it" ("it" became ambiguous beside the bond sentence; subject first; no
+    pronoun; "if" over "when"). Recorded from his own draft of the concept, which carried it, and the
+    session's assembled version, which he accepted with the bond sentence. A definition beside the taker's
+    (option B) was not taken. **Ruling 48 still governs the meaning** (the instrument only; agreement is not
+    part of the bond); the appendix definition carries that line when the appendix is revised. All four
+    names of ruling 52 are now defined in the text of a concept.
