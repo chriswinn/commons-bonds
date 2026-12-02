@@ -1422,6 +1422,15 @@ opening line.
     **Session's suggestions, NOT ruled:** put "who counts as someone" (animals are the earthly case) on the
     list of questions named and left open; leave "the person" in sentences 1 and 3 as it is.
 
+29. **Choice 3: YES, with a new second sentence (2026-12-02, second session).**
+
+    > **What is set against one cost does not count against another.** Good on one line does not cancel harm
+    > on another.
+
+    Replaces "Good done in one place does not cancel harm in another." Reason: "place" made the rule sound
+    geographic (good done in the same place for a different cost still does not count), and "place" now
+    carries choice 2's meaning. "Line" is sentence 1's word.
+
 **Parked by the author for review after the six choices (2026-12-02; discussion, NOT ruled):** (a) his
 view that "who counts as someone" is already answered (whoever bears the cost), and whether that needs to be
 made clearer; (b) and (c) his inclination to change "the person" to "someone" in sentences 1 and 3.
