@@ -1869,3 +1869,15 @@ paragraph. Extract: `research/citations/fasb-concepts-statement-8_verification-a
       "Concepts 1, 4 and 7," "Concept 5," "Concept 6, in full."
     - "The note to sentence 2" becomes "the note to concept 2."
     - Earlier sections of this report keep "sentence" as written; they are the record.
+
+50. **Guide line for concept 2: option A, YES (2026-12-02, third session).** Title: "How costs are found: the
+    inversion test." Question: "How do you know a cost is real?" Taken over the name-only title ("The
+    inversion test," with the question "How are costs found, and when does one count?"). Reason: titles
+    travel alone (a contents list, a slide, a citation) and "the inversion test" is the most opaque of the
+    three names; the plain phrase first, then the name, teaches the term where the reader meets it. Cost
+    accepted: one title has a different shape from the others. Names stay in lower case in titles. **Also
+    from him, as discussion:** "the commons bond" as the title of concept 7 "still seems fair"; "the agreement
+    test" is left out of the core and placed when the appendix is revised (his remark that concept 3 relies on
+    Kant's definition of autonomy is unsourced here; a source must be read before the appendix says so).
+    **Not yet ruled:** the form (title and question both printed, marked as a guide) and the rest of the
+    table; the session asked him to confirm.
