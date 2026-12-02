@@ -17,8 +17,9 @@ it rests on: `framework-core-sentences_economic-translation_2026-11-29_PROPOSED.
   core says "the person" wherever agreement is at issue and "someone" or "whoever" wherever a cost is counted
   or owed. A version with "whoever" and "the bearer" in the three agreement places is on file beside it
   (report section 26, ruling 35). The question underneath: when a government agrees for its people, does that
-  count as their agreement, and what if most of them disagree? For now the author keeps "person"; whether a
-  government's agreement counts is not ruled.
+  count as their agreement, and what if most of them disagree? For now the author keeps "person" and has ruled (ruling 36,
+  open to revision after this conversation) that a government's agreement is shown on the ledger but not
+  counted as its people's.
 - The length of call asked for, and whether to ask for a call at all, are the author's.
 - Anything he says on a call needs his review before use.
 

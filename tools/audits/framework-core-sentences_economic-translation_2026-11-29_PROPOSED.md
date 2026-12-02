@@ -1556,6 +1556,21 @@ parent for a child). **For the economic translation, if he rules so:** bearing i
 is personal and cannot be given on another's behalf. Full exchange:
 `tools/audits/slim-core_choices-session_conversation_2026-12-02.pdf`.
 
+36. **Agreement given by a government for its people: YES as proposed, open to revision after Darity
+    (2026-12-02, second session). A ruling on substance.**
+    - A government's agreement is shown on the ledger as a fact: who agreed, and on whose behalf.
+    - It is not counted as the agreement of the people who bear the cost.
+    - Whether it binds them is for law and politics, case by case.
+
+    **Where it goes:** the economic translation beside sentence 3, not the plain text (with: bearing is open
+    to anyone; agreement is personal and cannot be given on another's behalf). **For the sorting list:** a
+    cost that falls on the public as a whole (a treasury); agreement given for someone who cannot give it (a
+    parent for a child); whether a person who voted yes has agreed for themselves under sentence 3; Norway
+    re-read on this ruling. **The objection put to him before the ruling:** this shows every democratic
+    decision as a cost not agreed to. Answer given: the ledger does not judge the decision (scope note); it
+    reports who carries a cost they did not themselves agree to (those who voted no, could not vote, or are
+    not yet born). The discussion paragraph above is superseded by this ruling as to status.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
