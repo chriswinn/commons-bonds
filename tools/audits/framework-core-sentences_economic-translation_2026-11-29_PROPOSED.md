@@ -1803,3 +1803,12 @@ the drafts above.
   sentence 7 describes, a reserve before a deal and restitution after). **For the sorting list:** whether
   "accountability gap" and "severed cost" are two names for one thing; what becomes of Accountability Bond,
   Restitution Bond and Foreclosure Bond beside the seven's plain words ("covered," "reserve," "restitution").
+
+47. **The names a reader carries away from the summary: YES (2026-12-02, third session).** Three coined
+    names plus "the taker": "the inversion test," "severed cost," "commons bond," and "the taker" as a
+    defined plain word. Where each appears (a sentence or a guide title) is not ruled; the guide lines are
+    still with him. What "commons bond" means is not ruled. **His account, recorded as given:** he
+    originally thought of "commons bonds" as an umbrella term for the forward bonds ("Foreclosure Bonds") and
+    the reverse bonds ("Restitution Bonds"); he asked whether that is a bad idea and could not recall whether
+    the appendix defines it. Session's answer: the appendix does not define it; its umbrella is the
+    "Accountability Bond" (B = B1 + B2).
