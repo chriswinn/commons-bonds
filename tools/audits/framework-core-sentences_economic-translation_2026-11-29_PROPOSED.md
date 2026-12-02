@@ -1848,3 +1848,24 @@ Concepts No. 8*, Chapter 1 (FASB's own copy). It confirms that the conceptual fr
 "Statements of Financial Accounting Concepts," kept apart from standards and not authoritative. It does NOT
 support using "statement" for one numbered item: there a Statement is a whole document, cited by numbered
 paragraph. Extract: `research/citations/fasb-concepts-statement-8_verification-and-quotes_2026-12-02.md`.
+
+49. **The name for the seven: "concepts," YES (2026-12-02, third session).** The seven are called concepts
+    and stay numbered 1 to 7. Each numbered item is one concept stated at paragraph length. "Sentences" is
+    retired in reader-facing text; the session's earlier proposal, "statements," was withdrawn after his
+    question ("I'm surprised you didn't suggest the 7 concepts"). Reasons: true of all seven; says more than
+    a container word; fits how he means them to be used (the summary one goes over with a class, a colleague
+    or at dinner); and it is the word FASB uses for the contents of its conceptual framework ("fundamental
+    concepts"; source note `research/citations/fasb-concepts-statement-8_verification-and-quotes_2026-12-02.md`;
+    he was given the link to check before ruling). Costs put to him: a concept does not "say" things, so
+    "under concept 4" or the title is used; each item holds more than one idea, with one governing idea; item
+    1 is written as instructions and item 6 carries a rule; the word leans on the guide titles, which are
+    still with him.
+
+    **Mechanical consequences (the word only; no other wording changes):**
+    - The line ahead of the seven (ruling 46) now reads: "The seven concepts are read together as the core of
+      the framework. The choices they rest on are listed after them." (Shown to him in this form with the
+      recommendation.)
+    - The bracketed references in the list of choices read "Concepts 1 and 3," "Concept 2," "Concept 4,"
+      "Concepts 1, 4 and 7," "Concept 5," "Concept 6, in full."
+    - "The note to sentence 2" becomes "the note to concept 2."
+    - Earlier sections of this report keep "sentence" as written; they are the record.

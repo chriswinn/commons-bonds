@@ -23,6 +23,9 @@ committed: the documents are under copyright.
 - "The Conceptual Framework is a coherent system of interrelated objectives and fundamental concepts that
   prescribes the nature, function, and limits of financial accounting and reporting and that is expected to
   lead to consistent standards."
+- "Establishment of objectives and identification of fundamental concepts will not directly solve financial
+  accounting and reporting problems. Rather, objectives give direction, and concepts are tools for solving
+  problems."
 - "Concepts Statements are not part of the FASB Accounting Standards Codification®, which is the source of
   authoritative GAAP recognized by the FASB to be applied by nongovernmental entities."
 - "Because a Concepts Statement does not establish GAAP, it is not intended to invoke application of Rule
@@ -42,6 +45,15 @@ committed: the documents are under copyright.
    Accounting Standards": neither was read. The session's recollection that standards were also once issued
    as "Statements" is unverified.
 3. Anything about the international board's framework: not read.
+
+**Link given to the author to check (2026-12-02):**
+`https://storage.fasb.org/Concepts%20Statement%208%E2%80%94Chapter%201%20(As%20Amended).pdf`. Citation: Financial
+Accounting Standards Board, *Statement of Financial Accounting Concepts No. 8, As Amended: Conceptual
+Framework for Financial Reporting. Chapter 1, The Objective of General Purpose Financial Reporting* (Norwalk,
+CT: FASB, December 2021).
+
+**Outcome.** The author ruled "concepts" as the name for the seven (ruling 49, section 26 of the slim-core
+report), the word this source uses for the contents of the framework.
 
 **Bearing on the name.** The precedent is for the word at this layer (concepts, kept apart from standards),
 not for calling each numbered item a statement. It also bears on "standards" as a name for the seven: in the
