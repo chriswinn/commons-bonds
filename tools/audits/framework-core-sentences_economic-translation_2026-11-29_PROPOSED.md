@@ -1451,6 +1451,17 @@ covers the taker definition (flag added to `darity-open-question_taker-as-role_2
     by someone other than the taker leaves the taker's debt in place, as a consequence of choice 1, because
     McDowell's unpaid figure turns on it.
 
+31. **Choice 5: YES, in new wording (2026-12-02, second session).**
+
+    > **A cost from an act already done is counted now, even if the cost has yet to arrive.**
+
+    Replaces "Each cost is sorted by the date of the act that causes it" **in the list of choices only**;
+    ruling 23 stands as the rule behind sentence 5 (this changes ruling 23's line that the choice would take
+    its wording). His points: "sorted" is imprecise and made sense only beside sentence 5; "counted" in
+    place of the session's "owed" (a cost from an act already done may be covered, so "owed" was not
+    accurate); "counted" over "added to the ledger." The choice states only the half a reader can reject:
+    counting a cost that has not yet arrived. Rejecting it lowers the look back, which is the headline.
+
 **Parked by the author for review after the six choices (2026-12-02; discussion, NOT ruled):** (a) his
 view that "who counts as someone" is already answered (whoever bears the cost), and whether that needs to be
 made clearer; (b) and (c) his inclination to change "the person" to "someone" in sentences 1 and 3.
