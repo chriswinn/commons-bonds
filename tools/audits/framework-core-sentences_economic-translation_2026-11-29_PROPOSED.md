@@ -1462,6 +1462,34 @@ covers the taker definition (flag added to `darity-open-question_taker-as-role_2
     accurate); "counted" over "added to the ledger." The choice states only the half a reader can reject:
     counting a cost that has not yet arrived. Rejecting it lowers the look back, which is the headline.
 
+32. **Choice 6: YES, as a pointer that names what is chosen (2026-12-02, second session).**
+
+    > **A loss that cannot be priced and cannot be undone is given no figure, and a rule decides in its
+    > place.** (Sentence 6, in full.)
+
+    Replaces "A loss that cannot be priced or undone is given no figure. Before a deal it passes to a rule:
+    keep the option." His point: a choice worded almost as sentence 6 itself adds nothing; all of sentence 6
+    is choice, so the list points to it and does not restate the rule (which also keeps the exception from
+    being dropped). "And" for "or": sentence 6 requires both conditions.
+
+**Discussion with choices 5 and 6 (2026-12-02; NOT rulings; for the steps named).**
+- *For the scope note (he called squaring this "intensely important"):* the working draft says the ledger
+  "does not say whether a taking was worth it," and sentence 6's rule comes close to saying so for one kind of
+  loss. Session's sketch: the ledger never says; sentence 6 is the one place the framework goes beyond the
+  ledger, for a loss with no figure that cannot be reversed, and the scope note should name it and say why.
+  His view: the framework stands against treating a depleted resource as nothing to consider (weak
+  sustainability; Daly 1990 and 1995 on file for the other side). Session's cautions: the defensible claim is
+  that a substitute not yet found cannot be assumed; the fish and rare-earth examples need cited cases.
+- *Session's reading of sentence 6:* "given no figure" follows from sentence 1 (no sourced figure, line left
+  open); "keep the option" is the only line in the seven that advises and does not measure.
+- *Two possible choices not on the list (raised by the session, not proposed):* the strictness of the
+  standard for agreement (sentence 3; hazard pay as the objection); no sourced figure means no entry
+  (sentence 1; a best estimate as the alternative).
+- *For the finding:* his thought that the many are made to bear costs for the few. Session's cautions: the
+  head count does not run one way across the cases (McDowell: few bearers, many gainers; carbon: many
+  bearers); what the cases share is bearers with no say and no recourse; "rent seekers" is a term of art
+  distinct from scarcity rent; Kant sits with choice 1, utilitarianism against it.
+
 **Parked by the author for review after the six choices (2026-12-02; discussion, NOT ruled):** (a) his
 view that "who counts as someone" is already answered (whoever bears the cost), and whether that needs to be
 made clearer; (b) and (c) his inclination to change "the person" to "someone" in sentences 1 and 3.
