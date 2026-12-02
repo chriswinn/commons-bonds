@@ -1839,3 +1839,12 @@ Adjacent sets, from memory and unchecked except Ostrom and Daly: a count plus a 
 design principles; Rawls's two principles; Koch's postulates; the Bradford Hill criteria; accounting
 standards cited by paragraph number); the noun makes a claim, so it must be true of all seven. "Statements"
 remains the session's proposal.
+
+**"Statements," the accounting precedent checked (2026-12-02; discussion; the name is NOT ruled).** He asked
+whether "seven standards" would work (session: no; a standard is issued by a body and adopted, and the word
+collides with "the standard measure" in the note to sentence 2 and with the safe minimum standard) and then
+asked that the session's recollection about FASB be verified. Read: FASB, *Statement of Financial Accounting
+Concepts No. 8*, Chapter 1 (FASB's own copy). It confirms that the conceptual framework is published as
+"Statements of Financial Accounting Concepts," kept apart from standards and not authoritative. It does NOT
+support using "statement" for one numbered item: there a Statement is a whole document, cited by numbered
+paragraph. Extract: `research/citations/fasb-concepts-statement-8_verification-and-quotes_2026-12-02.md`.
