@@ -57,6 +57,8 @@ what's waiting on the author · the exact next paste line.
 > session** writes only one new file of its own under `research/outreach/subjects/darity/` and touches nothing
 > else; it reports its status in chat and leaves the STATE.md line to the slim-core session (kickoff
 > `tools/workstream-handoffs/darity-note-kickoff_2026-11-29.md`). Neither session sends anything.
+> **ENDED 2026-12-02 (author):** the Darity-note session was abandoned and wrote no file. The one-session rule
+> applies again. Points for Darity now collect in `tools/audits/darity-open-question_taker-as-role_2026-11-30_DRAFT.md`.
 
 Live plan: [`tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md`](tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md).
 
