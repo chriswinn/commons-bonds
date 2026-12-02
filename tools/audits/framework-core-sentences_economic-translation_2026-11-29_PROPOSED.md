@@ -1515,6 +1515,10 @@ covers the taker definition (flag added to `darity-open-question_taker-as-role_2
 view that "who counts as someone" is already answered (whoever bears the cost), and whether that needs to be
 made clearer; (b) and (c) his inclination to change "the person" to "someone" in sentences 1 and 3.
 
+34. **Parked item (a), "who counts as someone": NO CHANGE (2026-12-02, second session).** His position
+    stands: someone is whoever bears the cost. Nothing goes on the open-questions list and no line is added
+    to the economic translation. The session withdrew its suggestion.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
