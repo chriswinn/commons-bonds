@@ -1776,3 +1776,16 @@ the drafts above.
   list given in chat adds two items from later rulings that have NOT been checked against any literature (one
   ledger per unit along its whole life, each cost charged by act, rulings 10 and 25; agreement as personal,
   ruling 36).
+- **The title's meaning, the author's words, recorded as given (2026-12-02; discussion):** "the severed costs
+  we bear and the weight of them are a common bond most people share. Even though we are often made to feel
+  the costs that we bear are minimal, we still see people around the world getting hit with costs they didn't
+  agree to. Identifying that pattern and the solution to it was the thought that made me think of 'commons
+  bonds' or turn of phrase 'Common Bonds' as the name of the book. And that is the middle stage." This
+  corrects the session's remark that the title names only the remedy: "bond" is both the tie among those who
+  bear severed costs and the instrument. Also discussed: he had considered "commons inversion test" as a name
+  and even as a title, found it verbose, and felt it would undersell the framework as only a way of finding
+  costs. Session's view: the framework finds costs, counts what is still owed, and says who owes it; the
+  inversion test is the first of the three and most of what is the framework's own sits in the second.
+  Session's caution on the tie meaning: "most people share" is a claim about how widespread bearing is, which
+  the chosen cases cannot support (ruling 40); it is the author's framing for the chapters, not a line for
+  the seven or the finding.
