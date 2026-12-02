@@ -1656,6 +1656,19 @@ is personal and cannot be given on another's behalf. Full exchange:
     1). A stand "against weak sustainability" by name would contradict that line. The framework accepts a
     shown substitute and refuses an assumed one. Option B (a named stand in the scope note) was not taken.
 
+44. **The scope note: YES as worded (2026-12-02, third session).**
+
+    > The ledger measures what is owed and unpaid. It does not weigh benefits, and it does not say whether a
+    > taking was worth it. In one place the framework goes further than the ledger. A loss that cannot be
+    > priced and cannot be undone has no figure to weigh, and a line left out of a decision is treated as
+    > zero. For that loss alone the framework gives a rule for the decision, and the rule weighs what would
+    > be given up by keeping the option.
+
+    Carries the three points of ruling 42. The first two sentences are the working draft of section 13,
+    unchanged. It does not name sentence 6 by number, so it reads alone; it uses sentence 6's own words for
+    the loss. Put to him and left as is: "a line left out of a decision is treated as zero" leans on
+    sentence 1 for why a zero is wrong; saying so outright would cost one more clause.
+
 ### Task flagged by the author, 2026-12-02 (to decide, not decided)
 
 Whether it adds value to print, with the seven and the note, one brief line saying what each sentence is for,
