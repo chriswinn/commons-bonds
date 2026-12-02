@@ -1378,7 +1378,7 @@ for cutting as redundant with sentence 1; not yet ruled.
 **All seven sentences, the note and the taker definition now have his yes on final wording. He has not yet
 ruled on the seven as a set.**
 
-## 26. The framework's choices: PROPOSED 2026-12-02, not ruled
+## 26. The framework's choices: PROPOSED 2026-12-02; ruled one at a time the same day (rulings 27 to 33, below)
 
 Opening line (his phrase, with one sentence added): "These are the framework's choices, not its findings. A
 reader who chooses differently will get a different ledger from the same facts."
@@ -1489,6 +1489,27 @@ covers the taker definition (flag added to `darity-open-question_taker-as-role_2
   head count does not run one way across the cases (McDowell: few bearers, many gainers; carbon: many
   bearers); what the cases share is bearers with no say and no recourse; "rent seekers" is a term of art
   distinct from scarcity rent; Kant sits with choice 1, utilitarianism against it.
+
+33. **Opening line of the list: YES as worded (2026-12-02, second session).** "These are the framework's
+    choices, not its findings. A reader who chooses differently will get a different ledger from the same
+    facts." Edge accepted with the proposal: for the rule in choice 6, a different choice gives the same
+    ledger and a different decision.
+
+**The list as ruled (rulings 27 to 33):**
+
+> These are the framework's choices, not its findings. A reader who chooses differently will get a different
+> ledger from the same facts.
+>
+> 1. The right not to bear a cost belongs to the person who would bear it. The taker must cover the cost or
+>    have that person's agreement. (Sentences 1 and 3.)
+> 2. A cost is counted only if someone bears it, now or later. A harm to a place is counted through those it
+>    leaves with less. (Sentence 2.)
+> 3. What is set against one cost does not count against another. Good on one line does not cancel harm on
+>    another. (Sentence 4.)
+> 4. Each cost is charged to the party whose act causes it. (Sentences 1, 4 and 7.)
+> 5. A cost from an act already done is counted now, even if the cost has yet to arrive. (Sentence 5.)
+> 6. A loss that cannot be priced and cannot be undone is given no figure, and a rule decides in its place.
+>    (Sentence 6, in full.)
 
 **Parked by the author for review after the six choices (2026-12-02; discussion, NOT ruled):** (a) his
 view that "who counts as someone" is already answered (whoever bears the cost), and whether that needs to be
