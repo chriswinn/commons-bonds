@@ -1703,3 +1703,45 @@ he rules on the set: it helps a first-time reader and gives each sentence a hand
 be quoted in place of the sentence, and every word added to the core must earn its place. Session's lean,
 not a ruling: yes, as margin labels or a small table beside the seven, marked as a guide and not part of the
 text.
+
+### The flagged task, discussion of 2026-12-02 (third session; NOT ruled; he is sleeping on it)
+
+Session's recommendation put to him, changed from the lean above: print short titles only, as a marked guide;
+keep the question lines out of the core (a question can be quoted in place of the sentence; two were out of
+step with rulings 29 and 32; eight more lines to rule). **His response, recorded as given, not a ruling:** the
+lines add clarity to the framework's steps, especially for a lay person; at a glance the short titles read as
+aligned with economists and their terms, and the question lines as guide posts for readers without that
+background. He asked for (a) a review of whether "the seven sentences" needs a better name, since they are
+paragraphs, and (b) suggested changes to the titles and the question lines.
+
+**Session's view after his point:** two readers, two guides is a fair reason to print both (title as the
+heading, question beneath, both marked as a guide). With the questions repaired the "out of step" objection
+goes; the remaining cost is that each line needs his yes and must be kept in step with its sentence.
+
+**(a) A name for the seven (PROPOSED).** "Sentences" is not accurate (sentence 1 runs to nine). Words already
+used inside the core are ruled out because they would collide: "rule" (sentence 6, scope note), "line"
+(the ledger), "choice" (the list). "Principles" and "propositions" claim more than the seven are (the choices
+are the principles; nothing here is proved). "Steps" implies an order of work that sentences 3 to 6 do not
+have. Recommended: **"statements"** (accurate, plain, one reading; a statement may run to several sentences).
+Second: "parts." A change touches the line ahead of the seven (ruling 46), the parentheticals in the list of
+choices, and "the note to sentence 2"; all mechanical.
+
+**(b) Titles and question lines (PROPOSED; drafts for his marks).**
+
+| | Title now | Title suggested | Question now | Question suggested | Why |
+|---|---|---|---|---|---|
+| 1 | The definition | The severed cost | What is being measured? | (keep) | "The definition" does not say of what when read alone. |
+| 2 | How costs are found | (keep) | How do you know a cost is real and not invented? | How do you know a cost is real? | "And not invented" repeats "real." |
+| Note | The note to sentence 2 | The unit itself | What about the thing taken, apart from the damage done taking it? | Is the thing taken itself a cost? | The old title is not a handle. Costs arise along the unit's whole life, not only in the taking (ruling 10). |
+| 3 | What counts as covered | (keep) | What counts as paid? | When is a cost no longer owed? | "Paid" drops agreement, which is half of the sentence. |
+| 4 | No offsetting | (keep; the one term of art) | Can good done in one place cancel harm in another? | Can what is paid toward one cost cancel another? | "Place" sounded geographic (ruling 29). |
+| 5 | The ledger reads both ways | (keep) | Is this for past harm or for future decisions? | Is the ledger for past harm or for future decisions? | "This" has no referent when the line is read alone. |
+| 6 | What cannot be priced or undone | What cannot be priced and cannot be undone | What about what no number can capture? | What if a loss has no price and cannot be undone? | Both conditions are required (ruling 32); the old question was an idiom and dropped the second. |
+| 7 | Who owes, and in what form | (keep) | Who pays, and what if they have vanished? | Who owes, and what if they no longer exist? | Sentence 4 separates who pays from who owes; "no longer exists" is sentence 7's wording. |
+
+On his reading of the titles: only "No offsetting" is a term of art; "covered" is the core's own word. The
+other titles are plain. The split he sees still holds as a matter of form: a title names the subject, a
+question says why a reader would ask.
+
+**Open for his ruling when he returns:** print titles, questions, both or neither; the name; then his marks on
+the drafts above.
