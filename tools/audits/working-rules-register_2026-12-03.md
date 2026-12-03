@@ -1,6 +1,6 @@
 # Register of working rules
 
-**Status:** PROPOSED 2026-12-03. Internal. For the author to confirm or strike, one row at a time. Nothing
+**Status:** PROPOSED 2026-12-03; being marked row by row (row 1 marked). Internal. For the author to confirm or strike, one row at a time. Nothing
 here is a new rule; each row records a rule sessions have been working under, where it came from, and how far
 it reaches. Kickoff step 6 (`tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`).
 
@@ -22,7 +22,7 @@ origins. Part 1 is the page that matters.
 
 | # | The rule as sessions have applied it | Origin | Reach, and what is uncertain | Session's suggestion |
 |---|---|---|---|---|
-| 1 | "The framework has no formula of its own." | Inference. The words first appear in the handoff v1.0.6 list of rulings, about one line (the unit itself: filled by the rent where measured, open otherwise). I found no numbered ruling that carries them. | Applied in sorting list pass 1 as a general ban. He said on 2026-12-03 it was ruled for one line. | Confirm the narrow reach: one line. A formula is cut when it is wrong, unsourced or does no work. |
+| 1 | "The framework has no formula of its own." | Inference. The words first appear in the handoff v1.0.6 list of rulings, about one line (the unit itself: filled by the rent where measured, open otherwise). I found no numbered ruling that carries them. | Applied in sorting list pass 1 as a general ban. He said on 2026-12-03 it was ruled for one line. | **STRUCK by the author, 2026-12-03 (ruling 63; option B).** No session cites the sentence again. The one line it was about is covered by the note to concept 2 and ruling 58. A formula is judged on whether it is right, sourced and does work. |
 | 2 | "An unsourced number is not offered as an option outside a labelled thought experiment." | Note turned into a rule by a session. It was his reaction to the formula audit on 2026-11-28; he corrected the record the same day: a reaction is not a ruling. | The same effect now rests on firmer ground: the kickoff he approved (ruling 62) and his clarification of 2026-12-03. But the appendix still prints figures it labels as its own estimates, and what becomes of each is not ruled. | Strike this row as a rule; rows 21 and 22 govern. Decide the labelled estimates case by case at step 5. |
 | 3 | The formula audit of 2026-11-28 decides what stays. | Note. The audit recommends repairs; it never asked whether a piece is needed, and it predates the slim core. | Sessions leaned on it without saying so. He asked on 2026-12-03 for each recommendation to state what the audit said (ruling 60). | Confirm the corrected rule: say what the audit recommended, and that it predates the core. |
 | 4 | The appendix's working parts are given: three ways of counting, the Four Gates, the Hotelling Identity, the ten kinds of commons, distance as the shield. | Inherited from the appendix v2.0.1. None is in the core as ruled. | Hard calls 3, 4, 5 and 7 are paused (ruling 60). "Three ways of counting" has never been examined as an idea. He has said that "cost severance scales with distance" cannot stand. | Treat each as unruled until its hard call. Sessions must not cite them as settled. |
@@ -112,6 +112,7 @@ origins. Part 1 is the page that matters.
 | total CS = (CSD − B₁) + (RCV − B₂) | Retired by ruling 59; a line-by-line replacement is to be built |
 | "Sentences" as the name for the seven | Ruling 49: "concepts" |
 | The five-pass rigor pipeline, acceptance panels, convergence runs | The lean pipeline, ratified 2026-10-25 |
+| "The framework has no formula of its own" (register row 1) | Struck, ruling 63. The note to concept 2 and ruling 58 cover the one line it was about |
 | The sorting list as the method for the appendix | Ruling 60: cases first; the sorting list is the final check |
 
 ## What I could not settle

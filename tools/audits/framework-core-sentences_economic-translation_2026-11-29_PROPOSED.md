@@ -2175,3 +2175,13 @@ present-day gap (session's memory, unverified).
     to main and close out." `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`. No
     work under it has started. Next: step 1 part (a) and step 6, in a new session.
 
+### The register of working rules: marks (begun 2026-12-03)
+
+Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are put to him one at a time.
+
+63. **Register row 1, "The framework has no formula of its own": STRUCK (2026-12-03). Option B.** His word:
+    "B." Three options were put: keep it for the one line only; strike it; make it general. Struck because
+    the one line it was about (the unit itself) is already governed by the note to concept 2 and by ruling
+    58, and the sentence had been misapplied once as a general ban. No session cites it again. A formula is
+    judged on whether it is right, sourced and does work. The words came from a line in the handoff v1.0.6;
+    no numbered ruling had carried them.
