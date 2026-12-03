@@ -2263,3 +2263,21 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
       two forms are still open (hard call 8), and whether "reparations bond" fits Darity and Mullen's program
       is one of the questions put to Darity on 2026-11-15.
     - **Still to source before any use:** the terms on which the account is held and its balance.
+
+68. **Two things, 2026-12-03.** His words: "keep the name 'Restitution' as in concept 7 ; run the rest of the
+    cases, but create a prompt to run them in a fresh session."
+    - **"Restitution" stays as concept 7 has it.** "Reparations" is not adopted as the name for what is owed
+      after the fact, nor as an umbrella. Before ruling he corrected the session, which had said that using
+      "reparations" now would settle a question put to Darity: a working term can always be changed after
+      that conversation. The session withdrew the point.
+    - **Step 3 is approved to run, in a fresh session,** on the list as it stands. Kickoff:
+      `tools/workstream-handoffs/cases-first-step-3_sketch-ledgers_kickoff_2026-12-03.md`. The session's
+      advice, which he took: the open questions from the pilot ledgers need not be answered first; cells
+      that depend on one are marked.
+    - **Not ruled:** question 2 (who owes a cost that arises further down the chain). It was put to him
+      with three options and a recommendation (as ruled, with the parties who made the act possible and
+      what they gained printed beside each line); he gave no answer. Also not ruled: that the case list is
+      complete.
+    - **His correction on question 3, recorded earlier as a remark:** a cost caused by one act being
+      reserved as a single sum is not a break; "the whole" can be a whole act of taking, as against many
+      along a supply chain. The step 3 kickoff adds a mark, "needs a convention", for cases of that kind.
