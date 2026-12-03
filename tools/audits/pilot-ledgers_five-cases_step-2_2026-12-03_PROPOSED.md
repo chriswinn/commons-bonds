@@ -386,6 +386,24 @@ two ways under two statutes.
    is $17.1 million and the interest runs on that; $17.5 million is the earlier award for land and gold
    together, without interest.
 
+**The author's remarks on findings 1 to 3, 2026-12-03. Recorded as remarks ("I tend to think"; "I feel"), not
+as rulings.** (a) Money held in escrow and not forfeited is still there if and when a descendant chooses to
+accept it, so it is fairly shown as set aside. (b) The finished framework could serve the Lakota's own case:
+the ledger shows that the award did not cover the whole debt (the gold; the land valued as of 1877), so
+refusing it withholds agreement that the court's finding settled what was owed.
+**The session's reply, for him to weigh.** On (a): this keeps the core's wording as it stands. The row would
+read "set aside, not accepted", counted only against the one cost it was set against (concept 4). On (b): the
+ledger can show, from the court's own record, that the award was set against one line and not the others.
+That much is fact. Three cautions. First, why the award is refused needs a source; the chapter now says the
+land is not substitutable by money "at any amount", which is a different reason from "the sum was too small",
+and the book should not supply a reason for them. Second, the opinion supports the point about gold only for
+the gold taken by trespassers before 1877, which was kept out of the sum that bears interest; whether the
+1877 valuation of the land counted the gold still in it is not in the passages read. Third, the terms on
+which the account is held, and its balance, are not yet sourced. **A point he may want, not wording:** the
+court's figure entered as a floor on the land's row, with the rest left open for good, as the note to concept
+2 does for rent. That would answer "who may say it cannot be priced": the sourced figure and the open
+remainder both stand.
+
 **Is the chapter right that the framework cannot reach this?** The ledger reaches most of the structure: the
 takers, the acts, the failed agreement, what was and was not paid. What it cannot do is put a figure on row B1
 that the bearer would own. And on its present wording it risks doing something worse, which is to read the row
