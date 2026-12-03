@@ -404,6 +404,26 @@ court's figure entered as a floor on the land's row, with the rest left open for
 2 does for rent. That would answer "who may say it cannot be priced": the sourced figure and the open
 remainder both stand.
 
+**RULED 2026-12-03 (ruling 67; the points only).** Money the taker has set aside counts as set aside, even
+where the bearer has not accepted it. The row reads "set aside, not accepted". It counts only against the cost
+it was set against, and it is not the bearer's agreement. The core's wording stands, so findings 1 and the
+first half of 3 are no longer breaks. **Not ruled:** the floor with an open remainder; who may say a loss
+cannot be priced (finding 2); how a return in kind is shown.
+
+**His remark with the ruling, recorded as a remark:** the missing row for return shows that anything meant to
+cover a severed cost has to address all of it, and all of that would be called "reparations".
+**The session's reply.** The substance is already in the core: the ledger is read line by line, so a payment
+toward one line leaves every other line owed, and concept 3's "what is set against it" is wide enough to hold
+a return in kind as well as money. So no new row is needed; a return would be entered on the land's own line
+as the thing set against it. On the name, two cautions. The core's word for what is owed after the fact is
+"restitution" (concept 7), and the names of the bond's two forms are still open. And "reparations" is Darity
+and Mullen's word for a particular program; whether the book may use "reparations bond" is one of the
+questions he has put to Darity. The word is worth taking to hard call 8, not fixing here. One thing on file
+that may help then: the usage note ruled on 2026-11-27 (stop 10) records that the United Nations' 2005
+principles use "restitution" narrowly, for restoring the original situation, and "compensation" for money
+paid for assessable harm. Those two words already name the two kinds of entry this case needs. (The
+principles themselves have not been opened; that note rests on their published introduction.)
+
 **Is the chapter right that the framework cannot reach this?** The ledger reaches most of the structure: the
 takers, the acts, the failed agreement, what was and was not paid. What it cannot do is put a figure on row B1
 that the bearer would own. And on its present wording it risks doing something worse, which is to read the row
@@ -417,7 +437,7 @@ One at a time. Each is a question about the core or about a convention. None is 
 
 | # | The question | Where it came from | What turns on it |
 |---|---|---|---|
-| 1 | **Can a taker cover a cost by setting money aside when the bearer refuses it?** As worded, yes (concepts 1 and 3). | Black Hills, findings 1 to 3 | Whether the core contradicts Chapter 10. It also decides what "covered" means in every case where money was paid without the bearer's consent |
+| 1 | **RULED (ruling 67).** ~~Can a taker cover a cost by setting money aside when the bearer refuses it?~~ Money set aside counts as set aside, is shown as not accepted, and counts only against its own cost. Still open beneath it: who may say a loss cannot be priced; how a return in kind is shown. | Black Hills, findings 1 to 3 | Whether the core contradicts Chapter 10. It also decides what "covered" means in every case where money was paid without the bearer's consent |
 | 2 | **Does each party in the chain owe only the costs its own act causes, or does the chain answer for every cost on the unit?** Already open with him (observation 1). | Norway, findings 1 and 3 | The Norway figure in the figure ledger, the appendix and three chapters' drafts. Under the core as ruled it is not Norway's debt |
 | 3 | **A clarification, not a break (the author's correction):** "the whole" can be a whole act of taking, so a cost caused by one act is reserved as a single sum at that act. Still open beneath it: whether a risk is covered at its expected value or in full. | The crew, findings 1 and 2 | The appendix's Scenario 8, which reserves a launch cost per ton and so leaves the crew unrescued at its high edge |
 | 4 | **When the unknown is a payment, what does the floor mean?** Concept 1 speaks only of unknown costs. | Libby, finding 1; Norway, finding 4 | The template; and whether "the total is a floor" stays true |
@@ -442,9 +462,9 @@ gives an answer the case cannot bear, or none.
 | | Libby | Norway | The seabed | The crew | The Black Hills |
 |---|---|---|---|---|---|
 | The taker | Held; more takers than the appendix names | Strained: one party in four roles | Held | Held | Held: a government by its own act |
-| 1. The severed cost | Strained: an open payment | Strained: an open payment | Open line | Held | **Broke:** reads a refused sum as cover |
+| 1. The severed cost | Strained: an open payment | Strained: an open payment | Open line | Held | Held, by ruling 67: set aside, not accepted |
 | 2. How costs are found; the unit itself | Held | Strained: what "saved" means | Strained: no person bears | Held | Held |
-| 3. What counts as covered | Held | Held; a government's agreement shown | Strained: a body that acts for all | Strained: the household | **Broke:** cover without consent |
+| 3. What counts as covered | Held | Held; a government's agreement shown | Strained: a body that acts for all | Strained: the household | Held, by ruling 67: a sum set aside is not agreement |
 | 4. No offsetting | Held | Held; removes the printed figure | Held | Held | Held |
 | 5. Both ways; the reading date | Strained: a continuing act | Held | Held | Strained: act against unit | Strained: holding |
 | 6. Cannot be priced or undone | Open line: a death | Not reached | Open line; the rule has nothing to weigh | Open line | **Broke:** who says; and it could be undone |

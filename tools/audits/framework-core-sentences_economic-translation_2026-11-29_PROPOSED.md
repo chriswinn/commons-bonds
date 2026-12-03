@@ -2242,3 +2242,24 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
     **Flag added with the ruling (not a decision):** no process exists for bringing the chapters in line with
     the core, and the work plan v1.0.7 predates the core. Before winter break the plan is revised for the
     core and he decides which chapters wait; brought to him when part (c) of the inventory is done.
+
+67. **Question 1 from the pilot ledgers: money set aside counts as set aside, even where the bearer has not
+    accepted it (2026-12-03). The points only; no wording is ruled. The core's wording stands.** His words:
+    "Yes, record it as a ruling on question 1." His reason, given before the ruling: as long as the money is
+    kept in escrow and not forfeited, it is there if and when a descendant chooses to accept it.
+    - A sum the taker has set aside toward a cost is shown on that cost's line as set aside.
+    - Where the bearer has not accepted it, the line says so: set aside, not accepted. Setting money aside
+      is not the bearer's agreement, and the ledger does not treat it as one.
+    - It counts only against the cost it was set against (concept 4). Every other cost in the case stays as
+      it was.
+    - **So concepts 1 and 3 are not reopened.** The pilot ledgers had marked two cells of the Black Hills
+      column "broke"; on this ruling they read as held, with the row shown as set aside and not accepted.
+    - **Not ruled:** the session's point that a court's figure could be entered as a floor with the rest left
+      open for good; who may say a loss cannot be priced; how a return in kind is shown; anything about the
+      wording of Chapter 10.
+    - **His remark with the ruling, recorded as a remark:** the missing row for return in kind shows that
+      anything meant to cover a severed cost has to address all of it, and that the whole of that would be
+      called "reparations". The session's reply is in the pilot-ledgers file. The names of the commons bond's
+      two forms are still open (hard call 8), and whether "reparations bond" fits Darity and Mullen's program
+      is one of the questions put to Darity on 2026-11-15.
+    - **Still to source before any use:** the terms on which the account is held and its balance.
