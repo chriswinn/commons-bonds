@@ -2171,3 +2171,7 @@ present-day gap (session's memory, unverified).
     before any cited source. Written into the kickoff and noted in CLAUDE.md. **The kickoff as a whole is
     still PROPOSED;** step 1 is now split over three sessions.
 
+62. **The kickoff for the cases-first build: APPROVED (2026-12-03).** His words: "I approve the kickoff, merge
+    to main and close out." `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`. No
+    work under it has started. Next: step 1 part (a) and step 6, in a new session.
+

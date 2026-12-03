@@ -1,7 +1,7 @@
 # Kickoff: building the appendix from the core outward, cases first
 
-**Status:** PROPOSED 2026-12-03, for the author's approval. The approach itself is approved (ruling 60). This
-file is the plan for carrying it out; no work under it starts until he approves it.
+**Status:** APPROVED by the author 2026-12-03 (ruling 62; the approach by ruling 60; the sub-agent exception
+by ruling 61). No work under it has started.
 **Internal.** Addressed to the next Claude sessions. Report only: nothing is applied to the Technical Appendix,
 the engines, the figure ledger or any chapter until he says so. Nothing is sent to anyone.
 
@@ -121,7 +121,7 @@ each. The limits:
 
 ## What he decides, and when
 
-1. **Now:** this plan.
+1. **Done 2026-12-03:** this plan, approved.
 2. **After step 1:** that the case list is complete, and which case is the pilot. Session's suggestion to
    weigh then, not a decision: Libby (one main taker, a bankruptcy trust that pays as the taker, a closed
    mine, every act done) is simpler than McDowell and exercises more of the taker definition.
