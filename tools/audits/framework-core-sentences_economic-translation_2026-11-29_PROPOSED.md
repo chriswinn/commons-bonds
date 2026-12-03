@@ -2114,3 +2114,25 @@ by agreement (ruling 40); a source for a worker who could not see the cost (his 
 fund is fed; cited cases of a resource with no substitute found; Darity and Mullen on why they favor a
 present-day gap (session's memory, unverified).
 
+59. **Hard call 2, the two-part decomposition: YES, on the amended recommendation (2026-12-03).**
+    - **Kept:** two parts, the look back and the look ahead (concept 5), divided at a stated reading date.
+    - **Each cost is sorted by the date of the act that causes it** (ruling 23, choice 5), not by when the
+      cost arrives, which is how the appendix sorts.
+    - **Each part is computed line by line:** the cost, less what the taker has covered as of the reading
+      date, never below zero.
+    - **Retired:** the formula total CS = (CSD − B₁) + (RCV − B₂). **To build and edge-test in its place
+      (sketch put to him):** as of the reading date, each line's shortfall is its cost less what the taker
+      has covered toward it, or zero if that is negative; look back = the shortfalls on every line whose act
+      is already done; look ahead = the shortfalls on every line whose act is still to come.
+    - **His corrections, which changed the recommendation:** the difference between the appendix's halves and
+      concept 5 is a date, not a kind of cost (the session had said "by the kind of cost," wrongly); and any
+      formula needs a date variable, the "as of" date of the reading. The formula audit had itself recommended
+      adding a dividing date; the session had not told him so. The three real differences: which date sorts a
+      cost (arrival against act); the appendix's forward half starting at the taking, so past cases overlap;
+      total minus total against line by line.
+    - **Session's reading, for him to mark if he disagrees:** row 5.3 (the independence note) is cut.
+    - **Not settled by this:** the names (hard call 8); row 1.7c (CS = RCV − B in aggregate), still marked
+      for discussion. For a case where every act is done (McDowell) the whole ledger is look back.
+    - **Rows 3.1 and 17.2 explained to him at his request** (the term-by-term translation; the sum-of-costs
+      form); the session recommends both as read under ruling 58; he has not marked either.
+
