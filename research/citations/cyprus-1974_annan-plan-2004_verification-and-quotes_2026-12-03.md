@@ -28,9 +28,10 @@ fields". He calls this a personal and family view and wants the case built from 
 will state his own interest in the case plainly.
 **What the published summary says on that point** (section 4c, paragraph 11): compensation "on the basis of its
 value at the time of dispossession adjusted to reflect the appreciation of property values in comparable
-locations", paid in bonds. That is not what the family understood. The plan's own annex has not been read
-(item 25 on his source list), so which is right is open. Either way, the date at which a taken thing is valued
-is the same question the Black Hills raises.
+locations", paid in bonds. That is not what the family understood. **The plan's own annex has since been
+read (section 4d) and says the same as the court on the basis of valuation.** What the annex adds is the form
+of payment: a third in bonds redeemable after 25 years and two thirds in certificates of uncertain worth. Either
+way, the date at which a taken thing is valued is the same question the Black Hills raises.
 
 **What it bears on.** Whose agreement counts, and who sets the price (question D of the step 3 report, and his
 remarks of 2026-12-03): a settlement drawn up by negotiators was put to the bearers in a vote and refused;
@@ -281,6 +282,83 @@ that found the commission's remedy wanting in practice; none was read.
 
 ---
 
+## 4d. The plan itself: *The Comprehensive Settlement of the Cyprus Problem*, as finalised 31 March 2004, Foundation Agreement Article 10 and Annex VII ("Treatment of Property Affected by Events since 1963")
+
+Primary in substance: the plan's own text. **Read in two copies, neither the United Nations' own:** one hosted
+by the Assembly of Turkish American Associations (`https://www.ataa.org/pdf/UN_Comprehensive_Settlement_Plan_of_the_Cyprus_Question.pdf`;
+fingerprint `8301bfa813cc8800`), from which the quotations below are taken, and one hosted by the *Cyprus Mail*
+(`https://www.cyprus-mail.com/wp-content/uploads/2024/06/AnnanPlan.pdf`; `1ab286de4b940cb3`), which has the same
+wording at the passages compared. Each host has a side in the dispute, so the United Nations' copy should be
+checked before any use. About 48,000 words; read at the property passages only.
+
+**The rule (Article 10 of the Foundation Agreement).**
+
+- "Dispossessed owners who opt for compensation, as well as institutions, shall receive full and effective
+  compensation for their property on the basis of value at the time of dispossession adjusted to reflect
+  appreciation of property values in comparable locations. Compensation shall be paid in the form of guaranteed
+  bonds and appreciation certificates".
+- "All other dispossessed owners have the right to reinstatement of one-third of the value and one-third of the
+  area of their total property ownership, and to receive full and effective compensation for the remaining
+  two-thirds. However, they have the right to reinstatement of a dwelling they have built, or in which they lived
+  for at least ten years, and up to one donum of adjacent land".
+
+**How the land was to be valued (Annex VII, definitions).**
+
+- "Current value – value of a property at time of dispossession, plus an adjustment to reflect appreciation based
+  among other things on increase in average sale prices of properties in Cyprus in comparable locations in the
+  intervening period up to the date of entry into force of the Foundation Agreement."
+- "Original state - the state or condition of affected property at the time of dispossession of the dispossessed
+  owner, not including improvements subsequently made by any party, assessed at current value."
+- "Market value - the amount for which a property could be sold on the open market … at the time of assessment."
+  (A separate term; compensation is at current value, not market value.)
+
+**How the compensation was to be paid (Annex VII, Attachment 2, Articles 17 and 18).**
+
+- "Successful claimants for compensation shall first receive claim receipts … Claim receipts may be exchanged for
+  compensation bonds and property appreciation certificates, five years after entry into force of the Foundation
+  Agreement. The ratio of the nominal value of bonds to total current value of all properties in the portfolio of
+  the Compensation Trust shall be fixed at 33.3%".
+- "The nominal value of compensation bonds at maturity shall be guaranteed by the federal government."
+- "Compensation bonds shall mature 25 years after issuance and shall be redeemable for cash from the Compensation
+  Trust."
+- "Certificates shall be entitled to dividend if payable." And: "After the final maturity date on issued bonds,
+  the certificate holders shall receive all proceeds of any subsequent sale or lease of affected property from the
+  holdings of the Compensation Trust."
+- The fund: "The Fund shall receive all proceeds from the use or disposal of property that has been transferred to
+  the Property Board. In addition, the federal government shall provide a first contribution of 100 million Cyprus
+  pounds towards the initial capital of the Fund … and shall seek a contribution from international donors."
+
+**Limits on getting land back (Annex VII, Articles 9 and 16).**
+
+- "Title to affected properties, other than religious sites, which are owned by institutions shall be transferred
+  to the Property Board in exchange for compensation." Institutions include "companies (other than sole
+  corporations)".
+- "Agricultural land shall not be reinstated if this warrants a sub-division into plots of less than five donums,
+  or less than two donums for irrigable land."
+
+**Loss of use since 1974 (Annex VII, Article 21).**
+
+- "Any claims for compensation for loss of use of an affected property for any period commencing with
+  dispossession shall be considered by the constituent state from which the claimant hails".
+
+**What this settles about the two accounts.**
+
+1. *The basis of valuation.* The plan valued land as it stood when it was taken, raised by the growth in property
+   prices since. It did not value it as it stands now. On this the court's summary is right and the family's
+   understanding ("the value of the land now", as fallow fields) is not what the text says.
+2. *The form of payment.* The plan's "full and effective compensation" was to be paid as paper. One third of the
+   value was in bonds guaranteed at face value, redeemable in cash 25 years after issue, and issued no sooner
+   than five years after the settlement. Two thirds was in certificates with a dividend "if payable" and a share
+   of what the Property Board's holdings later sold for. No source read says what that paper would have been
+   worth. So a family could reasonably have expected far less than the stated value, and far later; whether
+   "pennies on the dollar" is fair cannot be said from the text.
+3. *Who would pay.* The fund's first capital came from the federal government of the reunited island and from
+   donors. Nothing in the passages read puts a payment on Turkey. Claims for loss of use since 1974 were sent to
+   the claimant's own constituent state. This supports the Greek Cypriot government's stated objection (section
+   2d).
+4. *Large holdings and company-owned property.* An owner of much land would have had one third back and two
+   thirds in paper. Property owned through a company would have had none back.
+
 ## 5. The author's account set beside the sources
 
 | His account (2026-12-03) | What was read |
@@ -307,7 +385,7 @@ it would describe a later generation.
 - The United Nations symbol and text of his letter of 7 June 2004.
 - The exit poll the journal article cites, and any survey of voters' reasons.
 - A Turkish Cypriot voter's or leader's reasons in their own words.
-- The Annan Plan itself, Annex VII (property), in place of the court's summary.
+- The United Nations' own copy of the plan (the annex was read in two other hosts' copies; section 4d).
 - Recognition of the north; the European Union's rules on trade with it.
 - How many Greek Cypriots and how many Turkish Cypriots were displaced, and what became of Turkish Cypriot
   property in the south.

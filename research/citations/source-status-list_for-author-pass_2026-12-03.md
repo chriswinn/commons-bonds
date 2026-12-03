@@ -145,7 +145,7 @@ of the sourcing-pass extracts.
 |---|---|---|
 | 23 | President Papadopoulos's broadcast of 7 April 2004, in full | The Republic of Cyprus Press and Information Office; the Cyprus News Agency archive |
 | 24 | His letter to the Secretary-General of 7 June 2004, as a United Nations document | The UN Digital Library, Security Council documents for June 2004 |
-| 25 | The Annan Plan's own property annex (Annex VII) | The UN peacemaker database; annanplan.org is cited in the report |
+| 25 | The Annan Plan's own property annex (Annex VII). **Found and read later the same day, in two copies hosted by interested parties** (extracts, section 4d of the Cyprus file; sent to him as `Annan-Plan_2004-03-31_full-text_ATAA-copy.pdf`, fingerprint `8301bfa813cc8800`). **Still wanted: the United Nations' own copy,** to check the wording | The UN peacemaker database; annanplan.org is cited in the report |
 | 26 | A survey or exit poll of why people voted as they did, on each side | Cyprus university research centres; the journal article cites an exit poll without naming it |
 | 27 | A Turkish Cypriot leader's or voter's reasons in their own words | Press of April 2004; Mehmet Ali Talat's statements |
 | 28 | Recognition of the north, and the European Union's rules on trade with it | UN Security Council resolutions 541 (1983) and 550 (1984); the Union's Protocol 10 and its "Green Line" regulation |
