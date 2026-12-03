@@ -291,6 +291,12 @@ sort the four costs correctly. A payment returned is handled. The open line read
    the act, even where there is a unit. The rigor test said as much in general terms ("A per-unit figure is an
    allocation where harm is not proportional to units"), and the per-unit rule is on the list of formulas
    still to build.
+   **The author's correction, 2026-12-03, recorded as a remark and not as a ruling:** this is not a break.
+   The core already takes the whole where there is no unit, and a single sum where there is no unit. What
+   needs saying is that "the whole" can be a whole act of taking, as against many acts along a supply chain,
+   and not only a whole commons. The session agrees and had overstated it: the core's own rule (each cost by
+   the act that causes it) gives the right answer, and the wording needs a clarifying sentence. Where that
+   sentence goes, and its wording, are his.
 2. **An expected value cannot pay for the thing itself.** Reserving a fifth of the cost of a rescue does not
    buy a fifth of a rescue. For one venture the cost is all or nothing. Covering a risk needs either the full
    sum posted or an insurer, who would then pay as the taker. The rigor test listed this as unsettled ("a
@@ -395,7 +401,7 @@ One at a time. Each is a question about the core or about a convention. None is 
 |---|---|---|---|
 | 1 | **Can a taker cover a cost by setting money aside when the bearer refuses it?** As worded, yes (concepts 1 and 3). | Black Hills, findings 1 to 3 | Whether the core contradicts Chapter 10. It also decides what "covered" means in every case where money was paid without the bearer's consent |
 | 2 | **Does each party in the chain owe only the costs its own act causes, or does the chain answer for every cost on the unit?** Already open with him (observation 1). | Norway, findings 1 and 3 | The Norway figure in the figure ledger, the appendix and three chapters' drafts. Under the core as ruled it is not Norway's debt |
-| 3 | **Is a reserve tied to the unit, or to the act that causes the cost?** Concept 7 says the unit. Ruling 23 points to the act. | The crew, findings 1 and 2 | Whether the book's proposed instrument works at its high edge. As drawn in the appendix it leaves the crew unrescued |
+| 3 | **A clarification, not a break (the author's correction):** "the whole" can be a whole act of taking, so a cost caused by one act is reserved as a single sum at that act. Still open beneath it: whether a risk is covered at its expected value or in full. | The crew, findings 1 and 2 | The appendix's Scenario 8, which reserves a launch cost per ton and so leaves the crew unrescued at its high edge |
 | 4 | **When the unknown is a payment, what does the floor mean?** Concept 1 speaks only of unknown costs. | Libby, finding 1; Norway, finding 4 | The template; and whether "the total is a floor" stays true |
 | 5 | **Does "someone bears it" include people who will never use the place?** | The seabed, finding 1 | Whether the seabed, Europa and every loss of living things can be on the ledger at all |
 | 6 | **Is rent "saved" measured by what was deposited, or by what the savings are worth today?** | Norway, finding 2 | Whether Norway covered its rent line in full. It is the carry-forward rule seen from the covered side |
@@ -424,7 +430,7 @@ gives an answer the case cannot bear, or none.
 | 4. No offsetting | Held | Held; removes the printed figure | Held | Held | Held |
 | 5. Both ways; the reading date | Strained: a continuing act | Held | Held | Strained: act against unit | Strained: holding |
 | 6. Cannot be priced or undone | Open line: a death | Not reached | Open line; the rule has nothing to weigh | Open line | **Broke:** who says; and it could be undone |
-| 7. The commons bond | Held | Held | Strained: no amount to reserve | **Broke** at the high edge | Held on who answers |
+| 7. The commons bond | Held | Held | Strained: no amount to reserve | Strained: needs it said that the whole can be a whole act (see the author's correction, part 5) | Held on who answers |
 | Choice 4: each cost to the party whose act causes it | Held | **The open question** | Held | Held | Held |
 
 ---
