@@ -42,10 +42,16 @@ the single price year, which no case with figures could meet.
 There is also a finding about the figure ledger, set out in part 7: **its three derived McDowell rows cannot
 stand under the core,** for the same reasons its Norway row cannot.
 
+**Added the same day, after the author read the summary** (his instruction: look for issues common to more
+than one case before ruling case by case; search for sources; and consider whether the framework should state
+a position). Part 6 is recast as five questions that run across the cases. Part 12 reports a first sourcing
+pass. Part 13 puts the scope-note question to him as its own item. Parts 1 to 5 and 7 to 11 are as first
+written.
+
 **Figures.** This file computes none. A real case is filled only from the canonical figure ledger or a source
 read and filed (ruling 64); a figure is repeated here only to say which line it would fill. Where a ruling of
 2026-11-27 or 11-28 is recorded and unapplied, the ruled form is used and the line says so. No new source was
-read for this step.
+read for the sketches themselves; the sources read afterward are in part 12.
 
 **How to re-run the checks.** The table in part 4 is built by
 `tools/audits/sketch-ledgers_step-3_table-build-and-id-check_2026-12-03.py`, which also checks that every one
@@ -1299,6 +1305,18 @@ Sixty cases, nineteen columns, 1140 cells, in three parts so that it prints. Eac
 | roles | new | 1 | 1 | A5 (taker) |
 | who judges | new | 1 | 2 | S7 (6, ch6) |
 
+### 4g. The same cells, gathered under the five cross-case questions of part 6
+
+| Question | Conventions under it | Cases | Cells |
+|---|---|---|---|
+| **A. What is in scope** | commons; the hour; sink; later self; question 5 | 28 | 72 |
+| **B. Who caused it** | question 2; the remedy; shared cause; candidate; no holder; roles | 25 | 58 |
+| **C. What counts as paid** | toward; a levy; question 4; question 6 | 12 | 27 |
+| **D. Whose agreement counts** | own rule | 3 | 6 |
+| **E. How a line is measured** | carry forward; per unit; whole act; a death as a count; repair as the figure; risk; no amount; open by choice; who may say; who judges | 27 | 71 |
+
+A cell with two tags is counted under each. A case is counted once under each question.
+
 *Where:* 1 to 7 are the concepts; ch1 to ch6 the choices; unit, states, floor, year and beside are the bookkeeping columns.
 
 <!-- TABLE-END -->
@@ -1357,28 +1375,84 @@ book should not supply the bearers' reason for them.
 
 ---
 
-## 6. The conventions to write, in the order I would put them
+## 6. Five questions that run across the cases
 
-Each is a point the core does not state. None is a failure. Each is offered as **a point to cover, not as
-wording.** The cells each one decides are gathered in part 4f.
+**Recast on the author's instruction of 2026-12-03:** look for issues common to more than one case before
+ruling on any single case. The eleven conventions this part first listed are the same points; they are now
+grouped under five questions, and part 4g counts the cases and cells under each. Only the Black Hills (part 5)
+is an issue of one case, and it can wait.
 
-| # | The point | What turns on it | The session's recommendation |
+Each question is offered as **points to cover, not as wording.** None is a failure of the core. The session's
+lean is given where it has one, and is marked as a lean.
+
+### A. What is in scope? (28 cases)
+
+*The question:* what may a ledger be opened on, and who may appear on it as a bearer.
+
+| The point | Cases | What turns on it | The session's lean |
 |---|---|---|---|
-| 1 | **What a commons is.** Concept 1 opens "any unit drawn from a commons" and names a ton, a barrel, an hour and a year of a life | Whether the ledger reaches 2008, Sweden's banks, the pension shift, Social Security, crowdfunding, the opioid case, platform attention and the Butler case. Three chapters are built on these | Rule on it before any of those is given a full ledger. Chapter 5's own sentence is the candidate on file: "anything people depend on and share that was never produced as a commodity for sale". It predates the core and would admit a promise and a community's trust. Ostrom's definition is the narrower one to read beside it at step 4 |
-| 2 | **The hour as the unit.** What the line for the hour itself is, and whether a wage is set against it | The book's opening case, where the fact the chapter turns on (the difference in pay) is a gain and not a cost. Also Giza, the Qin, cobalt, the caregivers, the crabber and the figures in the room | For step 4: what labor economics already does with a wage held down by a constraint, before he rules. Until then the hour's own line is left open and the wage is shown beside the rows |
-| 3 | **What a payment was toward.** Judged by what it is levied on, by where the money goes, or by what the payer says | Every carbon line (a tax paid to a treasury); the Niger Delta (compensation captured on the way); the Valdez (a punitive award paid to the bearers); Deepwater and the opioid settlement (one sum for several purposes); certified goods | Two readings are open, and they pull apart. *By what it is levied on:* a carbon tax counts on the carbon line, and the row says "paid, not received", as ruling 67's row says "set aside, not accepted". This is the reading recorded with ruling 10. *By where the money goes:* a payment covers a cost only when it reaches the person bearing it or is held for that person, which is the reason he gave for ruling 67; a payment that does neither goes on its own line. The session leans to the second and flags that it reverses the first: carbon taxes would then sit beside the rows. He should see that consequence before ruling |
-| 4 | **The cost of the remedy.** A cost caused by repairing or restraining a taking | Bailey's cancer; the moratorium years; the oyster sanctuaries; the shad closure. In three of the four the cost fell on the people already bearing the first loss | It is charged to the taking that made the remedy necessary. A sentence on what "causes" means in choice 4 would do it. This is the mirror of question 2 and could be put to him with it |
-| 5 | **A shared cause, and a cause not settled.** How one cost is shared among several takers; what is charged when part of the cause is natural or unknown; and a state for a line whose cause is not settled | The reef, the herring, the shad, the islands, the runoff, 2008, the rockfish now, the towns | Two parts. Add *candidate* to the states of a line now; the core's concept 2 already uses the word. Leave the sharing rule to step 4, where the matched-place comparison Chapter 5 proposes, and never carries out, is one method to test |
-| 6 | **A rule the bearers made for agreeing together; a vote** | Whether any real commons can read covered by agreement, which ruling 40 needs: Ostrom's users agree by making rules together. Also Alaska's vote, the rockfish moratorium, and the treaty's three-fourths rule at the Black Hills | Put to him as its own question, with ruling 35 ("person") beside it. It decides whether the finding's second clause can be met by a real case |
-| 7 | **The later self.** Whether "someone else" includes the taker's own later self | The commute, the house, the author's own hours | Read "someone else" plainly: these are not ledger cases. They stay in the book as pictures of concept 3's second test, which is how Chapter 1 uses them |
-| 8 | **A sink.** Using a commons to carry waste away is a taking | The runoff, the islands, every carbon line | Write down what ruling 10 already does: the waste is a cost on the unit of the product that sheds it |
-| 9 | **A levy that pays the debts of takers that are gone** | The black-lung tax; with it, the finding that most of McDowell's bill was "paid by the public" | Follow stop 12 (its own line; it does not discharge the companies that mined) and add a clause to the taker's definition so the two do not read against each other |
-| 10 | **A line left open by choice** | Bailey, the reef's fishery, forced labor, Giza, the Qin | Add it as a state. The line says whose choice it is and that a figure could be had. The total stays a floor either way |
-| 11 | Four smaller points: a source of cost with no one holding it (the abandoned mine); one party in several roles (Norway); who judges "too large to bear" (the exoplanet); what a reserve is when every figure is open (the seabed) | One or two cases each | With the appendix's text at step 7, except the last, which is step 4's |
+| **What a commons is.** Concept 1 opens "any unit drawn from a commons" and names a ton, a barrel, an hour and a year of a life | 2008; Sweden's banks; the pension shift; Social Security; crowdfunding; opioids; attention; the Butler case | Whether the ledger reaches three chapters' worth of cases | Decide this first. Chapter 5's own sentence is the candidate on file ("anything people depend on and share that was never produced as a commodity for sale"). It predates the core and would admit a promise and a community's trust. Ostrom's narrower definition should be read beside it |
+| **The hour as the unit.** What the line for the hour itself is, and whether a wage is set against it | Fourteen cases: the colleague; Giza; the Qin; cobalt; the caregivers; the crabber; the figures in the room | In the book's opening case the fact the chapter turns on, the difference in pay, is a gain and not a cost | Wait for what labor economics does with a wage held down by a constraint. Until then the hour's own line is open and the wage is shown beside the rows |
+| **A sink.** Using a commons to carry waste away | The runoff; the islands; every carbon line | Nothing is "drawn", so concept 1's first words do not fit as written | Write down what ruling 10 already does: the waste is a cost on the unit of the product that sheds it |
+| **The later self.** Whether "someone else" includes the taker's own later self | The commute; the house; the author's own hours | Whether these are ledger cases or pictures of concept 3's second test | Read "someone else" plainly. They stay in the book as Chapter 1 uses them |
+| **People who never use the place** (question 5, already open) | The seabed; Europa; the exoplanet; the Valdez; Deepwater; the ospreys; Mars | Whether any loss of living things can be on the ledger | The Valdez gives a real, measured instance. For the study |
 
-**Already on his list or in the plan, and confirmed by the cases:** the carry-forward rule (twenty-one cases
-have a figure from one year set against a payment or a figure from another); the per-unit rule (McDowell, the reef, the
-Delta, the bonds, carbon charges); a death as a count; repair as the figure; the risk rule; the release rule.
+### B. Who caused it? (25 cases)
+
+*The question:* what "the party whose act causes it" means when the chain is long, the cause is shared, or
+the act is a repair.
+
+| The point | Cases | What turns on it | The session's lean |
+|---|---|---|---|
+| **A cost further down the chain** (question 2, already open) | Ten cases: Norway; McDowell; Baotou; the Delta; cobalt; the islands; slavery; the phone | Whether the producer or the last user owes the carbon; whether a buyer or a government is on the rows or beside them. Held for Darity | As recommended before: as ruled, with those who made the act possible, and what they gained, shown beside each line |
+| **The cost of a remedy** | Bailey's cancer; the moratorium years; the oyster sanctuaries; the shad closure | Read one way, choice 4 charges the cost to whoever did the repairing | Charge it to the taking that made the remedy necessary. It is the mirror of question 2 and can be put with it |
+| **A shared cause** | Eleven cases: the reef; the herring; the islands; the runoff; 2008; the rockfish now; opioids | What share of one loss each taker carries, and what is charged when part of the cause is natural | For the study. The matched-place comparison Chapter 5 proposes, and no chapter carries out, is one method to test |
+| **A cause not settled** | Eleven cases: the herring; the shad; the menhaden; Mexico; Newport News; the towns | Concept 2 admits a cost only if the taking "would in fact leave less". These lines are neither open nor zero | Add *candidate* to the states of a line now. The core already uses the word |
+| Two smaller points: a source of cost with no one holding it (the abandoned mine); one party in several roles (Norway) | One case each | Wording in the appendix | At step 7 |
+
+### C. What counts as paid? (12 cases)
+
+*The question:* when money has moved, whose debt has shrunk.
+
+| The point | Cases | What turns on it | The session's lean |
+|---|---|---|---|
+| **What a payment was toward** | Every carbon line; the Delta; the Valdez; Deepwater; opioids; certified goods; Giza | A tax paid to a treasury; compensation captured on the way; a punitive award paid to the bearers; one sum for several purposes | Two readings pull apart. *By what it is levied on:* a carbon tax counts on the carbon line, marked "paid, not received", as ruling 67 marks "set aside, not accepted". This is the reading recorded with ruling 10. *By where the money goes:* a payment covers a cost only when it reaches the bearer or is held for the bearer, which is the reason he gave for ruling 67. The session leans to the second and flags that it reverses the first |
+| **A levy that pays the debts of takers that are gone** | The black-lung tax; the bonds | Whether McDowell's bill was "paid by the public" or by the industry | Follow stop 12 (its own line), and add a clause to the taker's definition so the two do not read against each other |
+| **An unknown payment** (question 4, already open) | Libby; Norway; McDowell; carbon charges | Whether "the total is a floor" stays true | Largely a sourcing gap; see part 12 |
+| **What rent "saved" means** (question 6, already open) | Norway; Alaska; Alberta | Whether any real line reads covered | Needs the deposits by year; see part 12 |
+
+### D. Whose agreement counts? (3 cases in the table; it decides more)
+
+*The question:* whether a rule the bearers made for agreeing together, or a vote, is each bearer's agreement.
+
+Ruling 36 says agreement is personal. Ostrom's users agree by making rules together; Alaska's voters ratified
+a fund; the watermen are said to have agreed to a moratorium; the treaty of 1868 set a three-fourths rule.
+**What turns on it:** ruling 40's finding says the ledger "can also read covered" and names where. No real
+case in the inventory reads covered by agreement, and whether one can depends on this. It should be put to him
+as its own question, with ruling 35 ("person") beside it.
+
+### E. How is a line measured? (27 cases)
+
+*The question:* how a figure gets onto a line, and what stands there when none can.
+
+| The point | Cases | Standing |
+|---|---|---|
+| **Carrying an old cost or an old payment to the reading date** | Twenty-one cases | A rule to build (ruling 58). The largest single need |
+| **Bringing a total to one unit** | McDowell; the reef; the Delta; the bonds; carbon charges | A rule to build |
+| **"The whole" as a whole act** | Nine cases: Deepwater; the Valdez; Social Security; the Butler implant; the crew; the Black Hills | His remark; not ruled |
+| **A death as a count; repair as the figure** | Libby; Deepwater; opioids; the Delta; the reef; the Valdez | Provisional; for the study |
+| **A risk: expected value or in full; release** | The crew; 2008; Sweden; the pension shift | Open; for the study |
+| **A line left open by choice** | Bailey; the reef's fishery; forced labor; Giza; the Qin | New. Lean: add it as a state; the line says whose choice it is |
+| **Who may say a loss cannot be priced; who judges "too large to bear"** | The Black Hills; forced labor; Giza; the Qin; the exoplanet | Not ruled. Part 5 |
+| **A reserve when every figure is open** | The seabed | For the study |
+
+**Much of E is a sourcing question before it is a question of method.** Part 12 reports what a search for
+sources filled and what stayed open.
+
+### The order I would put them to him
+
+A first (it decides which cases are in), then B with question 2, then C, then D. E waits for the sourcing
+pass and the study, except "open by choice", which can be ruled at any time.
 
 ---
 
@@ -1508,3 +1582,133 @@ the Chapter 9 drafts, line 12). Added: the passages in part 7's table.
 
 **To render the printable copy after any change:**
 `tools/scripts/render-md-print-copy.sh tools/audits/sketch-ledgers_all-cases_step-3_2026-12-03_PROPOSED.md --landscape`
+
+---
+
+## 12. The sourcing pass (added 2026-12-03, on the author's instruction)
+
+**Why.** He observed that part of the open-line problem was self-imposed: the step 3 kickoff said no new
+sources were needed, so none was sought. This part reports a first pass. The main session fetched and read
+each source; the extracts, word for word, are in
+`research/citations/sketch-ledgers_sourcing-pass_extracts_2026-12-03.md`. **Nothing is added to the canonical
+figure ledger:** a figure below is citable to its source and waits for his ruling, with a gate pattern, before
+any text uses it. This part computes nothing.
+
+**What it shows, across cases.**
+
+1. **He was right about a good share of the open lines.** One case went from no line filled to most lines
+   filled (the Exxon Valdez). Four standing questions of fact were answered (Alaska's vote; whether the oyster
+   beds were public; what the Norway fund's deposits are; who else was charged for Deepwater).
+2. **Sourcing sharpens question C (what counts as paid). It does not settle it.** Read at the source, the
+   payments are mixed in purpose: 80 percent of BP's penalty "will go to restoration"; BP's criminal payment
+   includes "$2.4 billion for natural resource restoration"; Grace's $250 million went into an account for
+   "future cleanup work"; the World Bank counts carbon revenue as raised "for public budgets". A penalty that
+   funds repair and a tax that funds a budget are exactly what the "toward" convention has to sort.
+3. **The sources correct the book in seven places** (listed below, for his redline).
+4. **The gain lines are still nearly empty.** Only one new figure for what a taker gained was found (the
+   opioid maker's owners). Gains need their own pass, mostly in company filings.
+5. **Some sources refuse sessions.** Nine are listed in the extract file. Three matter: the helium report, the
+   Ogoniland assessment, and the Justice Department's BP pages. They are candidates for his library list only
+   after the other routes are tried.
+
+**Lines the pass filled or moved.**
+
+| Sketch, line | Before | Now | Source |
+|---|---|---|---|
+| C5-3 Valdez, V-1 cleanup | Open | **Filled:** what Exxon spent on cleanup | Supreme Court, *Exxon Shipping Co. v. Baker* (2008) |
+| V-2 fish, wildlife and land | Open | **Filled:** the restitution, the ten-year sum toward restoration, the reopener and the 2006 claim | Trustee Council; the opinion |
+| V-3 fishermen, Native Alaskans, landowners | Open | **Filled, with a caution:** the jury's award is not in addition to the earlier payments; the Court says they were deducted from it | The opinion |
+| V-4 people who never use the sound | Open | **Filled as a published estimate** | Trustee Council, reporting the 1992 study |
+| V-5 the herring | Candidate | **Candidate, now with its source:** effects on the population "were never clearly established" | Trustee Council |
+| Valdez, beside the rows | Open | **Filled:** the fine, the part forgiven and where the rest went; the punitive award and its cap | Both |
+| A2 Deepwater, D1 | A count with no source | **Filled as a count** | Interior; EPA |
+| A2, the takers | One named | **Three more named,** each with its own payment: the rig's owner and operator, a 10 percent partner, and one more | Interior; EPA |
+| A2, payments to governments | Not itemized | **Itemized by purpose** (penalty; natural resources; other claims; states' and local governments' economic claims; the criminal payment) | Interior |
+| A2, the taker's total | On the ledger | **Confirmed at the taker's own release,** before and after tax | BP |
+| A2, D3 private claims; D5 continuing damage | Open | **Still open** | Not found |
+| A3 Libby, L1 | $250 million, as a reimbursement | **Confirmed, and changed in kind:** it settled past and future costs and went into an account for future work | EPA, 2008 |
+| A3 Libby, L7 the dam | "No sum set aside that any source shows" | **A sum is set aside:** financial assurance for the dam, and a payment for natural resource damages, under a 2022 agreement with Montana. Read in part | Montana Department of Justice |
+| A3, cleanup total; trust payments | Not re-read; open | **Still so** | Not on the pages read |
+| A5 Norway, N1 cover | Open | **The deposits are filled:** net inflows, and inflows by year since 2022, in nominal kroner | The fund's manager |
+| C4-3 Alaska | Vote and share differ between versions | **Filled:** the count of the vote and the constitution's words | The Fund Corporation |
+| A6 the reef, access | Not on file | **Partly answered:** the natural beds are public by Virginia's constitution and cannot be leased or sold. Not answered: when that began, and whether the lost rock lay inside them | Constitution of Virginia |
+| C3-6 Tangier | Shares not on file | **Sourced:** land lost since 1850; the causes named together, not divided; a date for the town; a yearly value for the wetlands | Schulte, Dridge and Hudgins (2015) |
+| C5-5 Sweden | Open | **Filled, with a caution:** the cost to the treasury "close to zero", with "no official estimate"; the cost to society "huge" | Jonung (2009) |
+| C10-1 Black Hills, the account | No source | **A dated secondary source:** the refusal, the account in the Treasury, its size in 2011, and a tribal attorney's own words | PBS NewsHour, 2011 |
+| C9-4 carbon charges | From coverage | **Confirmed at the release,** with a new figure for revenue | World Bank, 2026 |
+| H1 Newport News | Second-hand | **The fence's cost at its first report.** The health line is still a candidate | WHRO, 2026 |
+| C3-1 rockfish, S-2 | Open | **One on-record account of a waterman's loss.** No agreement found | Maryland DNR; Chesapeake Quarterly |
+| W7 opioids, O3 and the gain | Open | **Filled as statements:** the distributors' sum, its term and its stated purpose; what the owners withdrew | New York Attorney General; a House hearing |
+| C5-9 bonds; A1, M3 | Named | **Confirmed at the report's page:** acres and cost. The bond total is not on the page | Appalachian Voices |
+| C9-2 helium | From memory | **Partly supported.** The primary source refused | Physics Today |
+| C9-6 cobalt | Named | **Still open:** the count is not on the page read | Amnesty International |
+
+**Where the sources differ from the book (for his redline; nothing is changed).**
+
+1. *The Valdez (Chapter 6 drafts).* The jury's $287 million is listed after the $303 million as if it were
+   more. The Court says earlier payments were deducted, leaving about $19.6 million outstanding.
+2. *The rockfish (Chapter 3).* Both sources say the state "imposed" or "instituted" the moratorium. Neither
+   supports "by agreement", on which the paragraph about Hardin rests. The sources also differ on the year.
+3. *Helium (Chapter 9 drafts).* Nothing read says the review found the price was held "below what the market
+   would have set".
+4. *Alaska (Chapter 4 on main).* The vote was about two to one, not three to one.
+5. *Sweden (Chapter 9 drafts).* The paper the drafts rely on also says the cost to society was "huge".
+6. *Libby (pilot row L7; Chapter 6 drafts).* A sum is now set aside for the dam.
+7. *The Black Hills (Chapter 10).* The broadcast gives the award as $105 million. The chapter's figure and the
+   opinion's differ from it and from each other (pilot finding 7).
+
+**Also for his rulings:** three official wordings of how much oil Deepwater released now sit side by side (the
+extract file, section 2). The opioid owners' withdrawals are "more than $10 billion" in the hearing record,
+where the appendix and Chapter 2 say eleven.
+
+**Not tried in this pass.** The two Baotou papers. What Grace's trust has paid in Libby. What coal operators
+paid their own miners directly. BP's payments to private claimants. Norway's carbon tax receipts and the carbon
+from production. The cobalt report itself. The Maryland budget record of a compensation program for the
+moratorium. Menhaden, runoff, crab and shad. Alberta's fund. Gains in nearly every case. The Ostrom case.
+
+---
+
+## 13. A question about the scope note (added 2026-12-03; his to rule; points only, no wording)
+
+**What the core says now.** "The ledger measures what is owed and unpaid. It does not weigh benefits, and it
+does not say whether a taking was worth it." (the scope note, ruling 44). The chapters go further and say, in
+several places, that the author takes no position.
+
+**What he said on 2026-12-03.** That it is probably not true that he has no opinion: the framework was written
+to show whether a future taking should go ahead, given its costs, and what is owed for past ones. And that
+leaving out any estimate of rent or income makes the framework less useful to anyone deciding.
+
+**The question.** Should the framework state a position, and should every ledger show what the taker gains or
+expects to gain?
+
+**Three ways to answer.**
+
+| | What it says | What changes |
+|---|---|---|
+| **A. As now** | The ledger does not decide, and the book says the author takes no position | Nothing. The claim he now doubts stays in print |
+| **B. State the position; show the gain; keep the ledger's limit** | Three points. (1) The framework holds that a taking should cover its costs or have the bearers' knowing and free agreement, and that a past taking owes restitution; choice 1 already says "must". (2) Every ledger shows, beside the rows, what the taker gained or expects to gain, sourced, and never subtracted from any cost. (3) Whether a taking that covers its costs is worth doing is left to those deciding | The scope note is amended (his ruling; ruled text is not patched). "What was gained" becomes a required line of the template. The chapters' "I take no position" lines are reviewed one by one |
+| **C. A decision test** | As B, and the framework gives a verdict: a taking goes ahead only where its gain exceeds its full cost | The ledger starts to weigh gain against cost. That is the netting choice 3 was written to prevent, and it turns the framework into a form of cost-benefit analysis |
+
+**The session's lean: B.** It says what he holds, and it keeps the one guardrail that protects the bearers: a
+taker's gain never cancels a bearer's cost. Shown side by side, gain and cost still give a decider a real test
+(can this taking cover its full cost and still be worth doing?), without the ledger making the call.
+
+**Does stating it help or hurt?**
+
+- *It helps defensibility.* The premise is already in the core, and a reader will find it. A premise stated as
+  a choice can be disagreed with; a hidden one discredits the figures around it. The core already takes this
+  line: "These are the framework's choices, not its findings."
+- *The computations are untouched,* so long as the position sits after the ledger and never inside it: the
+  lowest defensible figure, sourced, with open lines left open.
+- *It could hurt in two ways.* If a figure is ever chosen to reach a verdict; or if the book claims the ledger
+  proves the verdict. Neither follows from B.
+
+**Two cautions.**
+
+- The Black Hills is different. "I do not say who else may" is not evasion there, and should stay.
+- Showing the gain needs sources the project does not yet have (part 12, point 4).
+
+**What it would touch if he rules B:** the scope note (ruling 44); the template's "beside the rows"; ruling
+12's two conditions, which already describe this use; Chapter 9's lines on the seabed, where main says both
+that the reasoning "produces a clear preserve-and-study verdict" and that the framework "does not take a
+position"; and the step 4 kickoff, which would gain a need for sourcing gains and rent.

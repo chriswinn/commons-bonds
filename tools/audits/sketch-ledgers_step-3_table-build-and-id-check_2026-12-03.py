@@ -58,6 +58,18 @@ TAG_STANDING = OrderedDict([
     ("no holder", "new"), ("roles", "new"), ("who judges", "new"),
 ])
 
+# The five cross-case questions (added after the author's instruction of 2026-12-03 to look for
+# issues common to more than one case before ruling on any single case).
+QUESTIONS = OrderedDict([
+    ("A. What is in scope", ["commons", "the hour", "sink", "later self", "question 5"]),
+    ("B. Who caused it", ["question 2", "the remedy", "shared cause", "candidate", "no holder", "roles"]),
+    ("C. What counts as paid", ["toward", "a levy", "question 4", "question 6"]),
+    ("D. Whose agreement counts", ["own rule"]),
+    ("E. How a line is measured", ["carry forward", "per unit", "whole act", "a death as a count",
+                                   "repair as the figure", "risk", "no amount", "open by choice",
+                                   "who may say", "who judges"]),
+])
+
 FOLDED = {  # folded row -> the row(s) it joins
     "W1": "A1", "W3": "A5", "W5": "S1", "N5": "C10-1", "N7": "H5", "N8": "S8", "N10": "C4-1",
     "N11": "A1", "N12": "A1", "H3": "A1", "H4": "A1", "H6": "N4", "H7": "N9", "H10": "C6-1",
@@ -1446,6 +1458,23 @@ def build(rows):
             by_case.setdefault(rid, []).append(short[k])
         where = "; ".join(f"{rid} ({', '.join(ks)})" for rid, ks in by_case.items())
         out.append(f"| {t} | {TAG_STANDING[t]} | {len(by_case)} | {len(cells)} | {where} |")
+    out.append("")
+    out.append("### 4g. The same cells, gathered under the five cross-case questions of part 6")
+    out.append("")
+    out.append("| Question | Conventions under it | Cases | Cells |")
+    out.append("|---|---|---|---|")
+    seen = set()
+    for q, tags in QUESTIONS.items():
+        cases, ncell = set(), 0
+        for t in tags:
+            seen.add(t)
+            for rid, k in gathered[t]:
+                cases.add(rid)
+                ncell += 1
+        out.append(f"| **{q}** | {'; '.join(tags)} | {len(cases)} | {ncell} |")
+    assert seen == set(TAG_STANDING), set(TAG_STANDING) ^ seen
+    out.append("")
+    out.append("A cell with two tags is counted under each. A case is counted once under each question.")
     out.append("")
     out.append("*Where:* 1 to 7 are the concepts; ch1 to ch6 the choices; unit, states, floor, year and beside "
                "are the bookkeeping columns.")
