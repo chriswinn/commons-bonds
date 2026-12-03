@@ -689,6 +689,44 @@ found.
 | A gain figure for McDowell, Baotou, the Niger Delta, helium, cobalt and the Valdez | Not found. Each needs a decision first on what "the gain" is (revenue, profit, or rent) |
 | Archive copies of the refused reports (helium; Ogoniland) | Not attempted: the harness refused the request, and the session did not go around it |
 
+## 28. Helium again: two hearing records (added 2026-12-03, after the author asked whether the session had it wrong)
+
+The report itself is still unread: both of the Academies' sites refused the session, and the harness refused a
+request for a university-hosted copy. These two records are what could be read about its findings on price.
+
+### 28a. Bureau of Land Management, statement to the House Subcommittee on Energy and Mineral Resources, 11 July 2013 ("America's Helium Supply")
+
+Primary (the selling agency's own testimony). `https://www.doi.gov/ocl/hearings/113/americasheliumsupply_071113`
+
+- On the first review, of 2000: "the NAS report concluded that because the price-setting mechanism was based on
+  the amount of the helium debt, and not the market for helium, the government's significantly higher price would
+  mean the helium refining industry would buy crude helium from the BLM only as a last resort".
+- "prices for helium rose steadily over the course of the decade. By 2008, the market price for helium began to
+  hover near the BLM's price, leading to greater withdrawals from the Reserve than the 2000 NAS Report
+  anticipated."
+- On the 2010 review: "The report concludes that the HPA mandated sell-off is negatively impacting the needs of
+  both current and future users of helium in the United States."
+
+### 28b. John Campbell, testimony to the same subcommittee, 20 July 2012, as a member of the National Research Council committee that wrote the 2010 report
+
+Statement (a committee member's account of the report).
+`https://naturalresources.house.gov/uploadedfiles/campbelltestimony07-20-12.pdf`
+
+- Among the committee's conclusions: "BLM's crude price should better reflect a crude helium market price
+  structure."
+- "attempts to frame a new BLM crude price per conclusion #4 was not accomplished within the time available to the
+  committee." The reasons he gives: private crude prices are set "under highly confidential supply contracts", and
+  "most of the contracts tie their prices to the BLM crude 'open market' price."
+
+**What the two records support.** The price was set by a formula tied to the program's debt, not to the market.
+At the start the formula price was "significantly higher" than private prices. By 2008 the market had risen to
+meet it, and private contracts were then indexed to it, so there was no independent market price to compare it
+with. The 2010 review found the mandated sell-off was harming users and said the price should reflect the
+market. **What they do not support:** that the 2010 review "found that the sale had held the price of helium
+below what the market would have set" (the Chapter 9 drafts' words). That may still be in the report; a search
+summary, which is not a source, also mentions a later Interior audit finding that the agency "was not charging
+market value prices". Neither has been read.
+
 ## 16. Tried and refused, or read and empty
 
 | Target | What happened |
