@@ -44,7 +44,10 @@ trust or insurer; a government that agreed for its people; a bearer who is also 
 born; a loss that cannot be priced or undone; a cost still arriving from an act already done; someone other
 than the taker paid.
 
-**Step 2. One pilot ledger, in full.** One case built line by line under the core, with every figure sourced
+**Step 2. Pilot ledgers, in full.** *(Amended by ruling 65, 2026-12-03: five are run, not one. Libby as the
+main case, and four edges: the deep seabed, the crew of twelve, Norway and the Black Hills, the last as
+structure only. Done as a report the same day:
+`tools/audits/pilot-ledgers_five-cases_step-2_2026-12-03_PROPOSED.md`.)* As first written: one pilot ledger, in full. One case built line by line under the core, with every figure sourced
 from the canonical figure ledger or a source already read. Its purpose is to settle the template: what a
 ledger looks like on the page, what each line carries (the cost, its source, who bears it, the act and its
 date, what the taker covered, what others paid, filled or open), and the reading date.
@@ -89,7 +92,7 @@ that nothing of value was left behind.
   11-28 are recorded and unapplied; use the ruled figure and say so. **Read with ruling 64 (2026-12-03):** this governs
   real cases; a labelled thought experiment may use invented numbers, each labelled as invented, never called an
   estimate and never carried into a real case.
-- **Replaced by ruling 65 (2026-12-03):** the current list at the top of STATE.md. What is built from the core
+- **Replaced by ruling 66 (2026-12-03):** the current list at the top of STATE.md. What is built from the core
   or ruled since is current; the old appendix, the formula audit, the sorting list, the claims checks and the
   chapters are quarry, mined and never cited as support. Say which side a thing is on before showing it to him.
   (The line this replaces: with every recommendation, say what the formula audit of 2026-11-28 recommended, and

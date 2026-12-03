@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Session handoff 2026-12-03 (v1.0.22): cases-first build; case inventory part (c), chapters 6 to 10, delivered; step 1 complete</title>
+<style>body{font-family:Georgia,serif;max-width:820px;margin:2em auto;padding:0 1em;line-height:1.5}h2{border-bottom:1px solid #999;margin-top:1.8em}</style>
+</head><body>
+<h1>Session handoff, 2026-12-03, fourth session (v1.0.22)</h1>
+<p><strong>Status:</strong> internal. Addressed to the next Claude session. Nothing in the appendix, the
+engines, the ledger or any chapter was changed. Nothing was sent to anyone. No ruling was given in this session.
+The register of working rules and the rulings report were not touched; main had no new commits while this
+session ran. v1.0.17 still holds the core's rulings and open items; v1.0.19 holds rulings 57 to 62 and the rules
+for how he works; v1.0.20 holds part (a) and the register; v1.0.21 holds part (b). This file adds only what
+follows.</p>
+
+<h2>What happened</h2>
+<ol>
+<li><strong>Step 1 part (c): chapters 6 to 10 were added to the case inventory. Step 1 is complete as a
+report.</strong> <code>tools/audits/case-inventory_cases-first-build_2026-12-03.md</code>, new section G. It has
+21 new rows (C6-1, C6-2, C7-1 to C7-5, C8-1 to C8-4, C9-1 to C9-7, C10-1 to C10-3) and, in table G1, what the
+chapters add to 55 of the 78 rows already there (44 lines, some covering two or three rows). Each of those 55
+rows also has a short entry in its "Where" cell. <strong>The inventory now holds 99 rows.</strong></li>
+<li><strong>The main session read everything itself.</strong> Chapters 6 to 10 on main, both November drafts
+of each (ten drafts), and the notes, fact tables and critic reads beside the drafts. No sub-agent was used.</li>
+<li><strong>Every quoted passage was checked by script against the lines cited:</strong> 988 passages, all
+found. <code>tools/audits/case-inventory_part-c_build-and-anchor-check_2026-12-03.py</code> builds the G1 and G2
+tables, writes them between two markers in the inventory, and adds the "Where" entries; it fails if any quoted
+words are missing from the cited lines. The part (b) script was re-run and still passes (399).</li>
+<li><strong>Three tags were added</strong> because a case needed them: <em>penalty, not compensation</em>;
+<em>payment returned</em>; <em>payment refused</em>. With the twenty from parts (a) and (b), 23 added tags wait
+for his mark.</li>
+<li><strong>Fifteen observations for step 3</strong> (numbers 21 to 35) are at the foot of the inventory. They
+are not verdicts. The ones that matter most are under "Open decisions and watch items" below.</li>
+<li><strong>A list of passages read and not entered as cases</strong> (section G3), so that he can
+overrule.</li>
+<li><strong>The printable copy was re-rendered:</strong> 47 pages, landscape. The .pdf is git-ignored and was
+sent to him in the session.</li>
+</ol>
+
+<h2>Top priority for the next session</h2>
+<p><strong>Step 2: one pilot ledger, in full,</strong> once he has confirmed the list and chosen the pilot
+(the kickoff's decision 2). Workflow:</p>
+<ol>
+<li>Fetch main. Read CLAUDE.md, STATE.md, this file, the kickoff, the assembled core
+(<code>tools/audits/slim-core_seven-concepts_assembled-for-set-ruling_2026-12-02.html</code>) and, in the
+inventory, the pilot's rows in every section and the three sets of observations.</li>
+<li>If he has marked the tags or the register, or changed the list, record that first, in those files, and
+change nothing he has not marked.</li>
+<li>Build the pilot line by line under the core: the cost, its source, who bears it, the act and its date,
+what the taker covered, what others paid, filled or open, and the reading date. Every figure comes from the
+canonical figure ledger or a source read and filed, <strong>in its ruled form</strong> (the rulings of
+2026-11-27 and 11-28 are recorded and unapplied; say so on each line they touch). Where there is no source,
+leave the line open.</li>
+<li>Its purpose is to settle the template. Bring him the template questions the cases have already raised
+(below), one at a time. Report only, with a printable copy.</li>
+</ol>
+
+<h2>Open decisions and watch items</h2>
+<ul>
+<li><strong>Waiting on him, and it blocks step 2:</strong> that the case list is complete, and which case is
+the pilot. The kickoff's suggestion is Libby. What part (c) adds to that choice, as information: Libby's ruled
+revenue line (stop 7) is unapplied in every version, and its trust payments are an open line in the chapters'
+own words, but all its other figures are on the ledger. The Exxon Valdez (C5-3) is the fullest single account in
+the chapters of what was paid, by whom and for what, with one taker and the main loss left open, but it is in
+the Chapter 6 drafts only, its figures are not on the ledger, and no extract is on file.</li>
+<li><strong>Waiting on him, not blocking:</strong> the 23 added tags; the rest of Part 1 of the register.</li>
+<li><strong>Still no sourced case that reads zero by agreement</strong> (ruling 40), and still no real case
+with open access stated (observation 21). Every zero in chapters 6 to 10 is built for the purpose or rests on a
+people's choice through its government. Where one could be found: Ostrom's book (H7); a fishery under catch
+shares (C9-7).</li>
+<li><strong>Template questions for step 2, raised by the cases</strong> (observations 24 and 27). The
+chapters use three states of a line: Zero, Filled, Open. Ten forms of payment need sorting under concept 4,
+among them a fine and a punitive award, a payment to a government and not to the injured, a tax on today's
+sales for yesterday's harm, a carbon tax paid to a treasury, money returned, and money refused.</li>
+<li><strong>Possible questions about the core, to bring to him at step 3 with the cases beside them, not to
+patch:</strong> money paid that did not reach the bearer (observation 13), now with money returned (Sweden, the
+crew's reserve) and money refused (the Black Hills, C10-1). Whether a collective choice counts as each bearer's
+agreement (observations 2 and 31). Costs where nothing is drawn from a stock (observations 11 and 30).</li>
+<li><strong>The Black Hills (C10-1).</strong> Chapter 10 itself records it as a case the framework does not
+reach, which is the kickoff's third way of handling a case that does not fit. The court's award is also a rule
+on record for carrying an old cost forward, for step 4.</li>
+<li><strong>"Three ways of counting" (observation 22),</strong> for the kickoff of the measurement study. On
+main it is three approaches and three methods said to be independent and to converge. In the drafts it is one
+defined value, two checks and a reading of receipts, and the drafts withdraw the claim of independence in their
+own words. Both predate rulings 57 to 59. Measurement practice already named in the chapters is listed in
+observation 23.</li>
+<li><strong>Chapters 6 to 9 on main are the old versions,</strong> and the drafts are rebuilds written before
+the slim core. Neither is ratified. Observation 32 lists the passages no ledger should draw on as they stand;
+observation 33 lists the differences waiting for his ruling. Nothing was changed.</li>
+<li><strong>Chapter 5 promises a comparison that no version of Chapter 8 runs</strong> (observation 26), and
+Chapter 6 on main speaks of "eighteen cases" for which no list was found (observation 34).</li>
+<li><strong>Private matter.</strong> Two rows (C1-4, C10-3) touch family passages that the drafts remove or
+leave as a gap only he fills. The inventory does not restate them.</li>
+<li>Everything in the lists of v1.0.19 to v1.0.21 stands: the paused hard calls; the formulas to build; the
+sources to find and read; Darity unchanged and nothing sent; the rulings of 2026-11-27 and 11-28 recorded and
+unapplied; rulings 63 and 64.</li>
+</ul>
+
+<h2>Files from this session</h2>
+<ul>
+<li><code>tools/audits/case-inventory_cases-first-build_2026-12-03.md</code> and <code>.html</code> (section G,
+observations 21 to 35, three tags; the .pdf is git-ignored)</li>
+<li><code>tools/audits/case-inventory_part-c_build-and-anchor-check_2026-12-03.py</code></li>
+<li><code>STATE.md</code>: the slim-core line. This file.</li>
+</ul>
+
+<h2>Resume instructions</h2>
+<p>Fetch main first. Read CLAUDE.md, STATE.md, this file, the kickoff and the inventory; for the core, the
+assembled copy. Do not start step 2 until he has confirmed the list and named the pilot. The core and rulings
+57 to 59 are not reopened unless he does. A case that does not fit is a finding and is brought to him. State no
+figure of your own. One session at a time. Report only.</p>
+<p><strong>Paste line (he fills in the pilot):</strong> "Read CLAUDE.md, STATE.md, the newest session handoff and
+tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md. The case list is complete. The pilot
+is Libby. Do step 2: build the one pilot ledger in full. Report only."</p>
+</body></html>
