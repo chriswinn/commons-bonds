@@ -89,8 +89,11 @@ that nothing of value was left behind.
   11-28 are recorded and unapplied; use the ruled figure and say so. **Read with ruling 64 (2026-12-03):** this governs
   real cases; a labelled thought experiment may use invented numbers, each labelled as invented, never called an
   estimate and never carried into a real case.
-- With every recommendation, say what the formula audit of 2026-11-28 itself recommended, and that the audit
-  predates the slim core.
+- **Replaced by ruling 65 (2026-12-03):** the current list at the top of STATE.md. What is built from the core
+  or ruled since is current; the old appendix, the formula audit, the sorting list, the claims checks and the
+  chapters are quarry, mined and never cited as support. Say which side a thing is on before showing it to him.
+  (The line this replaces: with every recommendation, say what the formula audit of 2026-11-28 recommended, and
+  that it predates the slim core.)
 - Say "concept 4," not "sentence 4." One item at a time. Keep each ask short. When a reply could mean two
   things, ask before recording. Record a ruling only when he gives one. Say plainly whether text is offered
   as wording or only as a point to cover.

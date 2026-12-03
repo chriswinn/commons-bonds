@@ -2200,3 +2200,25 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
     read with this: it governs real cases. **Not settled by this:** the figures in the appendix's real cases
     that it labels as its own estimates or as unsourced (eight found in §11); each is decided when its ledger
     is built at step 5.
+
+65. **Register row 3: REPLACED by the current list (2026-12-03). The points only; no wording is ruled.** His
+    words: "Yes to row 3, and add the flag." Replaces "the formula audit decides what stays" and the working
+    rule added with ruling 60 (each recommendation states what the audit recommended).
+    - A short list of what is current sits at the top of STATE.md. Current means built from the core of
+      2026-12-02, or ruled since.
+    - Everything else that states or reviews the framework is quarry: mined, never cited as support.
+    - A session says which side of the line a thing is on before showing it to him; for quarry, what has
+      changed underneath it; for something current, what any current review of it recommends.
+    - A piece joins the list only when it is rebuilt from the core and he approves it. A ruling that changes
+      something on the list updates the list in the same commit.
+    - **The rule expires (his addition).** It will be stale once the whole book is rebuilt on the core. Each
+      handoff checks whether it still fits; it returns to him no later than his approval of the appendix
+      draft (step 7).
+    **How it was reached (discussion, his points):** a review goes stale whenever the thing it reviewed is
+    revised, yet a current review is useful to see; he keeps revising without knowing a thing is out of sync
+    with the rest of the book; and reading recommendations on the old appendix after writing a new core is
+    trying to make something correct by removing waste, where the better path is to work from what matters.
+    The session first offered a rule for marking stale reviews and withdrew it for the list.
+    **Flag added with the ruling (not a decision):** no process exists for bringing the chapters in line with
+    the core, and the work plan v1.0.7 predates the core. Before winter break the plan is revised for the
+    core and he decides which chapters wait; brought to him when part (c) of the inventory is done.
