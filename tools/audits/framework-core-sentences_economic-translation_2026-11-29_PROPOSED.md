@@ -2162,3 +2162,12 @@ present-day gap (session's memory, unverified).
     - **Kickoff, PROPOSED and awaiting his approval:**
       `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 
+61. **Sub-agent exception for the cases-first build: APPROVED (2026-12-03).** His words: "I approve the
+    sub-agent exception, write it into the kickoff." Inside the one active session, read-only sub-agents may
+    locate and quote cases, one chapter or appendix section each (file, line numbers, passage word for word).
+    They write no files, make no judgments, tag nothing and produce no figures; the main session checks every
+    row against the quoted passage; sources are read by the main session. Separate sessions still run one at
+    a time. His reason for raising it: the inventory covers roughly 900 pages (about 256,000 words, measured)
+    before any cited source. Written into the kickoff and noted in CLAUDE.md. **The kickoff as a whole is
+    still PROPOSED;** step 1 is now split over three sessions.
+

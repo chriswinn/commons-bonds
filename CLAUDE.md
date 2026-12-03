@@ -60,6 +60,12 @@ what's waiting on the author · the exact next paste line.
 > **ENDED 2026-12-02 (author):** the Darity-note session was abandoned and wrote no file. The one-session rule
 > applies again. Points for Darity now collect in `tools/audits/darity-open-question_taker-as-role_2026-11-30_DRAFT.md`.
 
+> **SCOPED EXCEPTION (author-approved 2026-12-03; covers the cases-first appendix build only).** Inside the
+> one active session, read-only sub-agents may locate and quote cases, one chapter or appendix section each.
+> They write no files, make no judgments and produce no figures; the main session checks every row against the
+> quoted passage. Separate sessions still run one at a time. Limits in full:
+> `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
+
 Live plan: [`tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md`](tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md).
 
 Doctrine routing (the four homes, canonical→summary):

@@ -95,6 +95,30 @@ that nothing of value was left behind.
 - Named living subjects: follow the consent policy. Darity holds the 2026-11-15 package unchanged.
 - One session at a time. Each session ends with its handoff, the STATE.md line, and the three closing lines.
 
+## How the reading is divided (added 2026-12-03)
+
+The inventory covers about 256,000 words, roughly 900 pages, before any cited source is opened: the ten
+chapters on main (about 94,000 words), the November drafts of eight chapters in two versions each (about
+112,000), and the Technical Appendix (about 50,000).
+
+**Step 1 runs over three sessions, one at a time,** each adding rows to the same inventory file so that
+nothing depends on a session's memory: (a) the appendix and the thought experiments, with step 6; (b)
+chapters 1 to 5; (c) chapters 6 to 10.
+
+**Sub-agent exception, APPROVED by the author 2026-12-03 (ruling 61).** Inside the one active session,
+read-only sub-agents may be used for one job: to locate and quote cases, one chapter (or one appendix section)
+each. The limits:
+
+- A sub-agent returns, for each case, the file, the line numbers and the passage quoted word for word.
+  It writes no files, makes no judgments, tags nothing and produces or restates no figure as its own.
+- Its brief must say so, and must carry the no-invented-facts rule in full.
+- The main session checks every row against the quoted passage in the file before the row enters the
+  inventory. A row with no quotation and line numbers is not accepted.
+- The tags, the sketch ledgers, any view on whether a case fits, every figure and every reading of a cited
+  source stay with the main session. A source is read at the source by the main session, with an extract
+  filed in `research/citations/`.
+- Separate sessions still run one at a time. No workflow fleets. The exception covers this plan only.
+
 ## What he decides, and when
 
 1. **Now:** this plan.
@@ -107,9 +131,11 @@ that nothing of value was left behind.
 
 ## The first session
 
-Scope: steps 1 and 6 only. Deliverables: the case inventory and the register of working rules, both as
-reports, each with a printable copy. No ledger is built in that session.
+Scope: step 1, part (a), and step 6. Deliverables: the case inventory started, with the appendix's cases,
+walkthroughs and thought experiments entered; and the register of working rules. Both are reports, each with a
+printable copy. No ledger is built in that session. Parts (b) and (c) follow in the next two sessions.
 
 **Paste line:** "Read CLAUDE.md, STATE.md, the newest session handoff and
-tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md. Do steps 1 and 6: the case
-inventory and the register of working rules. Report only."
+tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md. Do step 1 part (a) and step 6:
+start the case inventory with the appendix and the thought experiments, and write the register of working
+rules. Report only."
