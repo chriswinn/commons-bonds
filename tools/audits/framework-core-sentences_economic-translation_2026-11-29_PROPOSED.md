@@ -2083,3 +2083,34 @@ create fictitious invented facts or fake sources." So: formulas are built and te
 at the source and cited. Nothing factual is created. Where no source can be found, the claim is not made or
 the line is left open.
 
+58. **Hard call 1, the integral: YES, on the amended recommendation (2026-12-03). Replaces the last clause of
+    ruling 12 ("the integral stays as a definition only").**
+    - **Cut:** the foreclosure half of the integral, with the substitution function S and the utility term U
+      (rows 1.2, 1.3); Theorem 10.4 (row 10.4).
+    - **Kept, as a stated convention and not as a definition of the framework's own:** bringing a later cost
+      to the reading date. In words and in standard notation, credited as standard practice: every cost is
+      stated at the reading date, in one price year; a cost that arrives later is brought back at a stated,
+      borrowed rate; a figure that already arrives from its source in today's terms is entered once and not
+      discounted again.
+    - **Reasons:** the foreclosure half is wrong at both ends (audit A4, A8), rests on two unstated inputs,
+      and is redundant with the rent line of the note to concept 2; a correct replacement would need the
+      chance and date of a substitute, which no source gives, so the open line is the honest entry. The
+      recommendation was amended after he asked whether it held without "no formula of the framework's own"
+      as a rule: the cut does not depend on that phrase; printing the standard expression does not offend it.
+    - **Session's reading, for him to mark if he disagrees:** row 3.1 (the term-by-term translation) is cut;
+      row 17.2 (the sum-of-costs form) becomes the ledger sum of concept 1 in notation, to be built.
+    - **Not settled by this:** the name "Residual Commons Value" (hard call 8); the rule for carrying an old
+      cost forward to today (unwritten; to build); the case figures (pass 3).
+    - **Discussion with the ruling (not rulings):** his idea that the framework counts costs backward and
+      forward and leaves the weighing of gains to others. Session: this is the scope note taken as the
+      framework's identity (the cost bearers' side of the account); the covered side stays; the rent line
+      stays as a cost; a possible sentence for the appendix's opening when it is drafted. The asteroid miners
+      fall under concept 6 as well as concepts 2 and 3 (the session had drawn concept 6 too narrowly).
+
+**To build or find, raised under the standing instruction (2026-12-03):** formulas: the ledger sum in notation;
+the carry-forward rule for an old cost; the balancing identity of section 18 (check, worked example); the
+per-unit rule. Evidence, to be found and read before any citing: a sourced case where the ledger reads covered
+by agreement (ruling 40); a source for a worker who could not see the cost (his oil-rig example); how Norway's
+fund is fed; cited cases of a resource with no substitute found; Darity and Mullen on why they favor a
+present-day gap (session's memory, unverified).
+
