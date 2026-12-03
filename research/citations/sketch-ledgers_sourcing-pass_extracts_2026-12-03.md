@@ -2,8 +2,9 @@
 
 **Status:** internal. Written 2026-12-03, in two rounds (sections 1 to 16, then 17 to 27). Where a source prints "CO 2" with a subscript, it is written CO2 here; nothing else in a quotation is altered. Every passage below was fetched and read by the main session on
 2026-12-03 with a plain request (no sub-agent, no browser automation) and is quoted word for word. Nothing is
-applied to the figure ledger, the appendix or any chapter. A figure here is citable to its source; it is not
-on the canonical figure ledger until the author rules it there, with a gate pattern in the same commit.
+applied to the appendix or any chapter. A figure here is citable to its source. **Later the same day,** on the author's instruction, the figures that
+contradict nothing on the canonical figure ledger were added to it in their own section, marked as read by a
+session and not yet verified by him; the rest are held for his review.
 
 **What it serves.** `tools/audits/sketch-ledgers_all-cases_step-3_2026-12-03_PROPOSED.md`, part 12: the open
 cost, payment and gain lines of the sketches.

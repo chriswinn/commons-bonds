@@ -176,3 +176,104 @@ replaced and the author's reasons). Every retired wording below has a HIGH gate 
 
 **Cascade still owed.** The proposal's sample copy of Chapter 1 (`publishing/book-proposal/06_sample-chapters/sample-ch1_TheQuietMath.md`) is the June version and carries several retired wordings; it is refreshed from the chapter in the proposal work (Part 2), not patched. Check `00_overview.md` and `05_chapter-summaries.md` for the same wordings at that time. The proposal folder is outside the gate's scope.
 
+
+## ADDED 2026-12-03 — sourced case figures from the sourcing rounds (author's instruction, 2026-12-03)
+
+**Status: SESSION-READ, NOT YET VERIFIED BY THE AUTHOR.** His instruction: add each new figure that contradicts
+nothing already on this ledger, and hold every agent finding as unverified until he has seen a source for it.
+So each row below was read at its source by a session and is quoted word for word in
+`research/citations/sketch-ledgers_sourcing-pass_extracts_2026-12-03.md`, and **none may be used in any text
+until he has verified it.** Which files were read whole and which only in part:
+`research/citations/source-status-list_for-author-pass_2026-12-03.md`.
+
+**What this section is not.** Nothing above it is amended. No figure is retired, so no gate pattern is added.
+No row here is computed: each is a figure as its source states it. The rows are inputs for the cases-first
+build; the chapters and the appendix are not changed to match.
+
+**Standing** says what kind of source it is: *record* (the body that made it), *statement* (a named party's own
+claim), *estimate* (a published estimate), *news* (a report of someone else's record).
+
+### The Exxon Valdez (not on the ledger before)
+
+| Figure | Value, as the source states it | Source | Standing |
+|---|---|---|---|
+| Oil spilled | 11 million gallons | Supreme Court, *Exxon Shipping Co. v. Baker* (2008) | Record |
+| What Exxon spent on cleanup | "around $2.1 billion" | The same | Record |
+| Criminal fine | $150 million, of which the court forgave $125 million; of the remaining $25 million, $12 million to a wetlands fund and $13 million to a victims-of-crime fund | Trustee Council, "Settlement" | Record |
+| Criminal restitution | $100 million, "for the injuries caused to the fish, wildlife, and lands" | The same | Record |
+| Civil settlement | $900 million over ten years; final payment September 2001; approved 9 October 1991 | The same; the opinion says "at least $900 million toward restoring natural resources" | Record |
+| Reopener | Up to $100 million more, claimable 2002 to 2006; a claim begun 1 June 2006 on a plan costing an estimated $92 million | Trustee Council | Record |
+| Voluntary settlements with private parties | $303 million | The opinion | Record |
+| Jury's compensatory award to commercial fishermen | $287 million; after released claims, settlements and other payments were deducted, **$19,590,257 outstanding** | The opinion | Record. ⛔ **NOT in addition to the $303 million:** the Court says earlier payments were deducted from it |
+| Native Alaskan class | Settled for $20 million; those who opted out, about $2.6 million | The opinion | Record |
+| Total compensatory damages, as the district court calculated | $507.5 million | The opinion | Record |
+| Punitive award | $5 billion by the jury; capped by the Supreme Court at $507.5 million (one to one) | The opinion | Record. A payment toward no named cost |
+| Plaintiffs in the punitive class | More than 32,000 | The opinion | Record |
+| Loss to people who never use the sound | $2.8 billion | Trustee Council, reporting a contingent valuation study of November 1992 | Estimate; the study itself not opened |
+| The herring | 1993 harvest "about 14 percent of the 1992 harvest"; fishery closed "19 of the 25 years since the Spill"; "not recovering"; population effects of the spill "never clearly established" | Trustee Council, "Pacific Herring" (speaks as of about 2014) | Record. ⛔ No figure for the loss exists |
+
+### Deepwater Horizon (adds to the existing row; does not amend it)
+
+| Figure | Value, as the source states it | Source | Standing |
+|---|---|---|---|
+| Deaths | 11 | Interior release, 5 October 2015; EPA | Record |
+| Civil settlement with the United States and five states | $20.8 billion in all: $5.5 billion Clean Water Act penalty ("80 percent of which will go to restoration"); $8.1 billion natural resource damages (including $1 billion early restoration) and up to $700 million more; $600 million other claims; $4.9 billion to the five states and up to $1 billion to local governments for economic damages | Interior release | Record. ⛔ Several parts are "up to" sums |
+| BP's criminal sentence | $4 billion "in criminal fines, penalties and restitution, including $2.4 billion for natural resource restoration" (pleaded 29 January 2013) | The same | Record |
+| Other parties charged | Transocean, "the Deepwater Horizon's owner and operator": $400 million criminal, $1 billion civil penalty. MOEX, a 10 percent partner: $90 million. Anadarko: $159.5 million civil penalty | Interior; EPA | Record |
+| BP's cumulative pre-tax charge | $61.6 billion; $44.0 billion after tax | BP release, 14 July 2016 | Statement. Confirms the existing row. ⛔ A charge, by BP's own account; the existing row calls it "paid" |
+| Response and cleanup | $14 billion; and $1.3 billion on the damage assessment | BP's page | Statement |
+| Paid through the first claims facility | $6.67 billion | BP's page | Statement |
+| Awards by the court's settlement program | "more than $12 billion", on more than 178,000 claims (over 130,000 claimants) | U.S. District Court, order of 22 January 2021 | Record. ⛔ Awards issued, not sums paid |
+
+### Norway (inputs only; the existing Norway rows are not amended)
+
+| Figure | Value, as the source states it | Source | Standing |
+|---|---|---|---|
+| The fund at the end of the third quarter of 2026 | 22,014 billion kroner, of which return 14,932 billion, **net inflows from the government 5,589 billion**, currency 1,493 billion | The fund's manager (page as of 2026-12-03) | Record |
+| The fund's table of changes | Total inflow of capital 6,285 billion; total withdrawal −687 billion; inflow by column, latest first: 94, 327 (2025), 409 (2024), 711 (2023), 1,090 (2022) | The same | Record. ⛔ Nominal kroner summed across years. **Not in the terms of the rent row above; no ratio to it is taken** |
+| Carbon from production, 2025 | About 10.8 million tonnes CO2 equivalent | Norway's petroleum site | Record |
+| What producers paid for it, 2025 | Carbon tax accrued NOK 9 billion; permits about NOK 9.1 billion; "approx. NOK 18 billion" in all; about NOK 1,825 a tonne; "Actual paid emission cost could be somewhat lower" | The same | Record. One year only |
+| The carbon tax | Since 1991 | The same | Record |
+| Petroleum's contribution to Norway's GDP since the early 1970s | "over NOK 28 000 billion in current NOK" | The same | Record. A gain figure |
+
+### Other cases
+
+| Case | Figure | Value, as the source states it | Source | Standing |
+|---|---|---|---|---|
+| Alaska | The 1976 vote | 75,588 to 38,518 | Alaska Permanent Fund Corporation | Record. **Chapter 4 on main says "roughly three votes to one"; to conform at his redline, with a gate pattern then** |
+| Alaska | The constitution's share | "At least twenty-five percent" of the named mineral revenues | The same, quoting Article IX, Section 15 | Record |
+| Alaska | First dividend | $1,000, in 1982 | The same | Record |
+| Tangier | Land lost | 66.75 percent since 1850; 875.33 hectares in 1850, 319.35 in 2013; 3.41 hectares a year | Schulte, Dridge and Hudgins, *Scientific Reports* (2015) | Record. Does not touch the chapter-level shoreline rate noted above |
+| Tangier | Cause | "a combination of wave-induced erosion and SLR"; not divided | The same | Record |
+| Tangier | The town | "uninhabitable in less than 100 years (likely by 2063)"; elsewhere "abandoned in less than 50 years" | The same | Estimate |
+| Tangier | Wetlands lost by 2063 | 174.53 hectares, valued at 1.75 million dollars a year | The same | Estimate |
+| Sweden, 1992 | Cost of the bank support to the treasury | Gross 3.6 percent of GDP initially; net "close to zero"; "no official estimate of the ultimate fiscal cost" | Jonung (2009) | Estimate. ⛔ **Never stated without the paper's other finding:** the crisis was "one of the most costly in terms of output, industrial production and employment foregone" |
+| Alberta | The fund's history | Created 1976 with 30 percent of resource revenue; 15 percent from 1982; "deposits were halted in 1987"; $3.9 billion deposited 2005 to 2008 | The fund's annual report, 2019–20 | Record |
+| Alberta | Paid out and held | "contributed nearly $44.5 billion" since 1976; $16.3 billion at 31 March 2020 | The same | Record |
+| Menhaden | The Reedville plant, 2008 | Sales "nearly $60.0 million"; payroll about $11.4 million; up to 317 employed | Kirkley, VIMS (2011) | Record. A gain figure, one year |
+| Runoff | Yearly benefit of meeting the Bay's load targets | $3 to $26 million (commercial fishing); $5 to $59 million (recreational fishing); $105 to $280 million (other recreation) | Massey and others, EPA working paper 17-02 (2017) | Estimate; a working paper |
+| Cobalt | Children at work | "approximately 40,000 boys and girls work in all the mines across southern DRC, many of them involved in cobalt mining" (UNICEF, 2014) | Amnesty International and Afrewatch (2016) | Estimate, at second hand. ⛔ **Not a count of children in cobalt mines** |
+| Carbon pricing | The world, 2026 report | 87 policies; "just over 29%" of emissions; "nearly $21/tCO2e" on average; "more than $107 billion for public budgets in 2025", from "below $30 billion in 2016" | World Bank release, 19 May 2026 | Record of the release; the report not opened |
+| Newport News | A wind fence | "between $12 million and $22 million"; "up to 89%" of "some particles" | WHRO, 25 September 2026 | News. ⛔ A cost to prevent, not a measure of harm |
+| Reclamation | Mined land awaiting cleanup | "over 633,000 acres" in seven Eastern states; "$7.5 to $9.8 billion" | Appalachian Voices (the report's page) | Estimate, by an advocacy group. The bond total is not on the page read |
+| Opioids | The distributors' settlement | "up to $21 billion over the next 18 years"; "the substantial majority of the money is to be spent on opioid treatment and prevention" | New York Attorney General, 21 July 2021 | Statement. ⛔ "Up to" |
+| Blue crab | Winter dredge survey, 2025 | 238 million | Maryland DNR | Record. Confirms Chapter 3 |
+| Oyster beds | Legal standing (a fact, not a figure) | "shall not be leased, rented, or sold but shall be held in trust for the benefit of the people of the Commonwealth" | Constitution of Virginia, Article XI, Section 3 | Record. When this began, and whether the lost James River rock lay inside the public grounds: not sourced |
+
+### Held back for his review after his own source pass (NOT added)
+
+Each of these either changes how an existing row reads, sits under a ruling that holds it, or was not well
+enough sourced.
+
+- **Libby:** that the $250 million settled past and future costs and went into an account; the balances still
+  held (two EPA accounts and one state account, March 2025); the 2022 agreement with Montana on the dam. These
+  bear on the existing Libby row.
+- **BP:** "more than $69 billion" provisioned (BP's present page) against the $61.6 billion above; the three
+  official wordings of how much oil was released (ruled wording, stop 16.1).
+- **Opioids:** the owners' withdrawals, "more than $10 billion" in the hearing record (held by ruling 16.2).
+- **The Black Hills:** the 2011 broadcast's figures. No figure is entered for this case.
+- **Helium:** everything; the report is unread.
+- **The rockfish moratorium:** its year (the sources differ) and whether it was agreed or imposed.
+- **Ostrom's irrigation and fishery counts:** a lead toward a case, not yet the case.
+- **Still standing from earlier flags:** the Norway row "CS ≥ about $34/BOE" and the three derived McDowell
+  rows cannot stand under the core; each needs his ruling, an amendment and a gate pattern in one commit.

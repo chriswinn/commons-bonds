@@ -1590,9 +1590,11 @@ the Chapter 9 drafts, line 12). Added: the passages in part 7's table.
 **Why.** He observed that part of the open-line problem was self-imposed: the step 3 kickoff said no new
 sources were needed, so none was sought. This part reports a first pass. The main session fetched and read
 each source; the extracts, word for word, are in
-`research/citations/sketch-ledgers_sourcing-pass_extracts_2026-12-03.md`. **Nothing is added to the canonical
-figure ledger:** a figure below is citable to its source and waits for his ruling, with a gate pattern, before
-any text uses it. This part computes nothing.
+`research/citations/sketch-ledgers_sourcing-pass_extracts_2026-12-03.md`. When this part was written nothing had been
+added to the canonical figure ledger. **Later the same day, on his instruction,** the figures that contradict
+nothing on the ledger were added to it in their own section, marked as read by a session and not yet verified
+by him; the rest are held for his review. He holds every finding here as unverified until he has seen its
+source. This part computes nothing.
 
 **What it shows, across cases.**
 
