@@ -18,7 +18,19 @@ spoken of them openly. **Flag, at his instruction:** review later that whatever 
 publisher-facing use. He prefers published sources to interviewing relatives; nothing below comes from his
 family.
 
-**Standing of the case:** a candidate. It is not in the case inventory, which he has not yet ruled complete.
+**Standing of the case:** a candidate, entered in the case inventory as row H12 at his instruction
+(2026-12-03). Not sketched.
+
+**His remark on his family's view of the plan, recorded as given and not for use (2026-12-03).** When he was
+about 23 or 24, a family member described the plan to him as paying the value of the land now and not when it
+was taken: the vineyards and orchards had gone fallow, so the offer was "pennies on the dollar" for "dirt
+fields". He calls this a personal and family view and wants the case built from published sources instead. He
+will state his own interest in the case plainly.
+**What the published summary says on that point** (section 4c, paragraph 11): compensation "on the basis of its
+value at the time of dispossession adjusted to reflect the appreciation of property values in comparable
+locations", paid in bonds. That is not what the family understood. The plan's own annex has not been read
+(item 25 on his source list), so which is right is open. Either way, the date at which a taken thing is valued
+is the same question the Black Hills raises.
 
 **What it bears on.** Whose agreement counts, and who sets the price (question D of the step 3 report, and his
 remarks of 2026-12-03): a settlement drawn up by negotiators was put to the bearers in a vote and refused;

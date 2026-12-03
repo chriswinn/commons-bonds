@@ -76,6 +76,7 @@ FOLDED = {  # folded row -> the row(s) it joins
     "H11": "C4-3, W6, C5-6", "C1-2": "C1-3", "C1-5": "W2", "C2-1": "A1", "C2-2": "A1", "C2-3": "A1",
     "C7-1": "S2", "C8-1": "A1", "C9-7": "N9",
 }
+CANDIDATES = ["H12"]  # added to the inventory after step 3; not sketched (Cyprus, 2026-12-03)
 NAMED_ONLY = ["N2", "N3", "N6", "N14", "H8", "C3-10", "C4-2", "C4-4", "C5-8", "C6-2", "C7-4",
               "C8-2", "C8-3", "C8-4", "C9-3", "C10-3"]
 
@@ -1486,9 +1487,9 @@ def main():
     rows = parse_rows()
     inv = inventory_ids()
     problems = []
-    if len(inv) != 99:
-        problems.append(f"inventory IDs found: {len(inv)} (expected 99)")
-    covered = set(rows) | set(FOLDED) | set(NAMED_ONLY)
+    if len(inv) != 99 + len(CANDIDATES):
+        problems.append(f"inventory IDs found: {len(inv)} (expected {99 + len(CANDIDATES)})")
+    covered = set(rows) | set(FOLDED) | set(NAMED_ONLY) | set(CANDIDATES)
     for i in inv:
         if i not in covered:
             problems.append(f"inventory ID not covered: {i}")
@@ -1512,6 +1513,9 @@ def main():
     for i in NAMED_ONLY:
         if not re.search(rf"\b{re.escape(i)}\b", sec33):
             problems.append(f"named-only row {i} is not in part 3.3")
+    for i in CANDIDATES:
+        if not re.search(rf"\b{re.escape(i)}\b", sec33):
+            problems.append(f"candidate row {i} is not in part 3.3")
     for i in FOLDED:
         if not re.search(rf"\b{re.escape(i)}\b", sec34):
             problems.append(f"folded row {i} is not in part 3.4")
@@ -1529,7 +1533,7 @@ def main():
         for p in problems:
             print("  -", p)
         sys.exit(1)
-    print("ID check: every one of the 99 inventory IDs is a table row, a folded row or a named-only row.")
+    print(f"ID check: every one of the {len(inv)} inventory IDs is a table row, a folded row, a named-only row or a candidate.")
 
 
 if __name__ == "__main__":

@@ -1014,6 +1014,7 @@ needed before any text uses the example.
 | C8-4 | Leaded gasoline | A source for the harm and for the ban. A cost ended by a ban, with nothing said of payment for what came before |
 | C9-3 | The Ogallala aquifer | Everything: who may pump, at what cost to whom, and what has been paid. The book names it in its last two chapters and never tells it. It sits on Ostrom's ground |
 | C10-3 | Care that appears on no ledger | Only he can supply it. The line has the shape of the caregiver's line in W6. Nothing private is restated |
+| H12 | **Cyprus** (added to the inventory 2026-12-03 as a candidate, after this report's table was built; not sketched and not in the counts) | Sources are filed and are session-read: the UN Secretary-General's report on the 2004 referendums, the Cypriot President's published reasons, and three European Court texts. Still needed: the plan's own property annex, a survey of voters' reasons, Turkish Cypriot voices, and a source on 1974 itself. It would test whose agreement counts, who sets the price, and the date at which a taken thing is valued |
 
 ### 3.4 Rows folded into another row
 
