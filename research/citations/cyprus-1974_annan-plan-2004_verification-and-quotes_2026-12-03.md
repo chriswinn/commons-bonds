@@ -7,8 +7,11 @@ chapter.
 
 **The case, and the author's place in it.** Raised by the author on 2026-12-03 as a new case for the
 framework. His account, recorded as he gave it: his mother is from Mia Milia, in the northern part of Cyprus,
-and left the north when Turkey invaded in 1974; the family still holds between eleven and thirteen title deeds
-to property in the north and has no way to enforce them. **His decision on disclosure, 2026-12-03:** his
+and left the north when Turkey invaded in 1974. **As he corrected it the same day:** his mother holds between
+eleven and thirteen title deeds to property in the north. Her wider family (she, her siblings and her mother)
+holds somewhere around 120 to 180 between them; they were large landowners, with farmland, commercial property
+and private real estate across the north. None can be enforced. (His first message said "I still have" the
+deeds; the holder is his mother.) These are his figures from memory, not counted from documents. **His decision on disclosure, 2026-12-03:** his
 Cypriot background, his position in this case and these asset details may enter the book; he has always
 spoken of them openly. **Flag, at his instruction:** review later that whatever reaches the book is necessary.
 **A second flag, from the consent policy:** a living family member's story is confirmed with that person before
@@ -278,6 +281,13 @@ that found the commission's remedy wanting in practice; none was read.
 | The north remains unrecognized, and the European Union has declined trade agreements with it | **Not yet sourced.** The Secretary-General speaks of "restrictions and barriers that have the effect of isolating the Turkish Cypriots". Recognition and the Union's trade rules were not read |
 
 ---
+
+**A point his correction makes relevant.** The plan treated large and small holdings differently. In the
+Secretary-General's words (paragraph 48), most owners would get back "usually their former home and one third of
+the land, though more (often all) for small landowners". A family of large landowners would have had the smaller
+share returned in kind and the larger share paid in bonds. And the court's remark about heirs who "may have never
+seen, or ever used the property" (section 4c) does not describe his mother, who is herself the displaced owner;
+it would describe a later generation.
 
 ## 6. Not found, or not yet tried
 
