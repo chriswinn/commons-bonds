@@ -1666,6 +1666,49 @@ paid their own miners directly. BP's payments to private claimants. Norway's car
 from production. The cobalt report itself. The Maryland budget record of a compensation program for the
 moratorium. Menhaden, runoff, crab and shad. Alberta's fund. Gains in nearly every case. The Ostrom case.
 
+### Second round (2026-12-03): everything left untried
+
+On his instruction ("try all of the untried things"). Extracts are in the same file, sections 17 to 27.
+
+| Sketch, line | Before | Now | Source |
+|---|---|---|---|
+| A2 Deepwater, D2 cleanup | Open | **Filled as the taker's statement:** what BP says it spent on response and cleanup, and on the damage assessment | BP's own page |
+| A2, D3 private claims | Open | **Filled from two sources:** what BP says it paid through the first claims facility; and the court's statement of awards issued by the court program, with the number of claims and claimants | BP; the federal court's order of 22 January 2021 |
+| A5 Norway, N2 carbon from production | No tonnage, no total | **One year filled (2025):** the tonnage, the carbon tax accrued, the cost of permits, and the cost per tonne. Since 1991: still open | Norway's petroleum site |
+| A5 Norway, what was gained | The state's cash flow | **Added:** the sector's contribution to Norway's GDP since the 1970s, in current kroner | The same |
+| A3 Libby, L1 and L7 | Payment less spending | **Changed:** part of Grace's payment is unspent and held in two EPA accounts and one state account, with balances as of March 2025; when the federal funds run out, the state pays | Montana DEQ, 2025 |
+| C4-2 Alberta (named only) | Nothing on file | **Can now be sketched:** deposits stopped in 1987; the fund's income is paid out each year; more has been paid out than the fund holds | The fund's annual report, 2019–20 |
+| C9-6 cobalt | Open | **Filled, with the report's own caution:** the count is for all mines of the south, "many of them" in cobalt | Amnesty International and Afrewatch (2016) |
+| H7, N9 Ostrom | No case | **A lead, not yet the case:** farmer-managed irrigation systems in Nepal, with her findings. From her Nobel lecture, where the ruling asks for the book | Ostrom (2009) |
+| C3-1 rockfish, S-2 | Nothing set against it | **Something was:** Maryland ran a compensation program tied to the moratorium. The sum is not legible in the archive's scan | Laws of Maryland, 1985 |
+| C3-4 menhaden, what was gained | Not on file | **Filled for one year:** the plant's sales and payroll in 2008 | Kirkley (2011), VIMS |
+| C3-5 runoff, Ru-1 | Open | **Filled as a published estimate of part of the cost:** yearly benefits of meeting the load targets, for commercial fishing, recreational fishing and other recreation | Massey and others (2017), EPA working paper |
+| C3-3 blue crab | A count from the chapter | **Confirmed at the survey's own table** | Maryland DNR |
+| C3-2 shad | Candidate | **Candidate, now with its source:** eight "possible causes", none given a share | Virginia, Report Document 587 (2023) |
+
+**What the second round adds to the cross-case picture.**
+
+1. **"Paid" and "spent" are different money at Libby.** Part of the taker's payment is still held. So a line's
+   debt cannot be read as spending less payment, which is what pilot row L1 does. This belongs under question C.
+2. **Awards issued are not sums paid** (Deepwater's court program). The same caution applies to every "up to"
+   figure in a settlement (BP's "up to" sums; the opioid distributors' "up to $21 billion").
+3. **A government paid watermen for the moratorium.** With the public reef money and the shad stocking, that is
+   three Bay cases where the public, not the taker, paid for the remedy. Question B's remedy point has a second
+   half: who paid for the remedy.
+4. **Gains are still thin, and the reason is now clear.** A gain figure was found wherever a source states one
+   plainly (a plant's sales; a sector's share of GDP; an owner's withdrawals). For McDowell, Baotou, the Delta,
+   helium, cobalt and the Valdez none was found, and each needs a decision first on what "the gain" is: revenue,
+   profit or rent. That is a question for him before another pass.
+
+**Two more differences from the book, for his redline.** *Alberta (Chapter 4):* the fund was not "drawn on in
+downturn after downturn"; deposits stopped and its income is paid out. *Cobalt (Chapter 9 drafts):* the wording
+matches the report, and the report's limit should travel with it.
+
+**Still not found after two rounds:** the two Baotou papers under the names Chapter 5 gives; what Grace's trust
+has paid in Libby; what coal operators paid their own miners; a total for Libby's cleanup; Nigeria's revenue
+since 1960. **Refused and not gone around:** the helium report; the Ogoniland assessment; the Justice
+Department's BP pages; one GAO report; the SEC filing. These five are the candidates for his library list.
+
 ---
 
 ## 13. A question about the scope note (added 2026-12-03; his to rule; points only, no wording)

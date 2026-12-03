@@ -1,6 +1,6 @@
 # Sourcing pass for the sketch ledgers: extracts
 
-**Status:** internal. Written 2026-12-03. Every passage below was fetched and read by the main session on
+**Status:** internal. Written 2026-12-03, in two rounds (sections 1 to 16, then 17 to 27). Where a source prints "CO 2" with a subscript, it is written CO2 here; nothing else in a quotation is altered. Every passage below was fetched and read by the main session on
 2026-12-03 with a plain request (no sub-agent, no browser automation) and is quoted word for word. Nothing is
 applied to the figure ledger, the appendix or any chapter. A figure here is citable to its source; it is not
 on the canonical figure ledger until the author rules it there, with a gate pattern in the same commit.
@@ -472,6 +472,222 @@ Not on the page read: the figure for bonds available (about $3.8 billion in the 
 not opened.
 
 ---
+
+# Second round (2026-12-03, on the author's instruction to try everything left untried)
+
+Same rules as the first round: fetched and read by the main session with a plain request; quoted word for word.
+
+## 17. Deepwater Horizon: cleanup and private claims (sketch A2, rows D2 and D3)
+
+### 17a. U.S. District Court, Eastern District of Louisiana, MDL No. 2179, order of 22 January 2021 (Document 26873)
+
+Primary. `https://www.laed.uscourts.gov/sites/default/files/OilSpill/01222021Order%28CSSPWinddown%29.pdf`
+
+- "The Court Supervised Settlement Program ('CSSP') was established in 2012 to administer claims pursuant to the
+  Settlement Agreement. Since that time, the CSSP has issued awards totaling more than $12 billion with regard to
+  more than 178,000 claims (over 130,000 unique claimants)."
+
+### 17b. BP, "Gulf of America commitment" (the company's page)
+
+Statement (the taker's own). `https://www.bp.com/en-US/about-us/community/gulf-commitment`
+
+- "bp spent $14 billion on response and cleanup activities, voluntarily committed $1 billion for early restoration
+  of natural resources and spent $1.3 billion on the Natural Resource Damage Assessment (NRDA) process."
+- "bp paid $6.67 billion through the Gulf Coast Claims Facility (GCCF)".
+- "bp provisioned more than $69 billion relating to the spill, including response, cleanup, economic claims,
+  government payments, settlements and restoration."
+
+**For the ledger.** The private-claims line now has two figures from two sources: the earlier facility ($6.67
+billion, BP's statement) and the court program (awards of more than $12 billion, the court's statement). Awards
+issued are not the same as sums paid. **For his rulings:** BP's page says "more than $69 billion" provisioned,
+where its 2016 release says $61.6 billion; the figure ledger carries the second.
+
+## 18. Norway: the carbon from production, and what the producers pay for it (pilot row N2)
+
+### Norwegian Offshore Directorate and Ministry of Energy, norskpetroleum.no, "Emissions to air"
+
+Primary. `https://www.norskpetroleum.no/en/environment-and-technology/emissions-to-air/`
+
+- "In 2025, greenhouse gas emissions from petroleum activities corresponded to about 10,8 million tonnes CO2 eq
+  (carbon dioxide equivalent)."
+- "Norway was one of the first countries in the world to introduce a carbon tax, in 1991. The tax is levied on all
+  combustion of gas, oil and diesel in petroleum operations on the continental shelf and on releases of CO2 and
+  natural gas".
+- "The combination of the carbon tax and the emissions trading system means that companies on the Norwegian shelf
+  pay approx. NOK 1825 per tonne for their CO2 emissions … Accrued domestic carbon tax in 2025 was at NOK 9
+  billion. Emissions from the petroleum sector subject to the EU ETS was around 10,3 million tonnes in 2025. With
+  average 2025 EU ETS price and exchange rate this corresponds to a total carbon credit cost of around NOK 9,1
+  billion. Combined, this means that the companies on the Norwegian shelf had a total emission cost of approx.
+  NOK 18 billion. Actual paid emission cost could be somewhat lower due to free of charge carbon credit
+  allocations."
+
+Same site, "The government's revenues": "Since production started on the Norwegian continental shelf in the early
+1970s, petroleum activities have contributed to over NOK 28 000 billion in current NOK to Norway's GDP."
+
+**For the ledger.** Row N2 had no tonnage and no total paid. It now has one year of each (2025). The whole
+period since 1991 is still open. The last quotation is a sourced figure for what was gained, in current kroner.
+
+## 19. Alberta's Heritage Fund (named-only row C4-2)
+
+### Government of Alberta, *Alberta Heritage Savings Trust Fund Annual Report 2019–20*
+
+Primary. `https://open.alberta.ca/dataset/3675e470-646e-4f8a-86a7-c36c6f45471a/resource/4b349c60-2313-4fa0-863a-0358337a63fc/download/2019-20-heritage-fund-annual-report.pdf`
+
+- "The Heritage Fund was created in 1976. Initially, 30% of Alberta's non-renewable resource revenues were
+  deposited into the Fund. As Alberta experienced tough economic times in the early 1980s, this percentage was
+  reduced to 15% in 1982 and deposits were halted in 1987."
+- "The Alberta government resumed depositing money into the Heritage Fund in 2005. The government allocated $3.9
+  billion from budget surpluses into the Fund from 2005 through 2008."
+- "The Heritage Fund's legislation requires that it retain a portion of its income as protection against
+  inflation. The remaining income is transferred to the Province's General Revenue Fund (GRF)."
+- "Since 1976 the Alberta Heritage Savings Trust Fund has contributed nearly $44.5 billion towards programs,
+  services and key infrastructure … Today the fund stands at over $16 billion."
+- "The net financial assets of the Fund were valued at $16.3 billion on March 31, 2020."
+
+**For the ledger.** Chapter 4 says the fund was "drawn on in downturn after downturn". What the report shows is
+different in kind: deposits stopped in 1987, and the fund's income is paid out each year. It is the plain test
+of "saved": more has been paid out than the fund holds. The case can now be sketched.
+
+## 20. Libby: money set aside and still held (pilot rows L1 and L7)
+
+### Montana Department of Environmental Quality, Libby Asbestos Superfund Oversight Committee, annual report for state fiscal year 2025 (27 August 2025)
+
+Primary. `https://archive.legmt.gov/content/Committees/Interim/2025-2026/EQC/October-2025/13.DEQ-Libby-Asbestos-2025.pdf`
+
+- "The EPA funds originate from a prior CERCLA settlement. This settlement resulted in two EPA special accounts,
+  one earmarked for O&M and one for Remedial Action."
+- "EPA has $10.0 million (as of March 2025) in O&M funds for all operable units excluding operable unit 3 (mine
+  site) and operable unit 6 (funded by BNSF). This money was set aside at the time of bankruptcy settlement to
+  assist in paying for O&M costs."
+- "The remedial action special account has a balance of $30.9 M (as of March 2025)".
+- "The State of Montana, through DEQ, received $5,167,000 for O&M as part of the bankruptcy settlement."
+- "the State must cover 100% of O&M costs once the Federal settlement funds are expended."
+
+**For the ledger.** Part of Grace's payment is unspent and held. So the pilot's "more than $350 million, owed to
+the public" (cleanup spending less the $250 million) cannot be stated as it stands: the payment and the spending
+are not yet the same money. And once the settlement funds run out, the cost moves to the state.
+
+Still open after this round: a total for what the cleanup has cost, and what Grace's asbestos trust has paid in
+Libby. The trust's own site was reached; its front page carries no totals, and its reports sit behind a login.
+
+## 21. Cobalt (sketch C9-6)
+
+### Amnesty International and Afrewatch, *"This Is What We Die For": Human Rights Abuses in the Democratic Republic of the Congo Power the Global Trade in Cobalt* (2016), AFR 62/3183/2016
+
+Primary for the report; it cites UNICEF. `https://www.amnesty.org/en/wp-content/uploads/2021/05/AFR6231832016ENGLISH.pdf`
+
+- "UNICEF estimated in 2014 that approximately 40,000 boys and girls work in all the mines across southern DRC,
+  many of them involved in cobalt mining."
+- Its note 90 gives the origin: "UNICEF, Factsheet: enfants dans les mines, December 2014."
+- "Amnesty International and Afrewatch researchers interviewed 17 boys and girls in Kolwezi and Kambove who had
+  mined, collected or handled cobalt. The youngest was seven years old when he worked at the mine."
+
+The Chapter 9 drafts' sentence matches. **A caution the report itself carries:** the 40,000 is for all the mines
+of the south, "many of them" in cobalt. It is not a count of children in cobalt mines. UNICEF's factsheet was
+not read.
+
+## 22. A real commons governed by its users (rows H7 and N9)
+
+### Ostrom, Elinor, "Beyond Markets and States: Polycentric Governance of Complex Economic Systems," Nobel Prize lecture, 8 December 2009
+
+Primary (her own account of her findings). `https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf`
+
+- "Of the 47 irrigation systems included in the analysis, 12 were managed by governmental agencies of which only
+  40 percent (n = 7) had high performance. Of the 25 farmer-managed, over 70 percent (n = 18) had high performance
+  (Tang 1994: 234)."
+- "None of the inshore fishery groups analyzed by Schlager were government-managed and 11 (25 percent) were not
+  organized in any way. The other 33 subgroups had a diversity of informal rules to define who was allowed to fish
+  in a particular location and how harvesting was restricted (Schlager 1994: 260)."
+- On Nepal: "Lam found that irrigation systems governed by the farmers themselves perform significantly better on
+  all three performance measures."
+
+**What it gives and what it does not.** A sourced class of real commons run under their users' own rules: the
+farmer-managed irrigation systems of Nepal. Ruling 4 of 2026-11-30 asked that the pair be chosen "from the book
+itself"; this is her lecture, not *Governing the Commons*, so it is a lead toward the case and not yet the case.
+It also bears on question D: her users agree by rules made together.
+
+## 23. Striped bass: was anyone paid? (sketch C3-1, row S-2)
+
+### Laws of Maryland, 1985 session (Session Laws, volume 760), Maryland State Archives
+
+Primary. `https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000760/html/am760--1477.html` and
+page 3074 of the same volume.
+
+- Budget amendment, Fisheries: "To reduce the appropriation shown on page 59 of the printed bill (third reading
+  file bill), to reflect a change in the timing of compensation program payments associated with the moratorium
+  on the taking of striped bass which became effective January 1, 1985."
+- The line before it refers to "affected groups associated with the moratorium on the taking of striped bass".
+
+**What it settles.** Maryland had a compensation program tied to the moratorium, and the moratorium took effect
+on 1 January 1985. **Not found:** how much was paid, or to whom. The archive's text is a scan and the amounts are
+not legible in it. So row S-2 moves from "nothing on file" to "something was set against it, by the state; the
+sum is open". The state is not the taker, so this is a payment by others.
+
+## 24. Menhaden: what the operation takes in (sketch C3-4)
+
+### Kirkley, James E., *An Assessment of the Social and Economic Importance of Menhaden (Brevoortia tyrannus) (Latrobe, 1802) in Chesapeake Bay Region*, VIMS Marine Resource Report No. 2011-14 (Virginia Institute of Marine Science, 2011)
+
+Primary (a state research institute's study). `https://www.mrc.virginia.gov/vsrfdf/pdf/RF09-11_Aug11.pdf`
+
+- "In 2008, the Reedville facility had total sales of meal, oil, and soluble equal to nearly $60.0 million. The
+  total payroll for vessel and plant employees was approximately $11.4 million".
+- "During calendar year 2008, OMEGA employed up to 317 individuals in Reedville."
+
+A sourced figure for what the taker gained, for one year. The report was read only at the passages found by
+search within it; it is about 95,000 words and also models the cost of cutting the catch.
+
+## 25. Runoff: a published estimate of what cleaner water would be worth (sketch C3-5)
+
+### Massey, D. M., Moore, C., Newbold, S. C., Ihde, T. and Townsend, H., "Commercial Fishing and Outdoor Recreation Benefits of Water Quality Improvements in the Chesapeake Bay," Working Paper 17-02, U.S. EPA National Center for Environmental Economics (July 2017)
+
+Primary. `https://19january2021snapshot.epa.gov/sites/static/files/2017-08/documents/2017-02.pdf`
+
+- "The resulting estimates of commercial fishing benefits range between $3 and $26 million per year."
+- "The resulting estimates of recreational fishing benefits range between $5 and $59 million per year."
+- "The central estimates of the outdoor recreation benefits (exclusive of recreational fishing) are between $105
+  to $280 million per year."
+
+**For the ledger.** These are the yearly benefits of meeting the load targets, which is the other face of the
+yearly cost of not meeting them. They fill row Ru-1 as a published estimate of part of the cost. A working
+paper, and it covers fishing and recreation only.
+
+## 26. Blue crab and shad (sketches C3-3 and C3-2)
+
+### 26a. Maryland Department of Natural Resources, winter dredge survey
+
+Primary. `https://dnr.maryland.gov/fisheries/pages/blue-crab/dredge.aspx`. The survey table's row for 2025 gives a
+total of 238 (millions of crabs), which matches Chapter 3.
+
+### 26b. Virginia, Report Document 587 (2023), *A Framework for the Recovery of American Shad (Alosa sapidissima) in the James River, Virginia*, summary page
+
+Primary. `https://rga.lis.virginia.gov/Published/2023/RD587`
+
+- "The most recent American Shad stock assessment found that coastwide populations of American Shad were depleted,
+  with overfishing, inadequate fish passage at dams, predation, pollution, water withdrawals, channelization of
+  rivers, changing ocean conditions, and climate change indicated as possible causes".
+
+### 26c. Virginia Department of Wildlife Resources, "Shad Restoration"
+
+Primary. `https://dwr.virginia.gov/fishing/shad-restoration/`
+
+- "the Department of Wildlife Resources began a restoration program in 1992 which continued through spring 2017."
+- "off-shore fisheries have been theorized to impact American Shad populations to the point of limiting recovery
+  potential".
+
+**For the ledger.** The shad's causes are now named at a source: eight "possible causes", none assigned a share.
+That confirms the line as a candidate. The stocking program is repair, paid for by the public; its cost was not
+found.
+
+## 27. Not found in this round
+
+| Target | What happened |
+|---|---|
+| The two Baotou papers Chapter 5 names (Zhang and others 2022; Zhou and Ge 2021) | Not found by search under those names. One related page was reached and returned no text. Chapter 5's citation needs checking against the source list before another attempt |
+| What Grace's asbestos trust has paid to people in Libby | The trust's site was reached; totals are not public on it. Only secondary sites give trust-wide totals, and none gives Libby's |
+| What coal operators paid their own miners directly | The one report that may hold it (GAO-10-7) is on a site that refused the session. The 2026 GAO report was read and does not give it |
+| Nigeria's oil revenue since 1960 (Chapter 4's figure) | Only news reports of the transparency body's totals for 1999 onward were found. Its own reports were not opened |
+| A gain figure for McDowell, Baotou, the Niger Delta, helium, cobalt and the Valdez | Not found. Each needs a decision first on what "the gain" is (revenue, profit, or rent) |
+| Archive copies of the refused reports (helium; Ogoniland) | Not attempted: the harness refused the request, and the session did not go around it |
 
 ## 16. Tried and refused, or read and empty
 
