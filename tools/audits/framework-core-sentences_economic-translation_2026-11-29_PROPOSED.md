@@ -2077,4 +2077,9 @@ treated as a rule. Read: that phrase was ruled for one line (the unit itself, no
 general ban. A formula is cut because it is wrong, unsourced or does no work, not because the framework may
 have none. Sessions raise each place where a formula or a piece of evidence is needed, and it is then built
 with him and tested at its low edge, middle and high edge (his standard of 2026-11-28).
+**His clarification, the same day, recorded as given:** "if the evidence needed is a citation then we should
+simply search for and download it prior to citing it appropriately. I in no way meant that we should just
+create fictitious invented facts or fake sources." So: formulas are built and tested; evidence is found, read
+at the source and cited. Nothing factual is created. Where no source can be found, the claim is not made or
+the line is left open.
 
