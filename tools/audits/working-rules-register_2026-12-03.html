@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Register of working rules</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  @page{size:Letter landscape}
+  body{font-family:Georgia,serif;font-size:10pt;line-height:1.38;color:#111;margin:0;max-width:none}
+  h1{font-size:17pt;margin:0 0 4pt}
+  h2{font-size:12.5pt;border-bottom:1px solid #777;margin:16pt 0 5pt;padding-bottom:2pt;break-after:avoid}
+  p{margin:4pt 0}
+  table{border-collapse:collapse;width:100%;font-size:8.3pt;margin:4pt 0}
+  td,th{border:1px solid #999;padding:3pt 4pt;vertical-align:top;text-align:left}
+  th{background:#eee}
+  tr{break-inside:avoid}
+  code{font-size:8pt;word-break:break-all}
+  ul,ol{margin:4pt 0;padding-left:16pt}
+  li{margin:2pt 0}
+  </style>
+</head>
+<body>
+<h1 id="register-of-working-rules">Register of working rules</h1>
+<p><strong>Status:</strong> PROPOSED 2026-12-03. Internal. For the
+author to confirm or strike, one row at a time. Nothing here is a new
+rule; each row records a rule sessions have been working under, where it
+came from, and how far it reaches. Kickoff step 6
+(<code>tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md</code>).</p>
+<p><strong>Why it exists.</strong> On 2026-12-03 loose remarks were
+found to have hardened into rules. Part 1 lists the rules whose reach
+has outgrown their origin, or whose origin I could not find. Those need
+his eye first. Parts 2 to 5 are rules with a clear origin, listed so he
+can strike any he no longer wants.</p>
+<p><strong>Origin, in the third column.</strong> <em>Ruling</em>: he
+ruled, with the number or date. <em>Instruction</em>: he said it as a
+standing instruction. <em>Approved document</em>: it is in a document he
+approved. <em>Settings</em>: his standing settings or CLAUDE.md.
+<em>Inference</em>: a session concluded it. <em>Note</em>: it came from
+an audit, a reviewer or a research note.</p>
+<p><strong>Length.</strong> The kickoff asked for one page. There are 58
+rows, and they do not fit on one page with their origins. Part 1 is the
+page that matters.</p>
+<p><strong>Mark each row:</strong> ☐ confirm ☐ strike ☐ change.</p>
+<h2 id="part-1-rules-to-look-at-first">Part 1. Rules to look at
+first</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>The rule as sessions have applied it</th>
+<th>Origin</th>
+<th>Reach, and what is uncertain</th>
+<th>Session's suggestion</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>"The framework has no formula of its own."</td>
+<td>Inference. The words first appear in the handoff v1.0.6 list of
+rulings, about one line (the unit itself: filled by the rent where
+measured, open otherwise). I found no numbered ruling that carries
+them.</td>
+<td>Applied in sorting list pass 1 as a general ban. He said on
+2026-12-03 it was ruled for one line.</td>
+<td>Confirm the narrow reach: one line. A formula is cut when it is
+wrong, unsourced or does no work.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>"An unsourced number is not offered as an option outside a labelled
+thought experiment."</td>
+<td>Note turned into a rule by a session. It was his reaction to the
+formula audit on 2026-11-28; he corrected the record the same day: a
+reaction is not a ruling.</td>
+<td>The same effect now rests on firmer ground: the kickoff he approved
+(ruling 62) and his clarification of 2026-12-03. But the appendix still
+prints figures it labels as its own estimates, and what becomes of each
+is not ruled.</td>
+<td>Strike this row as a rule; rows 21 and 22 govern. Decide the
+labelled estimates case by case at step 5.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>The formula audit of 2026-11-28 decides what stays.</td>
+<td>Note. The audit recommends repairs; it never asked whether a piece
+is needed, and it predates the slim core.</td>
+<td>Sessions leaned on it without saying so. He asked on 2026-12-03 for
+each recommendation to state what the audit said (ruling 60).</td>
+<td>Confirm the corrected rule: say what the audit recommended, and that
+it predates the core.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>The appendix's working parts are given: three ways of counting, the
+Four Gates, the Hotelling Identity, the ten kinds of commons, distance
+as the shield.</td>
+<td>Inherited from the appendix v2.0.1. None is in the core as
+ruled.</td>
+<td>Hard calls 3, 4, 5 and 7 are paused (ruling 60). "Three ways of
+counting" has never been examined as an idea. He has said that "cost
+severance scales with distance" cannot stand.</td>
+<td>Treat each as unruled until its hard call. Sessions must not cite
+them as settled.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>The Abundance Interference Taxonomy is the framework's epistemic
+core; layers are scaffolding. The two-path rigor test, the merger gate
+and the primitiveness gate apply before any architectural claim or new
+layer is ratified.</td>
+<td>Settings (his standing preferences). They predate the slim
+core.</td>
+<td>The appendix uses "AIT" only as the old name of the inversion test,
+and the core has no layers. Flagged to him in handoff v1.0.18; not
+answered.</td>
+<td>His call. If the core replaces them, the settings need updating; if
+they stand, say where they apply.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>"Residual commons value" is a term the book wants readers to
+adopt.</td>
+<td>Settings (the guiding-constraints file, which still reads
+"Proposed").</td>
+<td>Ruling 47 names four terms for a reader to carry away, and this is
+not one. The name is under hard call 8, paused.</td>
+<td>Hold until hard call 8. Then update the guiding-constraints
+file.</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Find every source before any decision to cut.</td>
+<td>Instruction, 2026-11-26, as STATE.md records it. I did not find his
+words.</td>
+<td>Given for the claims checks. Rulings 57 to 59 cut formulas on other
+grounds without it. Whether it binds the cases-first build is
+unclear.</td>
+<td>Ask him: does it cover claims only, or cuts of any kind?</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Rulings from the claims checks are applied only after all three
+checks (Chapter 1, Chapter 5, the appendix) are ruled, each with a
+ledger row and a gate pattern.</td>
+<td>Origin not traced. It is stated in the handoff of 2026-11-25.</td>
+<td>It is why the rulings of 2026-11-27 and 11-28 are still unapplied.
+The appendix is now being rebuilt, which may change when applying makes
+sense.</td>
+<td>Ask him to confirm, or to say when they are applied.</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Sources for chapters 2 to 4 and 6 to 10 are gathered before those
+chapters are drafted.</td>
+<td>Instruction, 2026-11-26, as STATE.md records it.</td>
+<td>The handoff of the day before said the opposite ("do not source
+their books until their drafts are chosen and checked"). The later one
+has been followed.</td>
+<td>Confirm the later one.</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Concept 6 is not presented as the headline; the headline is the
+ledger reading.</td>
+<td>The second half is ruling 12. The first half is a caution he
+accepted in discussion (handoff v1.0.17), not a ruling.</td>
+<td>Reach: how the appendix and the summary are framed.</td>
+<td>Confirm, or leave as a caution.</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>A reserve is not held by the taker; a unit left in place is not a
+reserve; a reserve may be in money or in kind.</td>
+<td>Points collected "for the economic translation" under rulings 20,
+23, 24 and 26. He agreed they belong there; no wording is ruled.</td>
+<td>Sessions have used them as settled conventions.</td>
+<td>Confirm as points to cover. They become conventions when the "how
+the ledger is computed" section is drafted.</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>The seventeen computing conventions outline that section.</td>
+<td>Note (the mathematician's check, report section 18).</td>
+<td>Only about seven are written down in the report; the full list was
+in a sub-agent's output and is not on file.</td>
+<td>Rebuild the list from the ledgers at steps 2 and 5, and bring each
+to him. Do not treat the seventeen as existing.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="part-2-the-core-and-what-is-fixed">Part 2. The core and what is
+fixed</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Rule</th>
+<th>Origin</th>
+<th>Reach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>13</td>
+<td>The reference text of the core is the assembled copy of 2026-12-02.
+Where an earlier handoff or section differs, that copy governs.</td>
+<td>Ruling 55</td>
+<td>Everything</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>The core is not reopened unless he reopens it.</td>
+<td>Approved document (kickoff); every handoff since v1.0.17</td>
+<td>Everything</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>Rulings 57 to 59 stand: Theorem 10.3 cut; the integral's foreclosure
+half cut and the carry-to-the-reading-date convention kept; the two-part
+shape kept, the old formula retired.</td>
+<td>Rulings 57, 58, 59</td>
+<td>The appendix</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>Hard calls 3 to 8 and the independence note are paused until the
+cases and the study are in hand.</td>
+<td>Ruling 60</td>
+<td>The appendix</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>Say "concept 4," not "sentence 4."</td>
+<td>Ruling 49</td>
+<td>Reader-facing text and asks to him</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>A gap found in one of the seven concepts is brought to him as a
+question about the core. Do not patch the core silently and do not bend
+a case to fit.</td>
+<td>Ruling 60; kickoff</td>
+<td>The build</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>A case that does not fit is a finding and is never hidden. The
+method changes, the limit is stated, or the case is recorded as beyond
+reach.</td>
+<td>Ruling 60</td>
+<td>The build</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>Held open for the conversation with Darity: whether the taker
+includes those who benefit; "person" in the three agreement places; a
+government's agreement (ruling 36). Whatever Darity says, these come
+back to the author.</td>
+<td>Rulings 35, 36, 55</td>
+<td>The core</td>
+</tr>
+</tbody>
+</table>
+<h2 id="part-3-evidence-figures-and-formulas">Part 3. Evidence, figures
+and formulas</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Rule</th>
+<th>Origin</th>
+<th>Reach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>21</td>
+<td>Formulas are built and tested. Evidence is found, read at the source
+and cited. Nothing factual is created. Where no source is found, the
+claim is not made or the line is left open.</td>
+<td>Instruction and his clarification, 2026-12-03</td>
+<td>Everything</td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>Figures come only from the canonical figure ledger or a source read
+and filed. No new figures in the sketch ledgers.</td>
+<td>Approved document (kickoff)</td>
+<td>The build</td>
+</tr>
+<tr class="odd">
+<td>23</td>
+<td>Sessions raise each place where the framework or the book needs a
+formula or evidence.</td>
+<td>Instruction, 2026-12-03</td>
+<td>Everything</td>
+</tr>
+<tr class="even">
+<td>24</td>
+<td>Each surviving formula is tested at its low edge, middle and high
+edge, with a real case or a labelled thought experiment.</td>
+<td>He accepted it "as a working approach," 2026-11-28; in the plan he
+approved (ruling 56)</td>
+<td>Formulas</td>
+</tr>
+<tr class="odd">
+<td>25</td>
+<td>Every number is one of five kinds (measured fact; borrowed estimate;
+judgment parameter; the framework's own formula; illustration), each
+with its own standard. A headline rests only on the first two.</td>
+<td>The same: a working approach he accepted, then ruling 56</td>
+<td>Numbers</td>
+</tr>
+<tr class="even">
+<td>26</td>
+<td>The rulings of 2026-11-27 and 11-28 are recorded and unapplied. Use
+the ruled figure and say so.</td>
+<td>Approved document (kickoff)</td>
+<td>Any text that carries those figures</td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>Every ratified figure change gets a ledger row and a gate pattern in
+the same commit.</td>
+<td>Settings</td>
+<td>When a figure is applied</td>
+</tr>
+<tr class="even">
+<td>28</td>
+<td>A source is read by the main session, with an extract filed in
+<code>research/citations/</code>. A source known from an abstract or
+from memory is marked so and is not leaned on.</td>
+<td>Instruction of 2026-11-29 (ruling 4 of that day); kickoff</td>
+<td>Sources</td>
+</tr>
+<tr class="odd">
+<td>29</td>
+<td>"Not found in one session's search" is not "does not exist."</td>
+<td>Inference (handoff v1.0.6)</td>
+<td>Claims of novelty</td>
+</tr>
+<tr class="even">
+<td>30</td>
+<td>Where the framework needs a real case and has none, a labelled
+thought experiment tests the edge.</td>
+<td>Approved document (kickoff)</td>
+<td>The build</td>
+</tr>
+<tr class="odd">
+<td>31</td>
+<td>Never invent facts, scenes, quotations or his memories. First-person
+material comes only from him.</td>
+<td>Settings; CLAUDE.md</td>
+<td>Publisher-facing prose</td>
+</tr>
+<tr class="even">
+<td>32</td>
+<td>Living people are named only under the consent policy. On-record
+public statements may be attributed, with a courtesy notice.</td>
+<td>CLAUDE.md (policy of 2026-05-09 and 05-12)</td>
+<td>Publisher-facing prose</td>
+</tr>
+</tbody>
+</table>
+<h2 id="part-4-how-to-work-with-him">Part 4. How to work with him</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Rule</th>
+<th>Origin</th>
+<th>Reach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>33</td>
+<td>Record a ruling only when he gives one. A remark, a reaction or a
+thought marked "discussion" is not a ruling.</td>
+<td>His correction, 2026-11-28; repeated in every handoff since</td>
+<td>Everything</td>
+</tr>
+<tr class="even">
+<td>34</td>
+<td>Do not turn a phrase from one ruling into a general rule.</td>
+<td>His correction, 2026-12-03</td>
+<td>Everything</td>
+</tr>
+<tr class="odd">
+<td>35</td>
+<td>One item at a time. Keep each ask short.</td>
+<td>Settings; handoffs</td>
+<td>Asks to him</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>He asks what a thing is before he rules. Say in plain words what
+each row or passage is, give the full sentence, and read the passage
+itself before recommending.</td>
+<td>Instruction, 2026-11-28; handoff v1.0.19</td>
+<td>Asks to him</td>
+</tr>
+<tr class="odd">
+<td>37</td>
+<td>Answer first: is it needed, and what value does it add?</td>
+<td>His practice, recorded in handoff v1.0.8</td>
+<td>Asks to him</td>
+</tr>
+<tr class="even">
+<td>38</td>
+<td>When his reply could mean two things, ask which before
+recording.</td>
+<td>Handoff v1.0.8</td>
+<td>Recording</td>
+</tr>
+<tr class="odd">
+<td>39</td>
+<td>Say plainly whether text is offered as wording or only as a point to
+cover. Never put working notes in text offered as reader-facing.</td>
+<td>Handoff v1.0.8</td>
+<td>Wording</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>Do not build wording on his discussion phrasing. Choose wording on
+its merits.</td>
+<td>Handoff v1.0.7</td>
+<td>Wording</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>The test for a word is whether it adds value. Helpful repetition
+stays. A sentence that works is left alone, and the session says
+so.</td>
+<td>Ruling 21</td>
+<td>Wording</td>
+</tr>
+<tr class="even">
+<td>42</td>
+<td>A line should make sense read alone.</td>
+<td>Handoff v1.0.8</td>
+<td>Wording</td>
+</tr>
+<tr class="odd">
+<td>43</td>
+<td>When a reviewer objects, first ask whether clearer wording answers
+it. Change a claim only for a real gap, and say which it is.</td>
+<td>His correction, 2026-11-30 (handoff v1.0.6)</td>
+<td>Review findings</td>
+</tr>
+<tr class="even">
+<td>44</td>
+<td>When he says a framing is wrong, check it against the text before
+defending it.</td>
+<td>Handoff v1.0.19</td>
+<td>Discussion</td>
+</tr>
+<tr class="odd">
+<td>45</td>
+<td>Give no weight to his past decisions when he asks for the merits.
+Test the session's own lean as hard.</td>
+<td>Handoff v1.0.8</td>
+<td>Recommendations</td>
+</tr>
+<tr class="even">
+<td>46</td>
+<td>He may withdraw an overstatement in his next message. Record nothing
+from a message he corrects.</td>
+<td>Handoff v1.0.19</td>
+<td>Recording</td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>At every stop, check his earlier rulings and ratified figures on the
+same passage against the sources read since, and show him before he
+rules.</td>
+<td>Instruction, 2026-11-27</td>
+<td>Rulings on text</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>Each point he must check at his redline is listed in a "flags for
+the author's redline" table and carried into the redline draft with
+alternative wording.</td>
+<td>Instruction, 2026-11-27</td>
+<td>Rulings files</td>
+</tr>
+<tr class="odd">
+<td>49</td>
+<td>He rules by exception on long tables: the session proposes; he marks
+only what he disagrees with; hard calls come one at a time.</td>
+<td>Ruling 56</td>
+<td>The sorting list</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>When a site refuses the session, he saves the page as a PDF. Ask him
+to expand collapsed sections first.</td>
+<td>Handoff v1.0.7</td>
+<td>Sources</td>
+</tr>
+</tbody>
+</table>
+<h2 id="part-5-sessions-files-and-sending">Part 5. Sessions, files and
+sending</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Rule</th>
+<th>Origin</th>
+<th>Reach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>51</td>
+<td>One session at a time. No parallel or delegated sessions.</td>
+<td>Settings; CLAUDE.md (2026-10-25)</td>
+<td>Everything</td>
+</tr>
+<tr class="even">
+<td>52</td>
+<td>Inside the one session, read-only sub-agents may locate and quote
+cases, one chapter or appendix section each. They write nothing, judge
+nothing and produce no figure; the main session checks every row.</td>
+<td>Ruling 61</td>
+<td>The cases-first build only</td>
+</tr>
+<tr class="odd">
+<td>53</td>
+<td>Report only: nothing is applied to the appendix, the engines, the
+figure ledger or any chapter until he says so.</td>
+<td>Approved document (kickoff); every handoff since 2026-11-29</td>
+<td>The build</td>
+</tr>
+<tr class="even">
+<td>54</td>
+<td>Nothing is sent to anyone by any session. To Darity: one message,
+not two; his published writing is citable; anything from the May call
+needs his review. The package of 2026-11-15 stands unchanged.</td>
+<td>Settings; his instructions of 2026-11-30</td>
+<td>Outreach</td>
+</tr>
+<tr class="odd">
+<td>55</td>
+<td>A session that resumes fetches main and reads the newest handoff
+before answering.</td>
+<td>Handoff v1.0.19, after a session answered from a stale copy</td>
+<td>Every session</td>
+</tr>
+<tr class="even">
+<td>56</td>
+<td>Each session ends with a handoff, the STATE.md line and three
+closing lines. Check STATE.md before stating any status.</td>
+<td>Settings; CLAUDE.md</td>
+<td>Every session</td>
+</tr>
+<tr class="odd">
+<td>57</td>
+<td>Internal files merge to main at session close. Reader-facing prose
+merges when he ratifies it. Submission is always his act.</td>
+<td>CLAUDE.md</td>
+<td>The repository</td>
+</tr>
+<tr class="even">
+<td>58</td>
+<td>Never write to Google Drive; never touch the Noema or Berggruen
+folders; math files stay .html.</td>
+<td>Settings. One handoff (2026-11-25) mentions a Drive exception whose
+wording was never added to his settings.</td>
+<td>Files</td>
+</tr>
+</tbody>
+</table>
+<h2 id="superseded-listed-so-no-session-revives-them">Superseded, listed
+so no session revives them</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Rule</th>
+<th>Replaced by</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>"The integral stays as a definition only" (ruling 12, last
+clause)</td>
+<td>Ruling 58</td>
+</tr>
+<tr class="even">
+<td>"The reading date sorts by the taking" (ruling 9)</td>
+<td>Ruling 23: each cost is sorted by the date of the act that causes
+it</td>
+</tr>
+<tr class="odd">
+<td>The taker as "the party whose act takes from a commons"</td>
+<td>Ruling 25: a role, by the act that causes a cost</td>
+</tr>
+<tr class="even">
+<td>The integral as the headline (decision of 2026-11-11)</td>
+<td>Ruling 12: the ledger reading</td>
+</tr>
+<tr class="odd">
+<td>total CS = (CSD − B₁) + (RCV − B₂)</td>
+<td>Retired by ruling 59; a line-by-line replacement is to be built</td>
+</tr>
+<tr class="even">
+<td>"Sentences" as the name for the seven</td>
+<td>Ruling 49: "concepts"</td>
+</tr>
+<tr class="odd">
+<td>The five-pass rigor pipeline, acceptance panels, convergence
+runs</td>
+<td>The lean pipeline, ratified 2026-10-25</td>
+</tr>
+<tr class="even">
+<td>The sorting list as the method for the appendix</td>
+<td>Ruling 60: cases first; the sorting list is the final check</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-i-could-not-settle">What I could not settle</h2>
+<ul>
+<li>Ruling 56 refers to "the handoffs v1.0.6 to v1.0.16." The folder
+holds v1.0.6, v1.0.7, v1.0.8, v1.0.17, v1.0.18 and v1.0.19. I found no
+v1.0.9 to v1.0.16. Either the numbering jumped or eight handoffs are
+missing.</li>
+<li>Rows 7, 8 and 9 rest on what STATE.md and one handoff say he said. I
+did not find his own words.</li>
+<li>Rows 36 to 46 are sessions' accounts of how he works. He has not
+been asked to confirm them as rules.</li>
+</ul>
+</body>
+</html>

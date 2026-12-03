@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Case inventory for the cases-first appendix build</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  @page{size:Letter landscape}
+  body{font-family:Georgia,serif;font-size:10pt;line-height:1.38;color:#111;margin:0;max-width:none}
+  h1{font-size:17pt;margin:0 0 4pt}
+  h2{font-size:12.5pt;border-bottom:1px solid #777;margin:16pt 0 5pt;padding-bottom:2pt;break-after:avoid}
+  p{margin:4pt 0}
+  table{border-collapse:collapse;width:100%;font-size:8.3pt;margin:4pt 0}
+  td,th{border:1px solid #999;padding:3pt 4pt;vertical-align:top;text-align:left}
+  th{background:#eee}
+  tr{break-inside:avoid}
+  code{font-size:8pt;word-break:break-all}
+  ul,ol{margin:4pt 0;padding-left:16pt}
+  li{margin:2pt 0}
+  </style>
+</head>
+<body>
+<h1 id="case-inventory-for-the-cases-first-appendix-build">Case
+inventory for the cases-first appendix build</h1>
+<p><strong>Status:</strong> PROPOSED 2026-12-03. Internal. A report:
+nothing here is applied to the Technical Appendix, the engines, the
+figure ledger or any chapter. No ledger is built and no case is judged
+to fit or fail; that is step 3.</p>
+<p><strong>Plan:</strong>
+<code>tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md</code>,
+step 1. <strong>This file holds part (a):</strong> the Technical
+Appendix v2.0.1 and the cases named in the rulings report and the
+handoffs. <strong>Part (b)</strong> (chapters 1 to 5) and <strong>part
+(c)</strong> (chapters 6 to 10) add rows to this same file in the next
+two sessions.</p>
+<p><strong>How part (a) was read.</strong> The main session read the
+appendix itself: §6.7, §11 and §12 in full; §1 (Definitions 1.7 to
+1.12), §5, §6.2, §6.4 to §6.6, §7.6, §9.5, §9.6, Observations 10.1b,
+10.2 and 10.5 in full; §11.9 and §11.10 by their opening and summary
+passages; the remaining sections by a search for case names, with each
+hit read in place. No sub-agent was used. Line numbers are lines of
+<code>manuscript/technical-appendix/TechnicalAppendix_v2.0.1.html</code>.</p>
+<p><strong>Figures.</strong> This file states no figure of its own.
+Where a row mentions a number it is to identify what the appendix
+prints, and the note says where a ruling of 2026-11-27 or 11-28
+(recorded, not applied) has replaced it.</p>
+<h2 id="how-to-read-a-row">How to read a row</h2>
+<ul>
+<li><strong>Kind.</strong> <em>Real</em>: a documented case. <em>Thought
+experiment</em>: labelled as one in the appendix or the rulings.
+<em>Illustration</em>: a small or generic example the appendix uses
+without a source. <em>Type</em>: a kind of case named in the record with
+no sourced instance on file yet.</li>
+<li><strong>Tags</strong> say what makes the case hard for the ledger.
+They are not verdicts.</li>
+<li><strong>Notes</strong> carry what a later step must know: unapplied
+rulings, what is and is not sourced, consent.</li>
+</ul>
+<h2 id="the-tags">The tags</h2>
+<p>The first sixteen are the kickoff's starting list. The rest were
+added in this session because a part (a) case needed them. <strong>The
+added tags are the session's proposals, for the author to confirm,
+rename or strike.</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Tag</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>old cost</td>
+<td>A cost from long ago that must be carried forward to the reading
+date</td>
+</tr>
+<tr class="even">
+<td>no price or owner</td>
+<td>The thing taken, or the thing harmed, has no price or no owner</td>
+</tr>
+<tr class="odd">
+<td>open access</td>
+<td>The stock is open to all</td>
+</tr>
+<tr class="even">
+<td>labor or lives as unit</td>
+<td>The unit is an hour, a year of a life, or a life</td>
+</tr>
+<tr class="odd">
+<td>no unit</td>
+<td>There is no unit; the whole is taken</td>
+</tr>
+<tr class="even">
+<td>look ahead</td>
+<td>Some act is still to come at the reading date</td>
+</tr>
+<tr class="odd">
+<td>lives at stake</td>
+<td>Deaths or shortened lives are among the costs</td>
+</tr>
+<tr class="even">
+<td>taker gone</td>
+<td>A taker no longer exists</td>
+</tr>
+<tr class="odd">
+<td>several takers</td>
+<td>More than one party's act causes cost along the unit's life</td>
+</tr>
+<tr class="even">
+<td>successor, trust or insurer</td>
+<td>A party legally required to pay a taker's debts is in the case</td>
+</tr>
+<tr class="odd">
+<td>government agreed</td>
+<td>A government agreed on behalf of the people who bear the cost</td>
+</tr>
+<tr class="even">
+<td>bearer is taker</td>
+<td>The party that bears the cost is the party that takes</td>
+</tr>
+<tr class="odd">
+<td>unborn bearers</td>
+<td>Some bearers are not yet born</td>
+</tr>
+<tr class="even">
+<td>unpriceable and permanent</td>
+<td>A loss that can be neither priced nor undone</td>
+</tr>
+<tr class="odd">
+<td>still arriving</td>
+<td>A cost still arriving from an act already done</td>
+</tr>
+<tr class="even">
+<td>others paid</td>
+<td>Someone other than the taker paid</td>
+</tr>
+<tr class="odd">
+<td><em>taker paid most</em> (added)</td>
+<td>The taker paid most or all of what is documented; the ledger may
+read covered on some lines</td>
+</tr>
+<tr class="even">
+<td><em>shared cause</em> (added)</td>
+<td>The harm has more than one cause, and the share charged to the
+taking is an assumption</td>
+</tr>
+<tr class="odd">
+<td><em>place or period mismatch</em> (added)</td>
+<td>The cost and the payment are measured for different places or
+periods</td>
+</tr>
+<tr class="even">
+<td><em>beyond the law's reach</em> (added)</td>
+<td>Bearers sit outside the law that made, or could make, the taker
+pay</td>
+</tr>
+<tr class="odd">
+<td><em>renewable</em> (added)</td>
+<td>A stock that renews, or a case where the means of renewal was itself
+taken</td>
+</tr>
+<tr class="even">
+<td><em>overlapping lines</em> (added)</td>
+<td>The same household or place appears on several cost lines</td>
+</tr>
+<tr class="odd">
+<td><em>continuing act</em> (added)</td>
+<td>The act is still going on (holding, storing, processing), so it
+splits at the reading date</td>
+</tr>
+<tr class="even">
+<td><em>unseen cost</em> (added)</td>
+<td>The bearer could not see the cost when agreeing (concealed,
+unknowable until lived, or never prompted)</td>
+</tr>
+<tr class="odd">
+<td><em>risk, not certainty</em> (added)</td>
+<td>The cost is a chance of harm, or depends on something not yet
+known</td>
+</tr>
+<tr class="even">
+<td><em>closing window</em> (added)</td>
+<td>Not taking is the choice that cannot be undone</td>
+</tr>
+<tr class="odd">
+<td><em>commons or unit unclear</em> (added)</td>
+<td>What stock is drawn down, or what the unit is, is itself in
+question</td>
+</tr>
+<tr class="even">
+<td><em>forced bearer</em> (added)</td>
+<td>The bearer saw the cost and could not refuse it</td>
+</tr>
+<tr class="odd">
+<td><em>need against permanent loss</em> (added)</td>
+<td>A real need is set against a loss that cannot be undone</td>
+</tr>
+<tr class="even">
+<td><em>few lines fillable</em> (added)</td>
+<td>Almost no line has a sourced figure</td>
+</tr>
+<tr class="odd">
+<td><em>no bearer</em> (added)</td>
+<td>No one bears a cost; the ledger should read nothing owed</td>
+</tr>
+<tr class="even">
+<td><em>harm to no person</em> (added)</td>
+<td>The harm falls on a place or on other life, with no person to count
+it through</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a-the-appendixs-own-cases-11">A. The appendix's own cases
+(§11)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Case</th>
+<th>Where (appendix v2.0.1)</th>
+<th>Kind</th>
+<th>What the appendix does with it</th>
+<th>Tags</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A1</td>
+<td><strong>McDowell County coal</strong></td>
+<td>§11.1 (3760–3798); §11.6 (4157–4509); §7.6 (2861–2909); §6.2
+inversions 2, 3, 5, 6 (1564–1591); §6.7 walkthrough 1 (1951–1999); §9.5
+(3110–3114); §4.4 (1265); §11.7 (4555–4567); §16.3 (6882–6885); §14.7
+(6121)</td>
+<td>Real</td>
+<td>The one case where the integral is computed. Sets a per-ton cost
+against what was paid by all payers and by the companies. Its
+realized-bond table (4390–4397) lists four payments by payer.</td>
+<td>old cost; lives at stake; several takers; taker gone; successor,
+trust or insurer; others paid; unborn bearers; still arriving;
+unpriceable and permanent; shared cause; place or period mismatch;
+overlapping lines</td>
+<td><strong>Unapplied rulings (2026-11-27):</strong> tonnage (stop 11a),
+coal price (11b), the life-expectancy gap (stop 4), who paid, in three
+payers (stop 12), the drug-death rate (16.2). The case's years are given
+two ways (§11.1: 1940–2020; §11.6: 1900–2020); stop 11a says state them
+once. Four lines are labelled "a framework estimate" in the appendix
+(3774, 4348, 4365, 4396). The appendix charges all carbon to the ton at
+the mine mouth (3789); ruling 10 charges it to whoever burned the
+coal.</td>
+</tr>
+<tr class="even">
+<td>A2</td>
+<td><strong>Deepwater Horizon (Macondo well, 2010)</strong></td>
+<td>§11.2 (3801–3830); §9.5 (3124–3128); §9.6 (3153); Observation 10.1b
+(3283); §4.3 (1235); §14.8 (6138)</td>
+<td>Real</td>
+<td>The case where the operator paid most of the documented cost. Read
+on documented cost and what was paid; no integral. Sets Mexico's
+settlement beside the United States total.</td>
+<td>taker paid most; beyond the law's reach; still arriving; risk, not
+certainty</td>
+<td><strong>Unapplied rulings:</strong> the Mexico sentence and the
+barrel counts (Chapter 5 rulings, stops 1 and 16.1; "TA §11.2 takes the
+same change"). The appendix says of its own continuing-damage figure
+that "no primary source for it is cited" (3818), and that the well's
+revenue is "a framework derivation, not a sourced figure" (3807). The
+appendix names one taker. The amount paid includes penalties and a
+criminal fine (3813–3814), which concept 4 would show on their own
+line.</td>
+</tr>
+<tr class="odd">
+<td>A3</td>
+<td><strong>Libby, Montana (vermiculite mine)</strong></td>
+<td>§11.3 (3833–3853); §9.5 (3131–3135); §9.6; §5.3 (1380); Definition
+1.10, "three kinds of not knowing" (781) and scope boundary (793); §4.3
+(1236)</td>
+<td>Real</td>
+<td>Read on cleanup cost, deaths valued at a statistical life, and one
+payment by the company that reimbursed the government. Trust payments to
+the injured are left Open (3847). The appendix's example of
+concealment.</td>
+<td>lives at stake; successor, trust or insurer; several takers; others
+paid; unseen cost; still arriving; shared cause; old cost</td>
+<td><strong>Unapplied ruling (stop 7):</strong> the revenue line becomes
+the indictment's alleged profit with its limits; "not all of which can
+be attributed to the mine" is added to the deaths; Zonolite ran the mine
+1939–1963 and Grace 1963–1990. Whether a statistical life is a priced
+line or an open one is an unsettled convention (report, section 18). The
+kickoff's suggestion for the pilot.</td>
+</tr>
+<tr class="even">
+<td>A4</td>
+<td><strong>Baotou, Inner Mongolia (rare earth processing)</strong></td>
+<td>§11.4 (3856–3888); §9.5 (3138–3142); §16.3 (6882)</td>
+<td>Real</td>
+<td>Read on a remediation floor for the tailings lake alone. The
+appendix says the main local costs "have no credible external dollar
+estimates" (3885) and identifies about nothing paid.</td>
+<td>continuing act; look ahead; lives at stake; several takers; beyond
+the law's reach; few lines fillable</td>
+<td>The passage cites USGS for production and reserves; the local costs,
+the remediation range and the revenue figures carry no source in the
+passage. Not covered by a ruling of 2026-11-27 or 11-28 that I found.
+The appendix names consumers as those who "capture value" (3888); under
+the core, those who gain are not takers unless their own act causes a
+cost (held open for Darity).</td>
+</tr>
+<tr class="odd">
+<td>A5</td>
+<td><strong>Norway petroleum</strong></td>
+<td>§11.5 (3891–4153); §4.4 (1242–1262); §3.4 (1063, 1073); §5.3
+(1384–1386); §6.7 walkthrough 3 (2053–2102); §9.5 (3117–3121); §11.7
+(4537–4549); §12 scenario 5 (5808); §16.3 (6882)</td>
+<td>Real</td>
+<td>Read on a carbon floor against the fund. The appendix's finding: the
+rent is bonded and the carbon is not (4146, 4153). It counts the
+domestic cost as accepted "by an informed choice" made "through their
+own institutions" (4149).</td>
+<td>government agreed; bearer is taker; unborn bearers; still arriving;
+several takers; beyond the law's reach; look ahead; taker paid most</td>
+<td><strong>Unapplied rulings:</strong> Norway's share (16.2); the
+Hotelling row (stop 15). <strong>On the sorting list:</strong> how the
+fund is fed; Norway's own carbon tax as its own line; the carbon line
+re-read with carbon owed by the burner (ruling 10); the case re-read on
+ruling 36 (a government's agreement is shown as a fact and not counted
+as its people's agreement). The one case so far where a line may read
+covered (the rent line).</td>
+</tr>
+<tr class="even">
+<td>A6</td>
+<td><strong>Chesapeake oyster reef (James River)</strong></td>
+<td>§11.12 (5514–5728); §3.6 table (1173–1182); §4.3 (1238); §6.6
+(1892); Observation 10.1b (3277); §14.5 (6094)</td>
+<td>Real</td>
+<td>The appendix's one backward case. A cure-cost floor (reef area lost
+× restoration cost per acre) set against public restoration spending;
+the foregone fishery is left Open by choice (5653).</td>
+<td>old cost; taker gone; several takers; others paid; renewable; shared
+cause; place or period mismatch; no price or owner; commons or unit
+unclear</td>
+<td>The appendix states two limits itself: the whole 1910–1981 loss is
+assigned to harvest although disease and sediment also did damage ("a
+stated assumption, not a finding," 5626); and the damage is one river
+while the spending is bay-wide (5629). The unit is an acre of reef, not
+the thing taken. The takers are not named ("the extractive industry").
+Whether the grounds were open to all is not said in the appendix; check
+in Chapter 3, part (b).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="b-the-seven-walkthroughs-67">B. The seven walkthroughs
+(§6.7)</h2>
+<p>The walkthroughs test whether a cost is admitted by the Four Gates (a
+paused hard call). None of them sets a cost against what was paid,
+except as noted.</p>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Case</th>
+<th>Where</th>
+<th>Kind</th>
+<th>What the appendix does with it</th>
+<th>Tags</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>W1</td>
+<td><strong>McDowell: the Black Lung health cost</strong></td>
+<td>1951–1999</td>
+<td>Real</td>
+<td>One cost line of A1 put through the gates. Bearers named: miners,
+families, Medicare and Medicaid, the county's services (1957).</td>
+<td>(as A1) lives at stake; others paid; overlapping lines</td>
+<td>Belongs with A1.</td>
+</tr>
+<tr class="even">
+<td>W2</td>
+<td><strong>The commute trade</strong></td>
+<td>2003–2049; Definition 1.7 (639); Definition 1.10 (781); §6.6
+(1872)</td>
+<td>Illustration</td>
+<td>"The framework's smallest case: one person, no bad actor" (2049).
+The hours given up are counted as severed because the lease was signed
+without seeing their cost.</td>
+<td>bearer is taker; labor or lives as unit; unseen cost; no price or
+owner; commons or unit unclear</td>
+<td>From Chapter 1; its kind is to be settled in part (b). Concept 2
+counts a cost only if the taking leaves less "for someone else"; here
+the bearer is the taker's later self.</td>
+</tr>
+<tr class="odd">
+<td>W3</td>
+<td><strong>Norwegian oil: climate damage to later
+generations</strong></td>
+<td>2053–2102</td>
+<td>Real</td>
+<td>One cost line of A5 put through the gates.</td>
+<td>(as A5) unborn bearers; still arriving</td>
+<td>Belongs with A5.</td>
+</tr>
+<tr class="even">
+<td>W4</td>
+<td><strong>The 2008 financial crisis</strong></td>
+<td>2106–2186; §6.7 findings (2444, 2543)</td>
+<td>Real</td>
+<td>Seven cost streams listed; used to show the double-counting gate. No
+figure and no payment side.</td>
+<td>no unit; several takers; overlapping lines; commons or unit unclear;
+few lines fillable</td>
+<td><strong>Unapplied ruling (stop 13):</strong> "10M home foreclosures"
+becomes "about 4 million completed foreclosures." The author's remark on
+the rescue (2026-11-27) is recorded as a remark, not a ruling.</td>
+</tr>
+<tr class="odd">
+<td>W5</td>
+<td><strong>The asteroid miner (Mars habitat, Europa)</strong></td>
+<td>2190–2251</td>
+<td>Thought experiment</td>
+<td>Costs that Earth supplies free and a crew in space must replace;
+used as a "universality test."</td>
+<td>look ahead; labor or lives as unit; lives at stake; commons or unit
+unclear</td>
+<td>From Chapter 7. One of three asteroid cases in the appendix (with S2
+and S8). Ruling 58's discussion: the asteroid miners fall under concept
+6 as well as concepts 2 and 3.</td>
+</tr>
+<tr class="even">
+<td>W6</td>
+<td><strong>End-of-life care: the Butler pacemaker</strong></td>
+<td>2255–2323</td>
+<td>Real</td>
+<td>Six cost streams from Katy Butler's published account; passed
+through the gates. No payment side beyond what Medicare paid the
+surgeon.</td>
+<td>lives at stake; labor or lives as unit; no unit; several takers;
+others paid; unseen cost; unpriceable and permanent; commons or unit
+unclear; few lines fillable</td>
+<td>Source on file:
+<code>research/citations/butler-2010-nyt_verification-and-quotes_2026-11-10.md</code>.
+A published first-person account by a living author; attribution to the
+published work is permitted.</td>
+</tr>
+<tr class="odd">
+<td>W7</td>
+<td><strong>Opioids in Appalachia (Purdue, the Sacklers, the
+distributors)</strong></td>
+<td>2327–2405; Definition 1.10 (793); §6.7 findings (2543)</td>
+<td>Real</td>
+<td>Seven cost streams; the family's withdrawals read as value captured
+and the distributors' settlement as "a partial bond paid after the fact"
+(2405).</td>
+<td>lives at stake; several takers; successor, trust or insurer; unseen
+cost; overlapping lines; unborn bearers; still arriving; others paid;
+commons or unit unclear</td>
+<td><strong>Unapplied ruling (16.2):</strong> the death rate is restated
+with its year and source; the Purdue and Sackler sentences are held
+until Keefe's book is read; the settlement figure is the distributors',
+not Purdue's.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="c-the-eight-scenarios-12">C. The eight scenarios (§12)</h2>
+<p>All eight are thought experiments. The appendix says so (5742).</p>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Case</th>
+<th>Where</th>
+<th>What the appendix does with it</th>
+<th>Tags</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S1</td>
+<td><strong>Mars colony water</strong></td>
+<td>5745–5757</td>
+<td>The community that draws the water bears the cost and chooses
+knowingly; cost severance "goes to zero."</td>
+<td>bearer is taker; look ahead; need against permanent loss</td>
+<td>A collective choice is counted as agreement. See S5.</td>
+</tr>
+<tr class="even">
+<td>S2</td>
+<td><strong>Asteroid iron</strong></td>
+<td>5760–5769; §11.8 (4694); Corollary 10.5.1 (3735); §3.5 table
+(1124)</td>
+<td>"Extract freely": no premium over the market price. Called "the
+model's key falsifiability feature."</td>
+<td>look ahead; no bearer</td>
+<td>The low edge: a case where the ledger should read nothing owed. §5.3
+(1380) uses "asteroid mining" as its example of a high forward
+obligation, which does not sit easily with this scenario.</td>
+</tr>
+<tr class="odd">
+<td>S3</td>
+<td><strong>Lunar helium-3</strong></td>
+<td>5772–5781</td>
+<td>Need uncertain; keeping it costs almost nothing; keep it.</td>
+<td>look ahead; risk, not certainty; unborn bearers</td>
+<td>Decided by the rule, not by a figure (concept 6).</td>
+</tr>
+<tr class="even">
+<td>S4</td>
+<td><strong>Comet flyby</strong></td>
+<td>5784–5793</td>
+<td>The window closes for good; take now. The rule "flips."</td>
+<td>look ahead; closing window</td>
+<td>Tests concept 6's rule in the other direction.</td>
+</tr>
+<tr class="odd">
+<td>S5</td>
+<td><strong>Mars colony mining its own rare earths</strong></td>
+<td>5796–5811; Definition 1.7 (639); §16.3 (6882)</td>
+<td>The colony takes and bears; its informed choice covers the cost. A
+variant: a hazard no one could see leaves the cost severed (5808).</td>
+<td>bearer is taker; look ahead; government agreed; unborn bearers;
+unseen cost</td>
+<td>The colony's choice stands in for each member's agreement. Concept 3
+asks for the agreement of the person who bears the cost; ruling 36 says
+a government's agreement is not counted as its people's. Later colonists
+were not at the table.</td>
+</tr>
+<tr class="even">
+<td>S6</td>
+<td><strong>Europa ice (a possible independent biosphere)</strong></td>
+<td>5814–5823; §15 (6181)</td>
+<td>"The model reaches its boundary": no price; the rule applies.</td>
+<td>look ahead; unpriceable and permanent; harm to no person</td>
+<td>Choice 2 counts a cost only if someone bears it. Here the harm is to
+other life.</td>
+</tr>
+<tr class="odd">
+<td>S7</td>
+<td><strong>Exoplanet rare earths</strong></td>
+<td>5826–5835</td>
+<td>Need against a biosphere. The appendix says the model "does not
+resolve" it and offers a way to structure the decision.</td>
+<td>look ahead; unpriceable and permanent; need against permanent loss;
+harm to no person</td>
+<td>The only scenario built on concept 6's last clause ("unless what is
+given up by keeping it is itself too large to bear").</td>
+</tr>
+<tr class="even">
+<td>S8</td>
+<td><strong>A two-party asteroid colony</strong></td>
+<td>5837–5872</td>
+<td>The appendix's one look ahead: four costs, each marked covered,
+uncovered or Open, and a reserve per ton held by a trustee. "Every
+number in it is invented for illustration" (5840).</td>
+<td>look ahead; labor or lives as unit; lives at stake; risk, not
+certainty; unseen cost; successor, trust or insurer</td>
+<td>The nearest thing in the appendix to a ledger as the core describes
+it. One cost is covered by agreement (a hazard premium the crew could
+see) and three are not. Compares itself with Costanza and Perrings
+(5869).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="d-other-cases-the-appendix-names">D. Other cases the appendix
+names</h2>
+<p>Named or used in passing. None is worked as a case.</p>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Case</th>
+<th>Where</th>
+<th>Kind</th>
+<th>How the appendix uses it</th>
+<th>Tags</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>N1</td>
+<td><strong>Platform attention (the TikTok example)</strong></td>
+<td>§6.4.1 (1798–1828); §15.1.8 (6487)</td>
+<td>Illustration</td>
+<td>The same claim fails at the level of one user and "may pass" for a
+population over time.</td>
+<td>renewable; no unit; commons or unit unclear; few lines fillable</td>
+<td>No source cited.</td>
+</tr>
+<tr class="even">
+<td>N2</td>
+<td><strong>The racial wealth gap</strong> (Darity and Mullen)</td>
+<td>§5.5 (1508–1510)</td>
+<td>Real; cited, not computed</td>
+<td>"The most developed backward computation of this kind." The appendix
+adopts their method and adds nothing.</td>
+<td>old cost; taker gone; several takers; forced bearer; government
+agreed; others paid</td>
+<td><strong>Unapplied rulings (stops 1, 2 and 3):</strong> how the
+appendix credits their work, and two sentences on carrying past harm
+forward. Darity's published writing is citable; anything from the May
+call needs his review.</td>
+</tr>
+<tr class="odd">
+<td>N3</td>
+<td><strong>The longevity gap</strong> (Himmelstein et al. 2022)</td>
+<td>§5.5 (1514–1516)</td>
+<td>Real; cited, not computed</td>
+<td>A legacy quantity, set beside McDowell's life-expectancy gap.</td>
+<td>old cost; lives at stake; labor or lives as unit</td>
+<td>McDowell's figure is under stop 4 (unapplied).</td>
+</tr>
+<tr class="even">
+<td>N4</td>
+<td><strong>Slavery and forced labor</strong> (the coercion line)</td>
+<td>Definition 1.10 (793); §5.5 (1520–1522)</td>
+<td>Real; named as a boundary</td>
+<td>The bearers knew the cost and were forced to bear it. The appendix
+prices only the legacy and leaves coercion itself Open.</td>
+<td>forced bearer; old cost; taker gone; several takers; government
+agreed; lives at stake; labor or lives as unit; unpriceable and
+permanent</td>
+<td>The carry-forward rule ("to build") matters most here. Ruling 25
+names the chain of takers (slaver, ship's captain, plantation owner). A
+candidate for the conversation with Darity; nothing is sent.</td>
+</tr>
+<tr class="odd">
+<td>N5</td>
+<td><strong>Indigenous land dispossession; loss of cultural knowledge;
+trauma carried across generations</strong></td>
+<td>§5.5 (1525); §11.7 (4654)</td>
+<td>Real; named</td>
+<td>"Structurally accessible"; not computed.</td>
+<td>old cost; no unit; unpriceable and permanent; forced bearer</td>
+<td>Named in one sentence.</td>
+</tr>
+<tr class="even">
+<td>N6</td>
+<td><strong>NFL concussions; cigarette-industry
+concealment</strong></td>
+<td>Definition 1.10 (793)</td>
+<td>Real; named</td>
+<td>Two of four examples of costs borne because the bearer did not
+know.</td>
+<td>unseen cost; lives at stake</td>
+<td>Named once each; no source in the passage.</td>
+</tr>
+<tr class="odd">
+<td>N7</td>
+<td><strong>Dangerous work and long absence</strong> (commercial
+fishing; military deployment and divorce; rotation workers)</td>
+<td>Definition 1.10 (781)</td>
+<td>Real; evidence</td>
+<td>Evidence for a cost that is "unknowable until lived." The appendix
+says the military evidence carries over to civilian work "only by
+analogy."</td>
+<td>unseen cost; labor or lives as unit</td>
+<td>Sources on file:
+<code>research/citations/long-absence-high-risk-work_literature_2026-11-10.md</code>.
+Bears on the author's oil-rig example (H5).</td>
+</tr>
+<tr class="even">
+<td>N8</td>
+<td><strong>A worker paid for a danger he could see and nothing for one
+he could not</strong></td>
+<td>Definition 1.7 (639, 645)</td>
+<td>Illustration</td>
+<td>Agreement covers the first cost and not the second.</td>
+<td>unseen cost; labor or lives as unit</td>
+<td>Generic. S8 is its worked form.</td>
+</tr>
+<tr class="odd">
+<td>N9</td>
+<td><strong>A fishery governed by its fishers; a pasture whose forest is
+cut by outsiders; an aquifer that is both irrigation commons and oil
+target</strong></td>
+<td>§6.6 (1892, 1898); §14.5 (6088–6100)</td>
+<td>Type</td>
+<td>Where the framework ends and Ostrom's ground begins; "a case can
+need both."</td>
+<td>open access; renewable; bearer is taker</td>
+<td>The domain line with Ostrom is a paused hard call (7). The Ostrom
+pair of cases is on the sources list, to be chosen from her book.</td>
+</tr>
+<tr class="even">
+<td>N10</td>
+<td><strong>Niger Delta oil</strong></td>
+<td>§16.3 (6882)</td>
+<td>Real; named</td>
+<td>One of three examples of extraction far from consumption.</td>
+<td>beyond the law's reach</td>
+<td>Named once; no source.</td>
+</tr>
+<tr class="odd">
+<td>N11</td>
+<td><strong>Isle de Jean Charles resettlement</strong></td>
+<td>§11.6 (4365)</td>
+<td>Real; a benchmark</td>
+<td>The cost of moving one community, used to size an estimate for
+McDowell.</td>
+<td>(a benchmark, not a case)</td>
+<td>Would matter only if a relocation line is filled.</td>
+</tr>
+<tr class="even">
+<td>N12</td>
+<td><strong>A firm that sheds its liabilities in bankruptcy; a regulator
+without staff</strong></td>
+<td>§6.2 inversion 4 (1579); Definition 1.10 (745); §11.6
+(4264–4271)</td>
+<td>Type; one sourced instance at McDowell</td>
+<td>Why what is owed goes unpaid.</td>
+<td>taker gone; successor, trust or insurer; others paid</td>
+<td>The sourced instance is under stop 12 (unapplied).</td>
+</tr>
+<tr class="odd">
+<td>N13</td>
+<td><strong>Earth's air against Mars's air; rare earths from an asteroid
+or a meteorite</strong></td>
+<td>§11.8 (4698); §6.2 inversion 1 (1561)</td>
+<td>Thought experiment</td>
+<td>The same thing priced differently by where it is scarce.</td>
+<td>look ahead; no price or owner</td>
+<td>Belongs with section C.</td>
+</tr>
+<tr class="even">
+<td>N14</td>
+<td><strong>Resource classes</strong> (coal and sand to helium-3,
+phosphorus, fossil aquifers); <strong>extinction; mountaintop removal; a
+rechargeable aquifer</strong></td>
+<td>§13.1 (5919–5987); §3.5 table (1122–1124)</td>
+<td>Lists</td>
+<td>Classes ranked by how replaceable they are.</td>
+<td>(lists, not cases)</td>
+<td>Recorded so nothing is missed. The gap these lists serve is among
+the pass 1 rows proposed for cutting.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="e-cases-named-in-the-rulings-report-and-the-handoffs">E. Cases
+named in the rulings report and the handoffs</h2>
+<p>Report:
+<code>tools/audits/framework-core-sentences_economic-translation_2026-11-29_PROPOSED.md</code>.</p>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Case</th>
+<th>Where</th>
+<th>Kind</th>
+<th>How it was used</th>
+<th>Tags</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H1</td>
+<td><strong>Newport News coal dust</strong> (two coal terminals beside a
+neighborhood)</td>
+<td>Rulings 10, 11 and 23; handoff v1.0.7; two extract files in
+<code>research/citations/</code> dated 2026-12-01</td>
+<td>Real</td>
+<td>The author's example that decided ruling 10: a cost caused by
+handling, not by mining or burning.</td>
+<td>continuing act; several takers; look ahead; no price or owner; few
+lines fillable</td>
+<td>What is on file supports residents' first-hand accounts, two named
+owners who declined a priced remedy, and a state agency saying
+particulates are below the national standard and metals are unmeasured.
+<strong>It supports no figure for harm.</strong> The column is
+commentary. Still to find: WHRO's report, the dust study, the health
+studies, the agency's FAQ answers, the tract data. Residents and a
+company spokesman are quoted on the record in a published column; the
+consent policy's public-record rule applies, with a courtesy notice
+before any use.</td>
+</tr>
+<tr class="even">
+<td>H2</td>
+<td><strong>The stockpile</strong> (coal mined and held)</td>
+<td>Ruling 23</td>
+<td>Thought experiment</td>
+<td>Mining and holding so far belong to the look back; burning belongs
+to the look ahead. His correction: holding is an act, since a pile sheds
+dust for as long as it sits.</td>
+<td>continuing act; look ahead; several takers</td>
+<td>Marked for the economic translation. The cleanest test of sorting by
+the date of the act.</td>
+</tr>
+<tr class="odd">
+<td>H3</td>
+<td><strong>The abandoned mine draining acid</strong></td>
+<td>Ruling 23 ("for the sorting list")</td>
+<td>Type</td>
+<td>A source that keeps causing cost after the taker is gone, with no
+one left to decide.</td>
+<td>taker gone; still arriving; others paid; continuing act</td>
+<td>No sourced instance is on file. The appendix mentions acid mine
+drainage (1591) and a remediation range (3773) without a case. A sourced
+case is to be found.</td>
+</tr>
+<tr class="even">
+<td>H4</td>
+<td><strong>Coal burned last year; dust breathed, illness
+later</strong></td>
+<td>Ruling 23</td>
+<td>Illustration</td>
+<td>Both belong to the look back: the act is done and the cost is still
+arriving.</td>
+<td>still arriving; lives at stake</td>
+<td>Generic.</td>
+</tr>
+<tr class="odd">
+<td>H5</td>
+<td><strong>The offshore oil worker</strong></td>
+<td>Ruling 37 (his example, "recorded as given and not sourced")</td>
+<td>Illustration</td>
+<td>A worker not aware of the risk of psychosocial harm, depression or
+divorce cannot have agreed to it.</td>
+<td>unseen cost; labor or lives as unit</td>
+<td>Needs a source before any text uses it. Parker et al. 2018 and Asare
+et al. 2023 are candidates, unread for this purpose (handoff
+v1.0.17).</td>
+</tr>
+<tr class="even">
+<td>H6</td>
+<td><strong>The chain of takers</strong> (slaver, ship's captain,
+plantation owner; the mining company and those after it)</td>
+<td>Ruling 25</td>
+<td>Illustration</td>
+<td>Why the taker is a role filled by many.</td>
+<td>several takers; forced bearer; old cost</td>
+<td>Belongs with N4.</td>
+</tr>
+<tr class="odd">
+<td>H7</td>
+<td><strong>Ostrom's pair</strong> (a commons that works under its
+users' rules; a commons taken past renewal)</td>
+<td>Ruling 4 of 2026-11-30; sources list</td>
+<td>Real; to be chosen from her book</td>
+<td>The first is to read as zero on the ledger by agreement: the sourced
+case the finding needs (ruling 40).</td>
+<td>open access; renewable; bearer is taker</td>
+<td>Not yet chosen or read. "Cases to be chosen from the book itself,
+not from memory."</td>
+</tr>
+<tr class="even">
+<td>H8</td>
+<td><strong>The Japanese squid fishery</strong> (Munro 2010)</td>
+<td>Ruling 19</td>
+<td>Real; a source for one line</td>
+<td>Rent near zero beside a depleted stock.</td>
+<td>open access; renewable</td>
+<td>Caution on file: Munro's "10 percent" is of the economically optimal
+level, not of the unfished stock.</td>
+</tr>
+<tr class="odd">
+<td>H9</td>
+<td><strong>Rare earths needed to leave an Earth that can no longer
+support life</strong></td>
+<td>Ruling 19, discussion (not a ruling)</td>
+<td>Thought experiment</td>
+<td>The market rent is a floor; the rest of the line is open; concept 6
+governs before a deal.</td>
+<td>unpriceable and permanent; unborn bearers; look ahead</td>
+<td>The author's.</td>
+</tr>
+<tr class="even">
+<td>H10</td>
+<td><strong>A mine that undercuts its neighbour; a fishery fished below
+its renewal rate</strong></td>
+<td>Report, section 18 (the economist's check)</td>
+<td>Illustration</td>
+<td>The first is an ordinary market loss and must not count; the second
+has no cost to later people but may have one among present users.</td>
+<td>no bearer; renewable</td>
+<td>Two low-edge tests for concept 2.</td>
+</tr>
+<tr class="odd">
+<td>H11</td>
+<td><strong>A cost that falls on a treasury; a parent agreeing for a
+child; a person who voted yes</strong></td>
+<td>Handoff v1.0.8, "added to the sorting list"</td>
+<td>Type</td>
+<td>Three open edges of who bears and who can agree.</td>
+<td>government agreed; others paid</td>
+<td>No case is attached to any of the three.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-the-session-noticed-while-tagging">What the session noticed
+while tagging</h2>
+<p>These are observations for step 3 to test. They are not rulings, and
+no case is marked as fitting or failing.</p>
+<ol type="1">
+<li><strong>Three of the appendix's habits differ from the core as
+ruled, in every case they touch.</strong> It charges carbon to the
+producer (3789, 4102), where ruling 10 charges the burner. It subtracts
+everyone's payments (4496), where ruling 5 and concept 4 count only what
+the taker covered. It calls its past cases "forward" (3757), where
+ruling 59 makes a case with every act done a look back.</li>
+<li><strong>Collective agreement.</strong> Norway (4149), S1 and S5
+count a choice made by a community or a state as the bearers' agreement.
+Ruling 36 does not.</li>
+<li><strong>A bearer who is no one else.</strong> The commute (W2) has a
+bearer who is the taker's later self; S6 and S7 have a harm that falls
+on no person. Concept 2 says "for someone else" and choice 2 says "only
+if someone bears it."</li>
+<li><strong>Payments toward no named cost.</strong> Deepwater's total
+includes penalties and a criminal fine. Concept 4 shows these on their
+own line.</li>
+<li><strong>The asteroid appears three ways</strong> (W5, S2, S8) and
+§5.3 uses it a fourth way. They should be one case with variants, or the
+differences stated.</li>
+<li><strong>The walkthroughs are not ledgers.</strong> W4, W6 and W7
+list costs and stop. They were written to test the gates, which is a
+paused hard call.</li>
+<li><strong>Lines the appendix fills from its own estimates.</strong>
+Eight figures in §11 are labelled as the framework's estimate or
+derivation, or as having no primary source (3774, 3807, 3818, 3836,
+4088, 4348, 4365, 4396). Under the kickoff none of these can fill a
+line.</li>
+<li><strong>Only S8 looks ahead, and every number in it is
+invented.</strong> No real case in the appendix shows a reserve sized
+before a deal.</li>
+<li><strong>Cases the starting tags expected and part (a) did not
+supply.</strong> No real case in the appendix has open access stated, a
+sourced case of agreement that covers a cost, or a government's
+agreement on record as a document. The chapters may supply them; if not,
+they are gaps.</li>
+</ol>
+<h2 id="for-the-next-two-sessions">For the next two sessions</h2>
+<ul>
+<li>Part (b), chapters 1 to 5, and part (c), chapters 6 to 10: the
+versions on main and the November drafts in
+<code>tools/workstream-handoffs/chapter-redrafts_2026-11/</code>. Add a
+chapter column entry to an existing row where the case is already here;
+add a new row where it is not. New IDs take the prefix C1 to C10 by
+chapter.</li>
+<li>A row enters only with its file, line numbers and the passage read
+by the main session.</li>
+<li>To render the printable copy after adding rows:
+<code>tools/scripts/render-md-print-copy.sh tools/audits/case-inventory_cases-first-build_2026-12-03.md</code>.</li>
+<li>After part (c) the author confirms the list and chooses the
+pilot.</li>
+</ul>
+</body>
+</html>
