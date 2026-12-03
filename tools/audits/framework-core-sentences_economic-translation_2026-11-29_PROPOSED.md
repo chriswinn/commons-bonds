@@ -2185,3 +2185,18 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
     58, and the sentence had been misapplied once as a general ban. No session cites it again. A formula is
     judged on whether it is right, sourced and does work. The words came from a line in the handoff v1.0.6;
     no numbered ruling had carried them.
+
+64. **Register row 2, "An unsourced number is not offered as an option outside a labelled thought
+    experiment": REPLACED (2026-12-03). Option D. The points only; no wording is ruled.** His word: "D."
+    The sentence began as his reaction to the formula audit (2026-11-28), which he said was not a ruling.
+    His input before ruling: a thought experiment such as asteroid mining cannot be walked through without
+    example numbers. The two points that replace it:
+    - A real case is filled only from the canonical figure ledger or a source read and filed. Where there is
+      no source, the line is left open.
+    - A labelled thought experiment may use invented numbers. Each is labelled as invented, is never called
+      an estimate, and is never carried into a real case or quoted as a finding. A thought experiment may mix
+      sourced and invented numbers if each says which it is.
+    The kickoff's line "figures come only from the canonical figure ledger or a source read and filed" is
+    read with this: it governs real cases. **Not settled by this:** the figures in the appendix's real cases
+    that it labels as its own estimates or as unsourced (eight found in §11); each is decided when its ledger
+    is built at step 5.

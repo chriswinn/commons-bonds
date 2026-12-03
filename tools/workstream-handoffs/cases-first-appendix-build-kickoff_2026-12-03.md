@@ -86,7 +86,9 @@ that nothing of value was left behind.
   is not made or the line is left open.
 - **Where no real case reaches an edge, a labelled thought experiment tests it.**
 - Figures come only from the canonical figure ledger or a source read and filed. The rulings of 2026-11-27 and
-  11-28 are recorded and unapplied; use the ruled figure and say so.
+  11-28 are recorded and unapplied; use the ruled figure and say so. **Read with ruling 64 (2026-12-03):** this governs
+  real cases; a labelled thought experiment may use invented numbers, each labelled as invented, never called an
+  estimate and never carried into a real case.
 - With every recommendation, say what the formula audit of 2026-11-28 itself recommended, and that the audit
   predates the slim core.
 - Say "concept 4," not "sentence 4." One item at a time. Keep each ask short. When a reply could mean two
