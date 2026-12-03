@@ -2200,3 +2200,21 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
     read with this: it governs real cases. **Not settled by this:** the figures in the appendix's real cases
     that it labels as its own estimates or as unsourced (eight found in §11); each is decided when its ledger
     is built at step 5.
+
+### The cases-first build: rulings (begun 2026-12-03)
+
+65. **Step 2 runs five ledgers, not one (2026-12-03). Amends the kickoff's step 2.** His words: "run all
+    five." The five: Libby as the main case (A3); the deep seabed (C9-1); the crew of twelve (S8); Norway
+    (A5); the Black Hills (C10-1). How it came about: the session had recommended Libby alone, partly because
+    its figures were already on the ledger. He called that "a weak reason," asked for three cases at
+    different extreme edges beside a main case, and asked whether the session would advise against a harder
+    first run "looking for where the edges break." The session did not advise against it, proposed the set,
+    and added the crew when he asked why the seabed and not the asteroid miner (the seabed is real and has no
+    person as bearer and no reserve; the crew is invented and has the only reserve sized per unit).
+    - **Recorded with it, as the session's stated condition and not as his ruling:** the Black Hills is run
+      as structure only. No figure is entered by the ledger; the court's figures are quoted as the court's.
+    - **His remark, recorded as a remark:** that a case's figures are at hand is not a reason to prefer it.
+    - **Not ruled:** that the case list is complete (the kickoff's decision 2, first half).
+    - **Done the same day, as a report:**
+      `tools/audits/pilot-ledgers_five-cases_step-2_2026-12-03_PROPOSED.md`. Six questions about the core
+      came out of it. None is patched; each waits for him.

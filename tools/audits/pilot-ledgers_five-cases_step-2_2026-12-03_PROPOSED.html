@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Step 2 of the cases-first build: five pilot ledgers</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  @page{size:Letter landscape}
+  body{font-family:Georgia,serif;font-size:10pt;line-height:1.38;color:#111;margin:0;max-width:none}
+  h1{font-size:17pt;margin:0 0 4pt}
+  h2{font-size:12.5pt;border-bottom:1px solid #777;margin:16pt 0 5pt;padding-bottom:2pt;break-after:avoid}
+  p{margin:4pt 0}
+  table{border-collapse:collapse;width:100%;font-size:8.3pt;margin:4pt 0}
+  td,th{border:1px solid #999;padding:3pt 4pt;vertical-align:top;text-align:left}
+  th{background:#eee}
+  tr{break-inside:avoid}
+  code{font-size:8pt;word-break:break-all}
+  ul,ol{margin:4pt 0;padding-left:16pt}
+  li{margin:2pt 0}
+  </style>
+</head>
+<body>
+<h1 id="step-2-of-the-cases-first-build-five-pilot-ledgers">Step 2 of
+the cases-first build: five pilot ledgers</h1>
+<p><strong>Status:</strong> PROPOSED 2026-12-03. Internal. A report.
+Nothing here is applied to the Technical Appendix, the engines, the
+figure ledger or any chapter, and nothing is sent to anyone.</p>
+<p><strong>What was asked.</strong> The kickoff's step 2 was one pilot
+ledger. On 2026-12-03 the author ruled that five are run (ruling 65):
+Libby as the main case, and four edges: the deep seabed, the crew of
+twelve, Norway and the Black Hills. His reason: all the cases will be
+run in the end, and a harder first run shows where the edges break. Each
+ledger below is built under the core as ruled
+(<code>tools/audits/slim-core_seven-concepts_assembled-for-set-ruling_2026-12-02.html</code>),
+on one template.</p>
+<p><strong>What a reader should take from this file.</strong> The plain
+mechanics held in every case: who caused a cost, who bears it, who paid,
+and whether anyone agreed. The edges did break things. <strong>Six
+questions about the core came out of the five cases, and three of them
+change a figure or a sentence the book now prints.</strong> They are in
+part 7, in the order I would put them to him. They are questions.
+Nothing is patched.</p>
+<p><strong>Figures.</strong> A real case is filled only from the
+canonical figure ledger or a source read and filed (ruling 64). Sources
+read for this file are in
+<code>research/citations/pilot-ledgers_source-extracts_2026-12-03.md</code>.
+Where a ruling of 2026-11-27 or 11-28 is recorded and unapplied, the
+ruled form is used and the line says so. The crew of twelve is a thought
+experiment; every number in it is invented and is labelled so. For the
+Black Hills no figure is entered by this ledger: the court's figures are
+quoted as the court's.</p>
+<p><strong>What the formula audit recommended.</strong> The audit of
+2026-11-28 predates the slim core and recommends repairs to formulas,
+never whether a piece is needed. It has no recommendation on a ledger
+template. It did recommend a dividing date between the two parts, which
+ruling 59 adopted and every ledger below uses.</p>
+<hr />
+<h2 id="1-the-template">1. The template</h2>
+<p>One ledger per case. A heading, then one row per line, then what sits
+beside the lines.</p>
+<p><strong>The heading.</strong></p>
+<ul>
+<li><em>Kind:</em> real, or a labelled thought experiment.</li>
+<li><em>Unit:</em> the ton, the barrel, the hour; or "the whole" where
+there is none.</li>
+<li><em>Reading date,</em> and which acts fall before it (the look back)
+and after it (the look ahead).</li>
+<li><em>The takers, by their own acts:</em> each party whose act causes
+a cost, with the act and its dates, and whoever is legally required to
+pay that party's debts.</li>
+<li><em>Shown and not charged:</em> parties who authorized, made
+possible or gained.</li>
+</ul>
+<p><strong>A row.</strong> One cost, one class of bearers, one side of
+the reading date.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The cost</td>
+<td>What is left less, or worse, and for whom (concept 2)</td>
+</tr>
+<tr class="even">
+<td>Who bears it</td>
+<td>The person or class carrying it now; and who carried it first, if it
+has moved</td>
+</tr>
+<tr class="odd">
+<td>The act, its date, the taker charged</td>
+<td>Ruling 23 and choice 4</td>
+</tr>
+<tr class="even">
+<td>The figure</td>
+<td>At the reading date, with its source and price year. Or one of the
+states below</td>
+</tr>
+<tr class="odd">
+<td>Set against it by the taker</td>
+<td>Paid or set aside toward this cost, with the source</td>
+</tr>
+<tr class="even">
+<td>The bearer's agreement</td>
+<td>Three tests: at the table; could see the cost; free to refuse</td>
+</tr>
+<tr class="odd">
+<td>Paid by others</td>
+<td>Who, and how much. The cost has moved to them</td>
+</tr>
+<tr class="even">
+<td>What is still owed on the line</td>
+<td>The figure less what the taker covered, never below zero</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The states of an entry.</strong> <em>Filled:</em> a sourced
+figure. <em>Open, pending a source:</em> the thing is real and no figure
+is on file. <em>Open for good:</em> concept 6. <em>Zero:</em> looked for
+and not there. The chapters' drafts already use Zero, Filled and Open
+(inventory, observation 27).</p>
+<p><strong>Beside the rows.</strong> Payments toward no named cost
+(concept 4). What the takers gained, shown and never netted (concept 7).
+What the ledger does not show (the scope note). The floor: the sum of
+the rows where both the figure and the taker's cover are filled.</p>
+<p><strong>Three things the template needed that the core does not yet
+say.</strong> Each came from a case, and each is a question in part
+7.</p>
+<ol type="1">
+<li><em>An open entry can sit on the covered side.</em> Concept 1 says
+an open line makes the total a floor. That is true when the unknown is a
+cost. When the unknown is a payment (Libby's trust; what burners paid
+for carbon), a missing figure makes the line's debt smaller, not larger.
+In these ledgers a row with an open cover is named and left out of the
+floor.</li>
+<li><em>A reserve follows the act that causes the cost.</em> A cost
+caused by each unit is reserved per unit. A cost caused by one act at
+the start is owed in full from that act (the crew of twelve).</li>
+<li><em>One price year.</em> Ruling 58 keeps the convention that every
+figure is stated at the reading date in one price year. No real ledger
+below could meet it, because the sources give sums of payments made over
+many years. Each ledger says which years its figures are in. The
+carry-forward rule is still to build.</li>
+</ol>
+<hr />
+<h2 id="2-libby-montana-the-main-case">2. Libby, Montana (the main
+case)</h2>
+<p><strong>Kind:</strong> real. <strong>Unit:</strong> the whole; no
+sourced tonnage is on file, so nothing is stated per ton.
+<strong>Reading date:</strong> 2026-12-03. <strong>Look back:</strong>
+the mining, processing and sale, all ended by about 1992. <strong>Look
+ahead:</strong> one continuing act, the holding of mine waste at the
+former mine (row L7).</p>
+<p><strong>The takers, by their own acts.</strong></p>
+<ul>
+<li>The Zonolite Company, which mined before 1963. The indictment says
+it was formed about 1939; the EPA's site page says it formed and began
+mining in the 1920s. The two sources differ.</li>
+<li>W.R. Grace, which "owned and operated a vermiculite mine and
+vermiculite processing facilities in and near Libby from 1963 to 1990"
+(Department of Justice, 2008), having acquired "substantially all of the
+properties and assets of Zonolite" (indictment). Whether that makes
+Grace legally required to pay Zonolite's debts is not established in
+anything read.</li>
+<li>BNSF, the railroad. The EPA names it with Grace as a potentially
+responsible party and makes it responsible for one part of the site.
+What its act was is not described on the page read.</li>
+<li>Grace's bankruptcy trust, which pays as the taker (ruling 25).</li>
+</ul>
+<p><strong>Shown and not charged:</strong> those who bought and sold the
+insulation. Some of them also bear a cost (row L5).</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>The cost</th>
+<th>Who bears it</th>
+<th>Act, date, taker</th>
+<th>The figure</th>
+<th>Set against it by the taker</th>
+<th>Agreement</th>
+<th>Paid by others</th>
+<th>Still owed on the line</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>L1</td>
+<td>Asbestos in the town's homes, schools, businesses and public
+places</td>
+<td>First the people of Libby and Troy. Since the cleanup, the public,
+which paid for it</td>
+<td>Mining, processing and giving away waste; to 1990. Grace; Zonolite
+before 1963</td>
+<td><strong>Filled:</strong> more than $600 million of federal cleanup
+(figure ledger, Libby row; not restated on the pages read today). Sums
+spent from 2000 on, in the dollars of each year</td>
+<td><strong>Filled:</strong> $250 million, agreed in 2008 "to reimburse
+the federal government for the costs of the investigation and
+cleanup"</td>
+<td>None. Residents were not at any table</td>
+<td>The federal government: the rest</td>
+<td><strong>More than $350 million, owed to the public.</strong> The
+repair is largely done; the debt is not</td>
+</tr>
+<tr class="even">
+<td>L2</td>
+<td>Deaths from asbestos-associated disease</td>
+<td>The dead and their households: miners, the families who washed their
+clothes, residents</td>
+<td>As L1</td>
+<td><strong>Filled as a count:</strong> 694 through 2011 (Naik et al.
+2017), "not all of which can be attributed to the mine" (ruled wording,
+stop 7). No money figure entered: see finding 4</td>
+<td><strong>Open, pending a source.</strong> What the trust has paid to
+people in Libby is itemized in no source found</td>
+<td>None shown. The filed extracts point the other way: company memos
+weighing warning labels and delay</td>
+<td>Not known</td>
+<td>Not stated. A count against an unknown payment</td>
+</tr>
+<tr class="odd">
+<td>L3</td>
+<td>Deaths after 2011, and illness short of death</td>
+<td>The sick and their households</td>
+<td>As L1. The act is done; the cost is still arriving</td>
+<td>Open, pending a source</td>
+<td>Open, pending a source (the trust; any medical plan)</td>
+<td>None shown</td>
+<td>Not known</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>L4</td>
+<td>Lost property value</td>
+<td>Owners in the town</td>
+<td>As L1</td>
+<td>Open, pending a source</td>
+<td>Nothing found</td>
+<td>None</td>
+<td>None found</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td>L5</td>
+<td>Insulation from the mine in attics elsewhere</td>
+<td>Households far from Libby</td>
+<td>Sale of the product. Grace; installers and sellers for their own
+acts</td>
+<td>Open, pending a source. Chapter 5 states it without a count on
+file</td>
+<td>Nothing found</td>
+<td>Not shown either way</td>
+<td>None found</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>L6</td>
+<td>Years of care given by families to the sick</td>
+<td>Family members</td>
+<td>As L1</td>
+<td>Open. Named only in Chapter 6 on main</td>
+<td>Nothing found</td>
+<td>None</td>
+<td>None found</td>
+<td>Open; overlaps L3 until the two are drawn apart</td>
+</tr>
+<tr class="odd">
+<td>L7</td>
+<td>The former mine, the forest beside it, and the dam that "holds back
+contaminated tailings"</td>
+<td>People who work or travel there; firefighters, by the EPA's
+account</td>
+<td><strong>A continuing act:</strong> holding the waste. Grace's
+subsidiary owns the dam. Split at the reading date</td>
+<td>Open. No remedy is chosen; the EPA expects to propose one in
+2027</td>
+<td>Grace "is responsible for both remedial action and long term
+operations and maintenance". An obligation, with no sum set aside that
+any source shows</td>
+<td>None</td>
+<td>None so far</td>
+<td>Open, on both sides of the reading date</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beside the rows.</strong></p>
+<ul>
+<li><em>Payments toward no named cost:</em> none found. The criminal
+case ended in acquittal, so there was no fine.</li>
+<li><em>What was gained:</em> prosecutors alleged "at least <span
+class="math inline">$140 million in after tax profits" for 1976 to 1990,
+"arising largely from products made with vermiculite" from the mine
+(indictment, paragraph 46). An
+allegation, in a case that ended in acquittal; profit, not revenue;
+fifteen of Grace's twenty-seven years.
+This is the ruled form (stop 7, unapplied). The "$</span>100 million"
+and "six times" are not used.</li>
+<li><em>The floor:</em> more than $350 million (row L1 alone). Row L2 is
+a count. Five rows are open.</li>
+</ul>
+<p><strong>What held.</strong> Who paid what, and for what. Concept 4
+sorts the one large payment cleanly: it was set against the cleanup and
+counts only there. The successor and the trust fit the taker's
+definition. An open line reads as an open line.</p>
+<p><strong>What strained or broke.</strong></p>
+<ol type="1">
+<li><em>The payment that cannot be found sits on the covered side</em>
+(row L2). See the template's first point.</li>
+<li><em>The cost of repair stands in for the cost of harm</em> (row L1).
+The figure is what the cleanup cost, not what the contamination cost the
+people who lived in it for decades before 2000. That earlier harm has no
+row with a figure. The rigor test of 2026-11-30 set a convention that
+repair is counted "at the cost it removes, not the money spent". Row L1
+does the opposite, because the money spent is the only figure there
+is.</li>
+<li><em>Even the simple case is not all look back.</em> Holding waste is
+an act (ruling 23), so row L7 crosses the reading date.</li>
+<li><em>A death.</em> The appendix multiplies the count by the value of
+a statistical life and labels the result an estimate. The core has not
+settled whether that is a priced line or an open one. The ledger above
+enters the count and no money. This is one of the kickoff's expected
+questions for step 4.</li>
+<li><em>Mixed years.</em> Row L1 subtracts a 2008 payment from spending
+made over two decades.</li>
+<li><em>More takers than the appendix names:</em> a predecessor, a
+railroad, and those who installed the product.</li>
+</ol>
+<hr />
+<h2 id="3-norways-oil-and-gas-the-case-most-likely-to-read-covered">3.
+Norway's oil and gas (the case most likely to read "covered")</h2>
+<p><strong>Kind:</strong> real. <strong>Unit:</strong> a barrel of oil
+equivalent. <strong>Reading date:</strong> 2026-12-03. <strong>Look
+back:</strong> barrels already produced, and what has been done with
+them. <strong>Look ahead:</strong> barrels still in the ground, a little
+under half of what can be recovered by the appendix's source.</p>
+<p><strong>The takers, by their own acts.</strong></p>
+<ul>
+<li>The companies licensed to produce on the Norwegian shelf.</li>
+<li><strong>The Norwegian state, as a producer.</strong> It "owns
+holdings in a number of oil and gas fields" and owns 67 percent of
+Equinor. It is a taker by its own act, as well as the authority that
+licenses the others.</li>
+<li>Whoever refines the barrel, and whoever burns it. Most are outside
+Norway.</li>
+</ul>
+<p><strong>Shown and not charged:</strong> the Storting, as the body
+that set the rules; the state as the receiver of taxes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>The cost</th>
+<th>Who bears it</th>
+<th>Act, date, taker</th>
+<th>The figure</th>
+<th>Set against it by the taker</th>
+<th>Agreement</th>
+<th>Paid by others</th>
+<th>Still owed on the line</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>N1</td>
+<td>The barrel itself, gone for those who come later (note to concept
+2)</td>
+<td>Later Norwegians, who owned it in common</td>
+<td>Production, 1971 to now. The producers and the state</td>
+<td><strong>Filled as a proxy:</strong> rent of about $32 to $36 a
+barrel (figure ledger). It is built from the state's net cash flow,
+summed in constant 2027 kroner, at a state share of 70 to 80
+percent</td>
+<td><strong>The share of the rent that was saved: open, pending a
+source.</strong> The fund holds about $36 a barrel today (figure
+ledger), but the bank that runs it says deposits "account for less than
+half the value of the fund"</td>
+<td>The Storting's, by law since 1990. Under ruling 36 it is shown and
+not counted as the agreement of later Norwegians</td>
+<td>None</td>
+<td><strong>Not established.</strong> See finding 2</td>
+</tr>
+<tr class="even">
+<td>N2</td>
+<td>Carbon from making the barrel: burning and releases on the
+shelf</td>
+<td>People everywhere, now and later</td>
+<td>Production. The licensed companies</td>
+<td>Open, pending a source for the tonnage</td>
+<td><strong>A real payment, by the taker, toward this cost:</strong>
+Norway's carbon tax, since 1991, "levied on all combustion of gas, oil
+and diesel in petroleum operations on the continental shelf", and the
+cost of emission permits. No total on file</td>
+<td>None</td>
+<td>None</td>
+<td>Open on both sides. The tax goes to the Norwegian treasury, not to
+those the carbon harms</td>
+</tr>
+<tr class="odd">
+<td>N3</td>
+<td>Carbon from burning the barrel</td>
+<td>People everywhere, now and later; Chapter 4 names the delta farmers
+of Bangladesh, the Sahel and the Pacific island states</td>
+<td><strong>Burning. The burner</strong> (ruling 10), not Norway</td>
+<td><strong>Filled:</strong> about $70 a barrel (figure ledger: 0.37
+tons at the EPA's 2023 figure)</td>
+<td><strong>Open, pending a source:</strong> whatever burners have paid
+in carbon taxes and permits where the fuel was burned</td>
+<td>None</td>
+<td>None known</td>
+<td>At most about $70, less what burners paid. <strong>Not Norway's debt
+under the core as ruled</strong></td>
+</tr>
+<tr class="even">
+<td>N4</td>
+<td>Spills, harm to the sea, the cost of taking platforms apart, deaths
+at work</td>
+<td>Fishers; later Norwegians; workers and their households</td>
+<td>Production</td>
+<td>Open. No source on file</td>
+<td>Not known</td>
+<td>Not known</td>
+<td>Not known</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td>N5</td>
+<td>Barrels still in the ground</td>
+<td>Later Norwegians (N1); everyone (N2, N3)</td>
+<td>Acts still to come</td>
+<td>As N1 to N3, per barrel</td>
+<td>A standing rule in place of a reserve: petroleum revenue is
+"transferred to the Government Pension Fund Global", and only the
+expected return is spent</td>
+<td>As N1</td>
+<td>None</td>
+<td>A look ahead with a working savings rule and no carbon reserve</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beside the rows.</strong></p>
+<ul>
+<li><em>The fund set against the carbon:</em> not allowed. "What is set
+against a cost counts only against that cost." The Chapter 6 drafts say
+the same.</li>
+<li><em>What was gained:</em> the state's net cash flow; the fund's
+returns.</li>
+</ul>
+<p><strong>What held.</strong> The unit's ledger still has a full cost
+per barrel on it, so the comparison ruling 12 wants, price per unit
+against full cost per unit, can still be made. Concept 4 does the work
+it was written for.</p>
+<p><strong>What strained or broke.</strong></p>
+<ol type="1">
+<li><strong>The Norway figure in the figure ledger does not survive the
+core.</strong> The ledger row says cost severance is "at least about
+$34" a barrel, about $1.9 trillion in all. That figure subtracts the
+fund from the carbon. Concept 4 forbids the subtraction, and ruling 10
+charges the carbon to the burner. Under the core Norway does not owe
+that line at all. The appendix, Chapter 4's drafts and Chapter 6's
+drafts all carry the figure. It was ratified on 2026-11-12, before the
+core. The rulings report already said the carbon line "must be re-read";
+this is the re-reading.</li>
+<li><strong>"Norway saved essentially all of the rent" is not
+established.</strong> The appendix and the Chapter 6 drafts compare the
+fund per barrel today with the rent per barrel and find them about
+equal. But the fund's value today is mostly investment return, by the
+bank's own account, and the rent is a sum of past years' cash. The two
+are not in the same terms. To say what share of the rent was saved, the
+ledger needs the deposits themselves, year by year, set against the rent
+of the same years. On the bank's sentence alone, the deposits may be
+well under the whole of the rent. I state no figure. The carry-forward
+rule decides how the comparison is made.</li>
+<li><strong>The cleanest producer shows almost no carbon debt of its
+own.</strong> This is the question observation 1 left open with him:
+whether each party in the chain owes only the costs its own act causes,
+or the chain answers for every cost on the unit. Norway is the sharpest
+case for it. Under the core as ruled, the carbon debt on fifty-five
+billion barrels is owed by millions of burners, most of them ordinary
+buyers of fuel. He marked this to ponder and possibly to raise with
+Darity.</li>
+<li><em>Burners' payments are unknown,</em> so row N3 has an open cover.
+The rulings report names the IMF's fuel accounts as a candidate
+source.</li>
+<li><em>A payment by the taker that never reaches the bearer</em> (row
+N2). Observation 13 again.</li>
+<li><em>One party in four roles.</em> The state produces, licenses,
+taxes and holds the savings.</li>
+<li><em>The damage figure's year.</em> The EPA's figure is for carbon
+released now. Most of these barrels were burned decades ago. This is the
+carry-forward rule from the other direction.</li>
+</ol>
+<hr />
+<h2 id="4-the-deep-seabed-nothing-has-been-taken-yet">4. The deep seabed
+(nothing has been taken yet)</h2>
+<p><strong>Kind:</strong> real. <strong>Unit:</strong> a ton of nodules,
+or the whole of a contract area. <strong>Reading date:</strong>
+2026-12-03. <strong>Look back:</strong> one act, the mining test of 1979
+(row S0). <strong>Look ahead:</strong> everything else.</p>
+<p><strong>The takers, by their own acts.</strong> None yet, for mining.
+If it begins: the contractor that lifts the nodules; whoever processes
+them; whoever uses the metals. For the 1979 test: the Ocean Minerals
+Company.</p>
+<p><strong>Shown and not charged:</strong> the International Seabed
+Authority, which under the Convention acts on behalf of "mankind as a
+whole"; a state that sponsors a contractor; a government that grants a
+permit outside the Convention.</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>The cost</th>
+<th>Who bears it</th>
+<th>Act, date, taker</th>
+<th>The figure</th>
+<th>Set against it</th>
+<th>Agreement</th>
+<th>Still owed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S0</td>
+<td>A strip of seabed "cleared of nodules", with effects that persist
+after 44 years</td>
+<td>No person is named in any source read</td>
+<td>The test of 1979. The Ocean Minerals Company</td>
+<td>Open</td>
+<td>Nothing found</td>
+<td>None</td>
+<td>Open. A look back inside a look ahead</td>
+</tr>
+<tr class="even">
+<td>S1</td>
+<td>The nodules themselves, "Formed over tens of millions of years"</td>
+<td>Later people. The Convention vests the resources "in mankind as a
+whole"</td>
+<td>Lifting; still to come</td>
+<td>Open. Nodules have no market price yet, so no rent can be
+measured</td>
+<td><strong>Nothing in force.</strong> The rules for mining "are
+currently under negotiation"</td>
+<td>The Authority's, if it rules. Under ruling 36, shown and not
+counted</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td>S2</td>
+<td>The life that lives on and around the nodules</td>
+<td>No person is named. See finding 1</td>
+<td>Lifting; still to come</td>
+<td>Open for good, or open pending a study of the kind done for Prince
+William Sound</td>
+<td>Nothing in force</td>
+<td>As S1</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>S3</td>
+<td>Sediment stirred up and settling beyond the mined ground</td>
+<td>Not known</td>
+<td>Lifting; still to come</td>
+<td>Open. The 1979 test found "limited detectable residual" effects from
+its plume, at a far smaller scale than mining</td>
+<td>Nothing in force</td>
+<td>As S1</td>
+<td>Open. A risk, not a certainty</td>
+</tr>
+<tr class="odd">
+<td>S4</td>
+<td>Costs of processing and use on land</td>
+<td>Not known</td>
+<td>Later acts, by later takers</td>
+<td>Open</td>
+<td>Not known</td>
+<td>Not known</td>
+<td>Open</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beside the rows.</strong></p>
+<ul>
+<li><em>What has been held back:</em> thirteen areas, "1.97 million km2
+of protected seabed", "entirely protected from deep-seabed mining". The
+option is kept for part of the stock. Nothing is set aside as
+money.</li>
+<li><em>Concept 6's rule:</em> keep the option, unless what is given up
+by keeping it is too large to bear. What would be given up is metal for
+batteries, and whether substitutes will arrive in time. Nothing on file
+measures that. The chapter takes no position, and this ledger takes
+none.</li>
+<li><em>What the ledger does not show:</em> the harm of mining the same
+metals on land. That is a second ledger, for the alternative (the
+condition recorded with ruling 12).</li>
+</ul>
+<p><strong>What held.</strong> The look ahead as a list: the costs to
+expect, who would be charged for each, that nothing is reserved, and
+whose agreement is on record. The reading date sorts the 1979 test from
+everything else without trouble.</p>
+<p><strong>What strained or broke.</strong></p>
+<ol type="1">
+<li><strong>A cost with no person to bear it.</strong> Choice 2 counts a
+cost "only if someone bears it, now or later", and counts a harm to a
+place "through those it leaves with less." Row S2 has no person in it.
+It can be kept only by reading "left with less" to cover people who will
+never use or see the place. Established practice has a name for that
+(passive use value; the study done after the Exxon Valdez). The core's
+wording does not yet say whether it means to include them. Europa raises
+the same question in a thought experiment; this is a real case.</li>
+<li><strong>Every figure is open, so no reserve can be sized.</strong>
+Concept 7 says that before a deal the severed cost "is a reserve set
+aside for each unit". For the one real case with every act still to
+come, the ledger yields open lines and a rule, and no amount. What
+practice would do there is post a bond against the largest loss that
+could happen (Costanza and Perrings), which the book cites and sets
+aside in favor of a reserve per unit. For step 4.</li>
+<li><em>Agreement by a body that the law says acts for everyone.</em>
+The hardest form of ruling 36 so far.</li>
+<li><em>Chapter 9's drafts and the paper differ on one point.</em> The
+drafts say the larger animals had not come back. The paper's abstract
+says "even large-sized sessile fauna, have begun to re-establish", while
+the impacts persist. For his redline.</li>
+</ol>
+<hr />
+<h2
+id="5-the-crew-of-twelve-a-thought-experiment-every-number-is-invented">5.
+The crew of twelve (a thought experiment; every number is invented)</h2>
+<p><strong>Kind:</strong> thought experiment, from the appendix's
+Scenario 8 and the Chapter 7 drafts. <strong>Every number below is
+invented, as the appendix says of its own. None is an estimate of
+anything.</strong> <strong>Unit:</strong> a ton of metal shipped; one
+thousand tons planned over ten years. <strong>Reading dates:</strong>
+three are tried.</p>
+<p><strong>The takers.</strong> The company that sends the crew and runs
+the mine. <strong>Shown and not charged:</strong> the investors on
+Earth, who take the metal. They are not required to pay the company's
+debts.</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>The cost</th>
+<th>Who bears it</th>
+<th>The act that causes it</th>
+<th>Value (invented)</th>
+<th>Set against it, or agreed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a</td>
+<td>Death in transit and on station</td>
+<td>The crew</td>
+<td>Sending them. One act, at launch</td>
+<td>30</td>
+<td>A hazard premium of 30 in the contract, for a danger the crew could
+see. Covered</td>
+</tr>
+<tr class="even">
+<td>b</td>
+<td>The return, if the company fails and cannot pay for it</td>
+<td>The crew</td>
+<td>Sending them. One act, at launch</td>
+<td>500, at a chance of one in five: an expected 100</td>
+<td>Nothing</td>
+</tr>
+<tr class="odd">
+<td>c</td>
+<td>Medical care after return</td>
+<td>The crew</td>
+<td>Keeping them on station. It grows with each year</td>
+<td>50 over ten years</td>
+<td>Nothing</td>
+</tr>
+<tr class="even">
+<td>d</td>
+<td>What ten years away does to the crew and their households</td>
+<td>The crew and their households</td>
+<td>Keeping them away. It grows with each year</td>
+<td>Cannot be known until lived</td>
+<td>Nothing. No one could see it, so no one could agree to it</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The appendix's reserve:</strong> the uncovered 150, over a
+thousand tons, is 0.15 a ton, "set aside as each ton ships", held by a
+trustee and returned to the investors as each cost is shown not to have
+happened.</p>
+<p><strong>Tested at three readings</strong> (all numbers invented).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Reading</th>
+<th>What has happened</th>
+<th>In the reserve</th>
+<th>Owed from acts already done</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Low edge: the end of year ten</td>
+<td>A thousand tons shipped; no failure; no medical need</td>
+<td>150</td>
+<td>Nothing came due on b or c</td>
+<td>The 150 goes back to the investors. Row d is still open, with
+nothing left behind it</td>
+</tr>
+<tr class="even">
+<td>Middle: the end of year five</td>
+<td>Five hundred tons shipped; all well so far</td>
+<td>75</td>
+<td>Row b in full, an expected 100, because the launch is done; row c
+for five years, 25</td>
+<td>Short by 50 on expected values</td>
+</tr>
+<tr class="odd">
+<td>High edge: the company fails in year two</td>
+<td>Two hundred tons shipped</td>
+<td>30</td>
+<td>The return itself: 500</td>
+<td><strong>Short by 470. The crew is not brought home</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What held.</strong> One payment, one cost: the premium covers
+row a and nothing else. The three tests of agreement sort the four costs
+correctly. A payment returned is handled. The open line reads as a
+floor.</p>
+<p><strong>What strained or broke.</strong></p>
+<ol type="1">
+<li><strong>A reserve per unit shipped does not fit a cost caused by one
+act at the start.</strong> Rows a and b are caused by the launch, not by
+any ton. Under ruling 23 each cost is sorted by the date of the act that
+causes it, so from launch day the whole of row b is owed, while the
+reserve builds a ton at a time. The appendix concedes that the reserve
+"is underfunded if the failure comes early". Concept 7 says "a reserve
+set aside for each unit, or as a single sum where there is no unit". The
+case needs a third thing: a single sum at the act, even where there is a
+unit. The rigor test said as much in general terms ("A per-unit figure
+is an allocation where harm is not proportional to units"), and the
+per-unit rule is on the list of formulas still to build.</li>
+<li><strong>An expected value cannot pay for the thing itself.</strong>
+Reserving a fifth of the cost of a rescue does not buy a fifth of a
+rescue. For one venture the cost is all or nothing. Covering a risk
+needs either the full sum posted or an insurer, who would then pay as
+the taker. The rigor test listed this as unsettled ("a pooled premium or
+a deposit topped up").</li>
+<li><em>The reserve is released while a line is still open.</em> At the
+low edge the money returns to the investors and row d has nothing behind
+it. If the company then closes, the debt is one with no taker.</li>
+<li><em>A death falls on a household too.</em> The premium was agreed by
+the crew member. The household was not at the table. Under ruling 36
+agreement is personal. This is the objection recorded with ruling 37
+(hazard pay shows a worker's agreement), seen from the family's
+side.</li>
+</ol>
+<hr />
+<h2
+id="6-the-black-hills-structure-only-no-figure-is-entered-by-this-ledger">6.
+The Black Hills (structure only; no figure is entered by this
+ledger)</h2>
+<p><strong>How this one is run.</strong> Chapter 10 says the framework
+cannot reach this case, assigns no number, and does not say who else
+may. The ledger below follows that. It records acts, parties, agreement
+and payments from the Supreme Court's opinion of 1980, quotes the
+court's figures as the court's, and enters none as a cost. The author's
+own standing toward the case is a gap in the chapter that only he
+fills.</p>
+<p><strong>Kind:</strong> real. <strong>Unit:</strong> the whole.
+<strong>Reading date:</strong> 2026-12-03. <strong>Look back:</strong>
+the Act of February 28, 1877, and the acts before it. <strong>Look
+ahead:</strong> see finding 5.</p>
+<p><strong>The takers, by their own acts.</strong></p>
+<ul>
+<li><strong>The United States,</strong> by the Act of 1877. A government
+as a taker by its own act, not as the body that agreed for someone
+else.</li>
+<li>The prospectors who entered and took gold before 1877.</li>
+<li>Before both: the President's decision of 1875, kept "confidential",
+that the Army "should make no further resistance to the occupation of
+the Black Hills by miners".</li>
+</ul>
+<p><strong>Shown and not charged:</strong> those who have held and used
+the land since.</p>
+<p><strong>The bearers.</strong> The Sioux Nation, in the court's words;
+the Lakota, in the chapter's.</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>The cost</th>
+<th>Agreement (concept 3)</th>
+<th>What the record shows was set against it</th>
+<th>State of the line</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>B1</td>
+<td>The Black Hills</td>
+<td><strong>None.</strong> The treaty of 1868 required any cession to be
+signed by "at least three-fourths of the adult male Sioux population".
+The "agreement" of 1876 was "signed by only 10%", after what the Court
+of Claims called "the pattern of duress practiced by the Government on
+the starving Sioux"</td>
+<td>The court's award: the land's "fair market value" as of February 28,
+1877, with "interest, at the annual rate of 5%", "dating from 1877". The
+chapter says the money was refused and sits in an account; the opinion
+predates that, and a source for it is still to find</td>
+<td><strong>No figure entered.</strong> See findings 1 and 2</td>
+</tr>
+<tr class="even">
+<td>B2</td>
+<td>Gold taken by trespassing prospectors before 1877</td>
+<td>None</td>
+<td>Included in an earlier award "for the lands surrendered and for the
+gold taken", without interest. A later ruling held it was not a taking
+by the government and kept it out of the sum that bears interest</td>
+<td>No figure entered. Two takers, and the law gave two answers on who
+answers for the second</td>
+</tr>
+<tr class="odd">
+<td>B3</td>
+<td>The right to hunt in the unceded territories, given up under the
+same Act</td>
+<td>None</td>
+<td>Nothing</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>B4</td>
+<td>Rights of way across the reservation</td>
+<td>None</td>
+<td>Valued by the Commission, and held to be part of the taking</td>
+<td>No figure entered</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beside the rows.</strong></p>
+<ul>
+<li><em>The rations.</em> The 1877 Act promised subsistence rations in
+exchange. The Government argued it had "spent at least $43 million on
+rations for the Sioux (over the course of three-quarters of a century)".
+The Indian Claims Commission "decided that the Government had made no
+payments to the Sioux that could be considered as offsets". Under
+concept 4 a payment counts only against the cost it was set against;
+here a tribunal decided what the rations were for.</li>
+<li><em>What the opinion does not give:</em> the total with interest;
+the refusal; the balance today.</li>
+</ul>
+<p><strong>What held.</strong> The three tests of agreement, plainly.
+The government as a taker by its own act. Concept 4 on the rations.
+Concept 7's last sentence: who answers for the prospectors' gold was
+decided by law, and decided two ways under two statutes.</p>
+<p><strong>What strained or broke.</strong></p>
+<ol type="1">
+<li><strong>By its wording, the core would read the land as
+covered.</strong> Concept 1 counts "what the taker has paid or set aside
+toward each cost". Concept 3 lets a cost be covered "by what is set
+against it, or by the agreement of the person who bears it": either one.
+Money has been set aside toward this cost, by the taker, under a court's
+order. On the words alone the line reads covered, up to the sum set
+aside, whether or not the bearer accepts it. The chapter says the
+opposite, and so does the bearer. Choice 1 says the right not to bear a
+cost belongs to the person who would bear it; the wording of concept 3
+lets a taker discharge that right by paying, without consent. This is
+the difference the two sources noted for the core are said to draw (a
+right that changes hands only by consent, against a right that may be
+taken on paying compensation; Calabresi and Melamed, not yet read).</li>
+<li><strong>Who may say that a loss cannot be priced?</strong> Concept 6
+covers losses that "cannot be priced and cannot be undone". The note
+recorded with ruling 24 says "cannot be priced" means no sourced figure
+exists or can exist. Here a sourced figure exists: a court set one. The
+bearer says no sum is the price. On the note's test the line is priced
+and concept 6 does not apply. On the chapter's account it is the
+plainest case of concept 6 in the book. The core does not say whose word
+decides.</li>
+<li><strong>"Cannot be undone" does not fit either.</strong> A barrel
+burned is gone. This land is still there. The loss could be undone in
+kind, and that is what is asked. The ledger has money on one side and no
+row for return. Concept 3's "what is set against it" could carry it
+(ruling 7 widened the phrase from "money or repair"), but nothing says
+so.</li>
+<li><strong>The bearer is a nation, with its own rule for
+agreeing.</strong> The core says "the person who bears it", and ruling
+36 says agreement is personal and cannot be given for another. The
+treaty set a rule by which the bearers would agree together,
+three-fourths of the adult men. Ruling 35 kept "person" for now, with
+"whoever" on file. This case bears on that.</li>
+<li><em>Holding is an act.</em> Under ruling 23 a continuing act is
+split at the reading date. If holding the land is a continuing act, the
+ledger does not close in 1877, and part of it is a look ahead in which
+the act can still be decided. I record this and draw nothing from
+it.</li>
+<li><em>Two rules for carrying an old cost forward are now on file,</em>
+for step 4: the court's interest at five percent on a value at the date
+of the act, and Darity and Mullen's compound interest at four, five and
+six percent (stop 3). Whether the court's interest is simple or compound
+is not in the passages read.</li>
+<li><em>A difference from the chapter, for his redline.</em> Chapter 10
+on main says the Court "awarded roughly seventeen and a half million
+dollars, the land's 1877 value plus interest". In the opinion the land's
+value is $17.1 million and the interest runs on that; $17.5 million is
+the earlier award for land and gold together, without interest.</li>
+</ol>
+<p><strong>Is the chapter right that the framework cannot reach
+this?</strong> The ledger reaches most of the structure: the takers, the
+acts, the failed agreement, what was and was not paid. What it cannot do
+is put a figure on row B1 that the bearer would own. And on its present
+wording it risks doing something worse, which is to read the row as
+paid.</p>
+<hr />
+<h2 id="7-the-questions-in-the-order-i-would-put-them">7. The questions,
+in the order I would put them</h2>
+<p>One at a time. Each is a question about the core or about a
+convention. None is patched here.</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>The question</th>
+<th>Where it came from</th>
+<th>What turns on it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Can a taker cover a cost by setting money aside when the
+bearer refuses it?</strong> As worded, yes (concepts 1 and 3).</td>
+<td>Black Hills, findings 1 to 3</td>
+<td>Whether the core contradicts Chapter 10. It also decides what
+"covered" means in every case where money was paid without the bearer's
+consent</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Does each party in the chain owe only the costs its own act
+causes, or does the chain answer for every cost on the unit?</strong>
+Already open with him (observation 1).</td>
+<td>Norway, findings 1 and 3</td>
+<td>The Norway figure in the figure ledger, the appendix and three
+chapters' drafts. Under the core as ruled it is not Norway's debt</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Is a reserve tied to the unit, or to the act that causes the
+cost?</strong> Concept 7 says the unit. Ruling 23 points to the
+act.</td>
+<td>The crew, findings 1 and 2</td>
+<td>Whether the book's proposed instrument works at its high edge. As
+drawn in the appendix it leaves the crew unrescued</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>When the unknown is a payment, what does the floor
+mean?</strong> Concept 1 speaks only of unknown costs.</td>
+<td>Libby, finding 1; Norway, finding 4</td>
+<td>The template; and whether "the total is a floor" stays true</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>Does "someone bears it" include people who will never use
+the place?</strong></td>
+<td>The seabed, finding 1</td>
+<td>Whether the seabed, Europa and every loss of living things can be on
+the ledger at all</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>Is rent "saved" measured by what was deposited, or by what
+the savings are worth today?</strong></td>
+<td>Norway, finding 2</td>
+<td>Whether Norway covered its rent line in full. It is the
+carry-forward rule seen from the covered side</td>
+</tr>
+</tbody>
+</table>
+<p><strong>For step 4, not for a ruling yet:</strong> a death as a count
+or as money (Libby, finding 4); the cost of repair against the cost of
+harm (Libby, finding 2); one price year for sums paid over decades; the
+bond against the largest loss beside the reserve per unit (the seabed,
+finding 2).</p>
+<p><strong>For his redline, in publisher-facing text I did not
+touch:</strong> Chapter 10's sentence on the award (Black Hills, finding
+7); Chapter 9's drafts on the larger animals (the seabed, finding
+4).</p>
+<hr />
+<h2 id="8-the-five-cases-against-the-core-in-one-table">8. The five
+cases against the core, in one table</h2>
+<p>A first use of the form step 3 will take. <em>Held:</em> the concept
+did its work. <em>Open line:</em> it did its work and left a line open.
+<em>Strained:</em> it worked only with a convention the core does not
+state. <em>Broke:</em> the wording gives an answer the case cannot bear,
+or none.</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Libby</th>
+<th>Norway</th>
+<th>The seabed</th>
+<th>The crew</th>
+<th>The Black Hills</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The taker</td>
+<td>Held; more takers than the appendix names</td>
+<td>Strained: one party in four roles</td>
+<td>Held</td>
+<td>Held</td>
+<td>Held: a government by its own act</td>
+</tr>
+<tr class="even">
+<td>1. The severed cost</td>
+<td>Strained: an open payment</td>
+<td>Strained: an open payment</td>
+<td>Open line</td>
+<td>Held</td>
+<td><strong>Broke:</strong> reads a refused sum as cover</td>
+</tr>
+<tr class="odd">
+<td>2. How costs are found; the unit itself</td>
+<td>Held</td>
+<td>Strained: what "saved" means</td>
+<td>Strained: no person bears</td>
+<td>Held</td>
+<td>Held</td>
+</tr>
+<tr class="even">
+<td>3. What counts as covered</td>
+<td>Held</td>
+<td>Held; a government's agreement shown</td>
+<td>Strained: a body that acts for all</td>
+<td>Strained: the household</td>
+<td><strong>Broke:</strong> cover without consent</td>
+</tr>
+<tr class="odd">
+<td>4. No offsetting</td>
+<td>Held</td>
+<td>Held; removes the printed figure</td>
+<td>Held</td>
+<td>Held</td>
+<td>Held</td>
+</tr>
+<tr class="even">
+<td>5. Both ways; the reading date</td>
+<td>Strained: a continuing act</td>
+<td>Held</td>
+<td>Held</td>
+<td>Strained: act against unit</td>
+<td>Strained: holding</td>
+</tr>
+<tr class="odd">
+<td>6. Cannot be priced or undone</td>
+<td>Open line: a death</td>
+<td>Not reached</td>
+<td>Open line; the rule has nothing to weigh</td>
+<td>Open line</td>
+<td><strong>Broke:</strong> who says; and it could be undone</td>
+</tr>
+<tr class="even">
+<td>7. The commons bond</td>
+<td>Held</td>
+<td>Held</td>
+<td>Strained: no amount to reserve</td>
+<td><strong>Broke</strong> at the high edge</td>
+<td>Held on who answers</td>
+</tr>
+<tr class="odd">
+<td>Choice 4: each cost to the party whose act causes it</td>
+<td>Held</td>
+<td><strong>The open question</strong></td>
+<td>Held</td>
+<td>Held</td>
+<td>Held</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="9-sources-still-needed">9. Sources still needed</h2>
+<ul>
+<li>Libby: what the bankruptcy trust has paid to people in Libby; a
+total for the cleanup, read at the source.</li>
+<li>Norway: deposits to the fund by year; what burners have paid for
+carbon; the tonnage of carbon from production; the carbon tax's total
+receipts.</li>
+<li>The seabed: the state of the talks and the permit application, at
+the primary sources; what the draft rules say on liability and on
+payments.</li>
+<li>The Black Hills: a dated source for the refusal and for the balance;
+whether the court's interest is simple or compound.</li>
+<li>For question 1: Coase (1960) and Calabresi and Melamed (1972), both
+located and neither read.</li>
+</ul>
+</body>
+</html>
