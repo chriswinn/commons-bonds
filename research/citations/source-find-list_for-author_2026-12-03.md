@@ -3,7 +3,7 @@
 **Status:** internal. Written 2026-12-03 at the author's request, as one list to work from. It gathers what the
 sourcing rounds of that day could not reach or find, and the sources the core's open questions need.
 
-**How it relates to the other lists.** Detail on each item, and the 54 files a session did download, are in
+**How it relates to the other lists.** Detail on each item, and the 55 files a session did download, are in
 `source-status-list_for-author-pass_2026-12-03.md`. His standing library list is
 `tools/back-matter/library-list.md`; nothing here has been added to it, because that list takes a row only
 after every route has been tried and written down.
