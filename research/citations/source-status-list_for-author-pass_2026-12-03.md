@@ -120,6 +120,38 @@ Homestake mine (both pages have moved).
 | 21 | **A current, primary source for the account** | The Interior Department's Bureau of Trust Funds Administration; a Congressional Research Service report | Its terms and balance. The only source on file is a 2011 broadcast |
 | 22 | **The mining companies' profits or dividends from Black Hills gold** | Homestake Mining Company's history; U.S. Bureau of Mines yearbooks | What the takers gained, as against what the gold sold for |
 
+## Part 6. Added later on 2026-12-03: Cyprus and helium (a second bundle, `sources-bundle-2_cyprus-helium_2026-12-03.zip`)
+
+Extracts: `cyprus-1974_annan-plan-2004_verification-and-quotes_2026-12-03.md`; the helium hearings are section 28
+of the sourcing-pass extracts.
+
+| File in the bundle | What it is | How much was read | SHA-256 (first 16) |
+|---|---|---|---|
+| `UN_S-2004-437_SG-report-Cyprus_2004-05-28.pdf` | United Nations, Report of the Secretary-General on his mission of good offices in Cyprus, S/2004/437 | In part: about 14,000 words; the passages on property, the speech, the results and the conclusions | `a209561fab50e749` |
+| `ECHR_Loizidou-v-Turkey_merits_1996.pdf` | European Court of Human Rights, Loizidou v. Turkey (merits), 18 December 1996 | In part: paragraphs 46 and 47 | `39b8df2ebe0c2e37` |
+| `ECHR_Loizidou-v-Turkey_Article-50_1998.pdf` | The same case, just satisfaction, 28 July 1998 | In part: the damages paragraphs | `884a0d1f2bb27103` |
+| `ECHR_Demopoulos-v-Turkey_GC-decision_2010.pdf` | Demopoulos and Others v. Turkey, Grand Chamber decision, 1 March 2010 | In part: about 21,000 words; paragraphs 10–12, 40, 63–67, 106, 111–114 | `957637072b29d518` |
+| `Harvard-Gazette_2004-06_Papadopoulos-defends-No.html` | Harvard Gazette, June 2004, on President Papadopoulos's address of 1 June 2004 | Whole | `ecb8d227161d5c60` |
+| `Cyprus-PIO_The-Cyprus-Question_2024_p16.html`, `…_p17.html` | Republic of Cyprus, Press and Information Office, *The Cyprus Question* (2024), pages 16–17 | Whole (two pages of a 64-page booklet) | `85214b00d637fef8`, `8ecc4d02a697a4df` |
+| `Catsiapis-Constantinides_Cyprus-referendum_Hellenic-Studies.pdf` | Catsiapis and Constantinides, *Études helléniques / Hellenic Studies*; with the President's letter of 7 June 2004 as an annex | In part | `8719776edec344c2` |
+| `Bahcheli_Saying-Yes-to-EU-Accession_Cyprus-Review.pdf` | Bahcheli, *The Cyprus Review* | In part: the abstract and one passage | `9502a72b35cb4696` |
+| `Potier_2005_Chatham-House_Cyprus-stalemate.pdf` | Potier, Chatham House briefing paper, November 2005 | Downloaded; not read beyond a search; not quoted | `2b8e2bf42ab23ff1` |
+| `Campbell_2012-07-20_House-testimony_helium.pdf` | John Campbell, testimony to a House subcommittee, 20 July 2012 | In part | `50f7485a3601f085` |
+| `BLM_2013-07-11_House-testimony_helium.html` | Bureau of Land Management, statement to a House subcommittee, 11 July 2013 | In part | `08bd2e3cbc956e4f` |
+
+**For his pass, on Cyprus** (none of these was reached or found):
+
+| # | What | Where to look |
+|---|---|---|
+| 23 | President Papadopoulos's broadcast of 7 April 2004, in full | The Republic of Cyprus Press and Information Office; the Cyprus News Agency archive |
+| 24 | His letter to the Secretary-General of 7 June 2004, as a United Nations document | The UN Digital Library, Security Council documents for June 2004 |
+| 25 | The Annan Plan's own property annex (Annex VII) | The UN peacemaker database; annanplan.org is cited in the report |
+| 26 | A survey or exit poll of why people voted as they did, on each side | Cyprus university research centres; the journal article cites an exit poll without naming it |
+| 27 | A Turkish Cypriot leader's or voter's reasons in their own words | Press of April 2004; Mehmet Ali Talat's statements |
+| 28 | Recognition of the north, and the European Union's rules on trade with it | UN Security Council resolutions 541 (1983) and 550 (1984); the Union's Protocol 10 and its "Green Line" regulation |
+| 29 | Numbers displaced on each side, and what became of Turkish Cypriot property in the south | UN reports of 1974–75; the Republic's law on Turkish Cypriot properties |
+| 30 | The property commission's record since 2009 | The commission's own published statistics |
+
 ## Earlier sources
 
 Sources read before today are listed with their extracts in the other files of this folder, and the PDFs he
