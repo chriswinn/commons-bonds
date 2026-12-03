@@ -1,6 +1,6 @@
 # Register of working rules
 
-**Status:** PROPOSED 2026-12-03; being marked row by row (rows 1 to 3 marked). Internal. For the author to confirm or strike, one row at a time. Nothing
+**Status:** PROPOSED 2026-12-03; being marked row by row (rows 1 to 3 marked; **rows 4 to 12 parked unmarked at the author's direction, 2026-12-03:** most of what they concern is quarry under ruling 66, and he is leaving the appendix work to complete the core. Not struck and not confirmed. A row is raised again only when it bears on a decision in hand). Internal. For the author to confirm or strike, one row at a time. Nothing
 here is a new rule; each row records a rule sessions have been working under, where it came from, and how far
 it reaches. Kickoff step 6 (`tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`).
 
