@@ -2136,3 +2136,29 @@ present-day gap (session's memory, unverified).
     - **Rows 3.1 and 17.2 explained to him at his request** (the term-by-term translation; the sum-of-costs
       form); the session recommends both as read under ruling 58; he has not marked either.
 
+60. **The approach changes: the appendix is built from the core outward, cases first. APPROVED (2026-12-03).**
+    His words: "I approve the amended approach, write its kickoff for approval."
+    - **Why:** the sorting list asks of each piece of the old appendix whether it survives, which is not the
+      question of what the core needs; "three ways of counting" was never examined as an idea (the audit
+      checked formulas; the sorting list gave it a paragraph), and a chapter is given to calculating costs;
+      remarks and research notes had been taken as rules with outsized effect on the framework's shape.
+    - **His addition, which sets the order:** untested edge cases turned out to be the ones that had to work,
+      so every case study is run through the ledger.
+    - **The order:** (1) an inventory of every case, tagged with what makes it hard; (2) one pilot ledger in
+      full, to set the template; (3) a sketch ledger for every case, in one table marked handled, handled
+      with an open line, or fails; (4) a study of how costs are measured in established practice, aimed at
+      the gaps, including whether a sound form of several independent ways of counting exists; (5) full
+      sourced ledgers for a chosen set, with the formulas built and edge-tested; (6) a one-page register of
+      the rules sessions work under, for him to confirm or strike; (7) the appendix drafted from the core,
+      the old appendix as quarry, the sorting list as the final check.
+    - **A case that does not fit is a finding, never hidden:** the method changes, the limit is stated, or
+      the case is recorded as beyond the framework's reach. A gap in one of the seven concepts comes to him
+      as a question about the core.
+    - **Paused:** hard calls 3 to 8, and the open answer on the independence note (row 5.3; the session's
+      revised recommendation is to keep it as two or three sentences illustrating concept 5, with the
+      McDowell example corrected). **Rulings 57 to 59 stand.**
+    - **Working rule added at his request:** each recommendation states what the formula audit itself
+      recommended; the audit predates the slim core and recommends repairs, never whether a piece is needed.
+    - **Kickoff, PROPOSED and awaiting his approval:**
+      `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
+
