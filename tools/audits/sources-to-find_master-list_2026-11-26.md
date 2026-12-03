@@ -357,3 +357,10 @@ To find or request; nothing below has been read in full unless it says so. Conte
   on the page. **Still to get:** the page's ten FAQ answers and the meeting materials (collapsed in his copy;
   expand each before saving); the census tracts for both communities, then EPA's tract files, to check
   "approximately 30 per million."
+
+**Added 2026-12-03 (for choice 1, the premise; parked thought in the core-sentences report):** Calabresi and
+Melamed, "Property Rules, Liability Rules, and Inalienability: One View of the Cathedral," *Harvard Law Review*
+85 (1972): 1089. Not read. Free copies located and not opened (Yale Law School's open repository;
+cyber.harvard.edu/openlaw). A session can try to open and read it; no library request needed unless both
+refuse. Coase (1960), requested above, serves the same passage.
+

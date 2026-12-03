@@ -2028,3 +2028,45 @@ not end if the taker no longer exists") as well as the bond sentence.
       "for the sorting list" in this report and the handoffs v1.0.6 to v1.0.16.
     - **Not promised:** how long it takes. Pass 1 shows the real size.
     **Next:** pass 1, in a new session.
+
+### The sorting list, pass 1: rulings and parked items (begun 2026-12-03)
+
+57. **Hard call 6: Theorem 10.3 (abundance masking) is CUT (2026-12-03).** His words: "Ok cut section 10.3."
+    Row 1.8b (the formal threshold statement in Definition 1.8) rested on the theorem and goes with it. The
+    idea stays where it already is, in concept 2 ("While a commons is plentiful, using it seems to cost
+    nothing"). Reasons discussed: the theorem's conclusions restate its assumption; its cost function is not
+    defined at or below the threshold, where the cases of interest were placed; the threshold is never defined
+    for a real resource; two of its assumptions contradict each other (formula audit A1). **Not ruled:** the
+    session's proposal of one sentence of motivation in the economic translation. A ruling on the sorting
+    list only; nothing is applied to the appendix.
+
+**Parked thought, noted at his instruction (2026-12-03; NOT a ruling).** His phrase for a theme he sees running
+through the book: **"the right to take against the right not to bear a cost."** His observation: choice 1 is
+close to an ethics statement, and the natural opposing view is that a party able to take without paying is
+free to take, unless and until the bearers can force the debt to be paid. Session's reply: every accounting
+of costs rests on such a premise (cost-benefit analysis has its own); this is choice 1 seen more fully, not
+a seventh choice; the framework's addition is that in its cases the two sides cannot bargain (the four kinds
+of distance), so in practice the right sits with the taker. Session's suggestion: nothing more in the core;
+two or three sentences of prior art in the economic translation once the sources are read; no new apparatus
+in the chapters (a named thread is a question for his redlines and the proposal overview).
+**The two sources, searched 2026-12-03; neither has been read for this project, so neither is to be leaned on
+in text yet:**
+- Coase, Ronald H. "The Problem of Social Cost." *Journal of Law and Economics* 3 (October 1960): 1–44.
+  Already in the bibliography and already requested from the library (2026-11-26). JSTOR stable 724810; the
+  University of Chicago Law School's Coase memorial page offers a PDF (not opened). The bibliography entry
+  says the appendix should engage Coase's careful argument, not the simplified reading.
+- Calabresi, Guido, and A. Douglas Melamed. "Property Rules, Liability Rules, and Inalienability: One View of
+  the Cathedral." *Harvard Law Review* 85, no. 6 (April 1972): 1089 (start page confirmed by search; issue,
+  month and end page are from the session's memory and unverified). New to the project. Free copies located,
+  not opened: Yale Law School's open repository (openyls.law.yale.edu) and cyber.harvard.edu/openlaw.
+  What it is said to offer (from the search summary, not from the article): a right protected by a property
+  rule (it changes hands only by consent), by a liability rule (it may be taken on paying a set
+  compensation), or made inalienable. Choice 1 reads as the right placed with the bearer and protected by
+  either of the first two.
+
+**Flag for a discussion, at his instruction (2026-12-03; NOT a ruling): a better name than "the taker."** He
+wants a name for the wider role (a party that takes, or acts, without paying the costs its act causes), which
+"rent seeker" names only narrowly and which "the taker" has been standing in for. To take up at hard call 8
+(the names). Bears on ruling 25 (the taker defined) and on the open question, held for Darity, of whether the
+definition should include those who benefit.
+
