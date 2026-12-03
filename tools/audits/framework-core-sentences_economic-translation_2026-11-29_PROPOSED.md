@@ -2070,3 +2070,11 @@ wants a name for the wider role (a party that takes, or acts, without paying the
 (the names). Bears on ruling 25 (the taker defined) and on the open question, held for Darity, of whether the
 definition should include those who benefit.
 
+**Standing instruction from the author (2026-12-03), recorded as given:** "anywhere the framework or book needs
+a formula or other evidence to support it I would ask that you raise it and for us to generate / create it."
+He also asked whether the session's recommendations still hold if "no formula of the framework's own" is not
+treated as a rule. Read: that phrase was ruled for one line (the unit itself, note to concept 2); it is not a
+general ban. A formula is cut because it is wrong, unsourced or does no work, not because the framework may
+have none. Sessions raise each place where a formula or a piece of evidence is needed, and it is then built
+with him and tested at its low edge, middle and high edge (his standard of 2026-11-28).
+
