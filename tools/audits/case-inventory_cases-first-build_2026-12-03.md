@@ -167,6 +167,9 @@ These are observations for step 3 to test. They are not rulings, and no case is 
    covered (this is ruling 5 and concept 4 as they stand). The "forward" label reads to him as an error in
    the appendix. **One question is open with him:** whether each party in the chain owes only the costs its
    own act causes (the core as ruled) or the whole chain answers for every cost on the unit.
+   His answer, 2026-12-03: he leans to the core as ruled but sees it as open to attack; **marked to ponder and
+   possibly to raise with Darity**, with what Darity and Mullen have written on who owes, in
+   `tools/audits/darity-open-question_taker-as-role_2026-11-30_DRAFT.md` (flag of 2026-12-03). Not ruled.
 2. **Collective agreement.** Norway (4149), S1 and S5 count a choice made by a community or a state as the
    bearers' agreement. Ruling 36 does not.
 3. **A bearer who is no one else.** The commute (W2) has a bearer who is the taker's later self; S6 and S7

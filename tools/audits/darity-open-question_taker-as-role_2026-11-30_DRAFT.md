@@ -90,3 +90,45 @@ correctly in his and Mullen's account; whether it holds up to carry past harm fo
 books; whether the name "reparations bond" fits their program; and two passages for close reading (the pricing
 of coerced labor; slavery in Chapter 1). The question above follows from the second of those: the debt is kept
 on the books, and the new question is who answers for it.
+
+## Flag added 2026-12-03 (author's instruction): to ponder, and possibly to raise with Darity
+
+**Not a ruling and not text for the message.** The author's words: "I'm tempted to say, 'Each party owes only
+the costs its own act causes' however that just sounds like an attack vector." He asked for it to be marked as
+useful to ponder and possibly to bring up in conversation.
+
+**The question.** Along a unit's life many parties take, handle, sell and use it. Does each owe only the costs
+its own act causes (the core as ruled: ruling 25, choice 4), or does the whole chain answer for every cost on
+the unit? The worry: a rule of "only your own act" lets each party point at the next, and leaves a cost unowed
+when the party whose act caused it is gone, cannot pay, or cannot be singled out.
+
+**What the core already says against that worry:** the debt does not end if the taker no longer exists; the
+ledger still shows who bears the cost and who holds what was gained; who answers "then, or alongside the
+taker," is decided by law and politics (concept 7). So the core charges by act and leaves joint answerability
+open. It does not say the rest of the chain is clear.
+
+**What Darity and Mullen have written that bears on it** (all from extracts already on file in
+`research/citations/library-uploads_extracts_2026-11-24.md`, *From Here to Equality*, second edition; print
+pages to be confirmed against one edition before any use):
+
+- They bill the government, not each actor: "The invoice for reparations must go to the nation's government.
+  The U.S. government, as the federal authority, bears responsibility for sanctioning, maintaining, and
+  enabling slavery, legal segregation, and continued racial inequality."
+- They set a design that draws on the institutions that profited second: "we view public responsibility as
+  paramount, since the federal government established and maintained the legal structure and pattern of
+  enforcement that enabled private actors to engage in racist practices with impunity."
+- They reject collecting actor by actor: "Laissez-faire or *piecemeal reparations* may assuage individual guilt
+  but cannot meet the collective national obligation."
+- Their outline of chapter 3 says justice must identify "not only the perpetrators of racial harm but also
+  those who gained from the harm—whether or not they inflicted it."
+- Darity, Craemer, Berry and Francis (2024): redress is owed by "the culpable party or their successors."
+
+**Session's reading, to be checked with him and not stated to him as his view:** for the case they address,
+their answer is neither "each for its own act" nor "the whole chain." It is the party that authorized and
+enforced the taking, with those who gained named beside the perpetrators. That is the party the core now
+leaves to "law and politics" (ruling 13) and the question the author is already holding (whether the taker
+includes those who benefit).
+
+**This also settles two items listed above as "from the session's memory only":** that the book holds the
+federal government to be the party that owes, and that it does not count piecemeal payments as reparations.
+Both are in the filed extracts, in their words, as quoted here. Pages still to be pinned.
