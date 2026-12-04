@@ -90,10 +90,11 @@ decide choices not yet made. A dedicated literature-positioning session is PROPO
 `tools/workstream-handoffs/literature-positioning-session-kickoff_2026-12-04_PROPOSED.md`.
 (8) **He reads Calabresi first** (his words: decisions from it "might affect how we sit adjacent to the existing
 literature"). Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-04_v1.0.31.html`.
-(9) **At his request, while he reads the article:** Calabresi and Melamed set against the core, with eight areas
-to decide on agreement and price (a report, PROPOSED; nothing applied; no ruling):
-`tools/audits/calabresi-melamed_against-the-core_agreement-and-price_2026-12-04_PROPOSED.md`. First to him:
-decisions 1 to 3 (does payment cover without the bearer's yes; who sets the figure; a yes before against a yes after).
+(9) **NEXT SESSION (his instruction, 2026-12-04): a dedicated session on Calabresi and Melamed.** It reads the
+article blind, writes its own list of what has to be decided, then compares that with the first session's list,
+then discusses and decides with him. Kickoff, which says what stays sealed until the comparison:
+`tools/workstream-handoffs/calabresi-discussion-session-kickoff_2026-12-04.md`. **Do not open the first
+session's report or extracts before the kickoff says to.** The literature session runs after it.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
