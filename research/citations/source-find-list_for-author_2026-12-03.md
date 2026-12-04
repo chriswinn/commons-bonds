@@ -12,6 +12,9 @@ after every route has been tried and written down.
 
 **"First"** marks the ten to do if time is short.
 
+**Corrected 2026-12-04:** two rows in part A listed things he already holds (Darity and Mullen, chapter 13 and
+the Introduction; Ostrom, pp. 90–91). Both rows now say so.
+
 ## A. For the core (the ideas, not the numbers)
 
 | First | Source | Where | What it settles |
@@ -19,8 +22,8 @@ after every route has been tried and written down.
 | First | Calabresi and Melamed, "Property Rules, Liability Rules, and Inalienability: One View of the Cathedral," *Harvard Law Review* 85 (1972) | Yale Law School's open repository; Harvard's cyber.harvard.edu | Who sets the price of a cost, and whether a right can be taken on payment without consent (his remarks of 2026-12-03) |
 | First | Hardin, "The Tragedy of the Commons," *Science* 162 (1968): 1243–1248 | science.org; the school library | His own words on the remedies, for the Chapter 3 paragraph on the moratorium |
 | | Coase, "The Problem of Social Cost," *Journal of Law and Economics* 3 (1960) | Already requested from the library (2026-11-26) | The right not to bear a cost (choice 1) |
-| | Ostrom, *Governing the Commons* (1990) | The school library | A real commons that reads covered by its users' agreement. The ruling asks for a case from the book; only her Nobel lecture has been read |
-| | Darity and Mullen, *From Here to Equality*, chapter 13 and the Introduction | He may already hold it | Page numbers still owed; and whether they address who must accept the figure |
+| | Ostrom, *Governing the Commons* (1990): **the case chapters only** (chapter 3, the long-enduring commons) | The school library | **He already holds pp. 90–91** (the table of design principles; his photographs, extracts filed 2026-11-25). Still wanted: one of her cases told in full, for a real commons that reads covered by its users' agreement |
+| | Darity and Mullen, *From Here to Equality*, chapter 13 and the Introduction | **He already holds both; nothing to find** (2nd ed. Kindle screenshots, 2026-11-25 and 11-26; extracts filed in `library-uploads_extracts_2026-11-24.md`) | A session's job, not his: re-read the filed extracts on who must accept the figure. The Introduction's passage on atonement ("conditions of forgiveness that are acceptable to the victims"; "no existing mechanism" for a collective agreement; restitution chosen because it has "clear metrics") bears on it directly. Printed page numbers for chapter 13 are still owed and need a print copy only if the book cites by page |
 | | Mullen, Richardson, Bassett and Darity, *BMJ Global Health* (2026) | The journal's site | Life expectancy as "an alternative summary measure" |
 | | United Nations General Assembly, *Basic Principles and Guidelines on the Right to a Remedy and Reparation* (2005) | un.org | "Restitution" against "compensation"; only an introductory note has been read |
 
