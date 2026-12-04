@@ -8,7 +8,7 @@
 
 | File as uploaded | What it is | Bytes | SHA-256 | Read |
 |---|---|---|---|---|
-| `100017368.pdf` | Not identified. 87 MB; Drive returns no text (probably a scan) | 86,935,058 | none (not downloadable) | Not readable by a session |
+| `100017368.pdf` | EPA Region 8, *Third Five-Year Review Report for Libby Asbestos Superfund Site, Lincoln County, Montana* (signed 16 June 2025; 149 pages); EPA document 100017368. Identified by the author | 86,935,058 | `7191ff20b7d7f0477396b7719cc01bbf135c5bce4ce0b2f0bf559b52ba335b71` (taken from EPA's own copy at `semspub.epa.gov/work/08/100017368.pdf`, fetched by a session 2026-12-04; the same size in bytes as his file, which a session cannot download) | Searched whole for any cost figure; not read whole. Much of it is scanned and the text layer is poor |
 | `1266267.pdf` | EPA/USACE, Libby Operable Unit 1, *Final Remedial Action Report* (8 July 2013); EPA document 1266267 | 40,330,891 | none (not downloadable) | Over the 10 MB limit: not downloaded, no fingerprint. Text read through Drive; searched for cost figures |
 | `1563014.pdf` | EPA/USACE, Libby Asbestos Superfund Site, Former Export Plant (Operable Unit 1), *Operations and Maintenance Plan*, Rev. 1 (Aug. 2015); EPA document 1563014 | 9,687,567 | `15a721195a8069df489626ab67732b4965d2fc01df02b75cefab134d882a9b26` | Searched for cost figures only |
 | `1563016.pdf` | The same site and unit, *Institutional Control Implementation and Assurance Plan*, Rev. 1 (Aug. 2015); EPA document 1563016 | 5,706,894 | `e47c63310af39331da4b9a488957731795ab346a6ee4f33492f5cfafa109616a` | Identified only |
@@ -73,6 +73,8 @@ Executive summary: the price "is set not by current market conditions but by the
 
 All four readable Libby files concern Operable Unit 1, the former export plant. None gives a total for the site. The remedial action report gives that unit's 2011–12 earthwork at $2,813,190 actual against $3,467,000 projected. The operations plan says: "From the settlement fund, 11 million dollars was placed into a separate interest-bearing account that will be used to help pay for future O&M for the entire Superfund site. Currently, the funds in that account are nearly $11.8 million." **The ledger's "more than $600 million" is still unseen at a source.**
 
+**The third five-year review (2025) does not give it either.** A search of all 149 pages found no dollar figure for the cleanup. Its checklists mark operation-and-maintenance cost records "Unavailable". A five-year review assesses whether the remedy still protects people; it is not where EPA reports spending. The find-list pointed there in error. The total is more likely in an EPA press release or the site's profile page, or in EPA's cost-recovery filings against W.R. Grace; a session can look.
+
 ### 2.4 Ogoniland: the figure appears second-hand
 
 *Oil Spill Intelligence Report* (2011): the UNEP report "estimates that proper cleanup and remediation will take more than 30 years and at least US $1 billion. Residents of Ogoniland are disappointed in the report, claiming that these figures are low". This is a trade newsletter reporting UNEP, not UNEP. The UNEP report itself is still wanted. The 2021 journal article gives no cost figure.
@@ -91,7 +93,7 @@ The *Lakota Times* piece is on Docket 74 (the 48 million acres outside the reser
 
 **Found:** Calabresi and Melamed; Hardin; the helium report (whole); the Annan Plan in the UN's copy. Zhang and others was already held.
 
-**Still missing from the ten marked first:** a total for Libby's cleanup; the UNEP Ogoniland report itself; the quantity of Black Hills gold; the Indian Claims Commission's findings in docket 74-B; a survey or exit poll of the 2004 vote.
+**Still missing from the ten marked first:** a total for Libby's cleanup (not in the five-year review; a session will look elsewhere); the UNEP Ogoniland report itself; the quantity of Black Hills gold; the Indian Claims Commission's findings in docket 74-B; a survey or exit poll of the 2004 vote.
 
 **Still missing from the rest:** everything else on the list (Coase 1960, on library request; Ostrom's case chapters; the *BMJ Global Health* paper; the UN Basic Principles; and the ledger, Black Hills and Cyprus items).
 
@@ -105,7 +107,7 @@ A session's suggestions. Nothing was deleted; a session cannot delete his upload
 | `Interlibrary Loan - Draft.pdf`; `library-requests_by-chapter-and-priority_2026-11-26.pdf` | Move out | Working papers, not sources; the form carries his personal details |
 | `EBSCO-FullText-12_03_2026-2.pdf` | Tentative delete | A badly scanned trade paper; its one relevant item is a news brief that the other newsletter covers legibly |
 | `1563014.pdf`, `1563016.pdf`, `1925086.pdf`, `1266267.pdf` | Tentative delete, after noting the two facts in 2.3 | One small unit of the Libby site; none answers the open question |
-| `100017368.pdf` | He should say what it is | 87 MB; a session cannot open it |
+| `100017368.pdf` (the third five-year review) | Keep | The current official account of the site, even though it carries no cost figure |
 | `Cyprus' Elections | Council on Foreign Relations.pdf` | Tentative delete | A 2006 backgrounder; nothing in it that the journal articles on file do not cover better. Not read whole |
 | `Σχέδιο-Ανάν-εδαφικές-αναπροσαρμογές.pdf` | Keep only if the maps matter | Territory, not property |
 | `EBSCO-FullText-12_03_2026.pdf` (the oil spill newsletter) | Keep until the UNEP report is in hand | A lead to the figure, not a source for it |
