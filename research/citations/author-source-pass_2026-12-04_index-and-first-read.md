@@ -30,7 +30,7 @@
 | `executive-summary.html` | "Greek Cypriot Public Opinion on the Cyprus Issue," executive summary, July 2026 survey (saved web page) | 2,501 | `139e63558d5fa9dc9113537c27716f6eb3a93d3286d18d82dd36a4a0622e0afa` | Read whole (short) |
 | `integrated-research-report.html` | The same survey, "Integrated Research Report: Substance, Process and Intercommunal Relations," July 2026 (saved web page) | 4,605 | `86b41c8dfc18f972798dfff227c61c9ce870d42ff8cc3221bfdf507a3ab3c534` | Opening read |
 | `metals-16-00254-v2.pdf` | Sánchez Piloto, Espinosa and Botelho Junior, "Environmental Impact of Extraction of Rare Earth Elements from Primary Sources and NiMH Batteries: A Literature Review," *Metals* 16 (2026): 254 | 2,299,968 | `eb0527e9fefd809bf38d8bc18f839b102913b100f67717da63a42b2b2475719c` | Identified only |
-| `Σχέδιο-Ανάν-5.pdf` | The Annan Plan of 31 March 2004 in Greek (75 pages; the text layer is mis-encoded) | 255,984 | `aaa05057a2d93b5ace4b3df2eab39d46b3d3693c4a9e4446428f170305affaaf` | The Annan Plan of 31 March 2004 in Greek (75 pages; the text layer is mis-encoded) |
+| `Σχέδιο-Ανάν-5.pdf` | The Annan Plan of 31 March 2004 in Greek (75 pages; the text layer is mis-encoded) | 255,984 | `aaa05057a2d93b5ace4b3df2eab39d46b3d3693c4a9e4446428f170305affaaf` | Identified from its first page only |
 | `Σχέδιο-Ανάν-εδαφικές-αναπροσαρμογές.pdf` | Annan Plan, territorial adjustments: four scanned pages with no text layer (maps, by the title) | 498,418 | `387e166b63b552505f6efef77b6e12fa13c8ee1982c8bc4d552e0588b4949bf0` | Not readable as text |
 
 **The helium report** (National Research Council, *Selling the Nation's Helium Reserve*, National Academies Press, 2010), in thirteen files as the library's e-book platform issues them:
