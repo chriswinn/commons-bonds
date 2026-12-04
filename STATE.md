@@ -81,6 +81,13 @@ ruling, or a go-ahead to draft the EPA records request.
 whether the search is exhausted. Guidance found and filed:
 `research/citations/referee-and-peer-review-guidance_extracts_2026-12-04.md` (referee practice in economics; the
 university presses' peer review handbook; the economics association's data policy). No standard adopted yet.
+(7) **Direction he agreed, same day (his words: "I like this path and goal … it seems to fit the direction we
+are already headed in"; not numbered as a ruling until he says so):** the Technical Appendix carries the
+referee-facing work (the literature question and the framework-to-cases question); the book stays for its
+readers and is written so no referee can fault it. **His constraint:** the framework must stay usable by "an
+individual, family, community, colony, company, country or civilization", both to settle existing costs and to
+decide choices not yet made. A dedicated literature-positioning session is PROPOSED:
+`tools/workstream-handoffs/literature-positioning-session-kickoff_2026-12-04_PROPOSED.md`.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
