@@ -101,6 +101,29 @@ and fingerprints of the re-rendered files are unchanged; only the `_v2` was remo
 **One file is for him to upload:** the *Cyprus Mail*'s copy of the Annan Plan (30 MB, over the limit). The ATAA
 copy of the same text is in the folder.
 
+**The author's own upload, 2026-12-04 (about 02:33 UTC).** He uploaded his whole source folder from his computer:
+94 files (52 PDFs, 37 saved web pages as `.html`, 5 data archives). The folder then held 149 files. A session
+listed all of them and checked for duplicates.
+
+- **Eleven exact duplicates.** Each is his copy, with ` (1)` in its name, of a PDF a session had already uploaded.
+  All eleven were downloaded and compared: byte for byte identical to the session's copy. They are the `(1)`
+  copies of: Bahcheli; Campbell (helium testimony); Catsiapis and Constantinides; Demopoulos; Loizidou 1996;
+  Loizidou 1998; Jonung; the LAED order; the Montana DEQ report; Potier; UN S/2004/437.
+- **A session could not delete them.** The Drive connection can change only files it uploaded itself; Drive marks
+  every file he uploaded as not removable by it. The session's copies carry the index's names, so those were
+  kept and the eleven `(1)` copies are left for him to delete.
+- **No other exact duplicates:** no two other files share a size.
+- **Same source in two forms, both kept:** the 37 `.html` files are the saved pages themselves; the 37 PDFs a
+  session made are prints of them. The `.html` is the evidence (its fingerprint is in the PDF's banner).
+- **A third copy of the Annan Plan:** `annanplanmarch302004.pdf` (1,226,958 bytes; 182 pages; made from Word on
+  1 April 2004; SHA-256 `a1814fe181c854933994a4764be0979aa50f4f18b7800711a5ec6f16a279242f`). It opens "31 March
+  2004, The Comprehensive Settlement of the Cyprus Problem" and carries the property provisions. **Where he got
+  it is not recorded;** if it is the United Nations' own copy it closes a find-list item.
+- **In his upload and not yet in the table below** (to be identified and recorded): `oct14.pdf` (the NBER Digest,
+  October 2014, 6 pages); `amsterdam-portrait.pdf`; `2026-04-21-Menhaden-Petition.pdf`; the Maryland Matters
+  article; `The Problem of Justice Between Generations_….pdf`; `The Swedish Trade Union Confederation - The
+  Collective Agreement.pdf`; `Interlibrary Loan - Draft.pdf`. Some may be on file under another name.
+
 **What the test also showed.**
 
 - **Uploads from a session are limited to 10 MB.** A 30 MB file (the *Cyprus Mail*'s copy of the Annan Plan) was
