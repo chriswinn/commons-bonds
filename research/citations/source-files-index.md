@@ -129,11 +129,15 @@ listed all of them and checked for duplicates.
   article; `The Problem of Justice Between Generations_….pdf`; `The Swedish Trade Union Confederation - The
   Collective Agreement.pdf`; `Interlibrary Loan - Draft.pdf`. Some may be on file under another name.
 
+**The author's source pass, later on 2026-12-04:** 52 more files. Each is listed, with its fingerprint and a
+first read, in `author-source-pass_2026-12-04_index-and-first-read.md`. The folder then held 190 files; he had
+deleted the eleven duplicates and the one-page Zhang print.
+
 **What the test also showed.**
 
 - **Uploads from a session are limited to 10 MB.** A 30 MB file (the *Cyprus Mail*'s copy of the Annan Plan) was
-  refused and nothing was uploaded. Files over 10 MB he uploads himself; a session can still download and
-  fingerprint them.
+  refused and nothing was uploaded. Files over 10 MB he uploads himself. **Corrected 2026-12-04:** downloads are
+  limited to 10 MB as well, so a session cannot fingerprint such a file; it can sometimes read its text.
 - A download arrives as a file on the session's disk, not as text in the conversation, so large files can be
   checked without cost.
 - Drive's own record of a file gives its size and not a checksum. So the check is: the size Drive reports on

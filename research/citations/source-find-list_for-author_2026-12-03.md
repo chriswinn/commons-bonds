@@ -15,6 +15,10 @@ after every route has been tried and written down.
 **Corrected 2026-12-04:** two rows in part A listed things he already holds (Darity and Mullen, chapter 13 and
 the Introduction; Ostrom, pp. 90–91). Both rows now say so.
 
+**After his pass of 2026-12-04:** found: Calabresi and Melamed; Hardin; the helium report; the Annan Plan (UN copy).
+What is still missing, and what the new files do and do not settle, is in
+`author-source-pass_2026-12-04_index-and-first-read.md`, part 3.
+
 ## A. For the core (the ideas, not the numbers)
 
 | First | Source | Where | What it settles |
