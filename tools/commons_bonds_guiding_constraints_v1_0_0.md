@@ -3,6 +3,7 @@
 **Date:** 2026-04-22
 **Version:** 1.0.0
 **Status:** Proposed — awaiting ratification at session close.
+**FLAGGED FOR REVISION 2026-12-04 (author's instruction).** This file predates the core of 2026-12-02 and is quarry (ruling 66) until revised. The §1.1 anchor sentence is kept and is for review (labor lawyer or restitution lawyer; the term it names). See STATE.md.
 **Supersedes:** none — first version of this document.
 **References (canonical sources):** `commons_bonds_book_scope_v1_0_3.md` §7 and §8 (primary source); `commons_bonds_rigor_protocol_v1.3.0.md` §8 (Group D) and §9 (Group E) (test implementation); Publishing Strategy document (Apr 18, 2026) for agent / publisher / tactical specifics beyond the cascade structure captured here.
 

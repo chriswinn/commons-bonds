@@ -50,6 +50,16 @@ handoff checks whether it still fits and flags it to the author if not. It retur
 than his approval of the appendix draft (kickoff step 7), and is retired or rewritten once the appendix and
 every chapter are on the list.
 
+**▸ FLAGS FROM THE SETTINGS REVIEW (2026-12-04; his instructions; not decisions):**
+(1) **The AIT block is dropped from his settings** (the taxonomy, the two-path test, the merger gate, the
+primitiveness gate); register of working rules, row 5. (2) **The guiding-constraints file is to be revised:**
+`tools/commons_bonds_guiding_constraints_v1_0_0.md` predates the core and still reads "Proposed". His settings no
+longer point to it until it is revised; sessions do not treat it as current. (3) **The success anchor is kept and
+is for review:** "thirteen or more years from now, a labor lawyer uses 'severed cost' in a brief or in open court
+and the judge does not need it explained". His question: should it be a restitution lawyer? A session also notes
+the sentence names "severed cost", and ruling 47 names the four terms a reader carries away; check the term when
+the anchor is reviewed.
+
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
 window (from about 14 December) is built around November chapter drafts written from pre-core briefs. Before
