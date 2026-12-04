@@ -23,7 +23,7 @@
 | `EBSCO-FullText-12_03_2026.pdf` | *Oil Spill Intelligence Report*, an issue of late 2011 (four pages; exact date not on the pages read); item "UN Reports on Oil Pollution in Nigeria" | 67,778 | `41efeca4ac80ba4cb3591b78235cc8a98ea267bc8a4d4faaf21bab5189971979` | Searched; passage below |
 | `Hardin-TragedyCommons-1968.pdf` | Hardin, "The Tragedy of the Commons," *Science* 162(3859) (13 Dec. 1968): 1243–1248 (JSTOR copy) | 1,254,233 | `84290e55635af9b620f0d84cc96ae7dfca62a9db84d99f5622b64fc6debdceaa` | Searched for the remedies; passages below. Not read whole |
 | `Intercommunal_Relations_Public_Workbook.xlsx` | The same survey: public workbook, intercommunal relations | 5,821 | `3fd2f4e9f65b37d8611b9295bdd38df4a455ef6561be2041cfcefd1007486d52` | same |
-| `NYRB_Architecture-and-Its-Residue_cover-letteressay_read-through_2026-11-02.pdf` | **Not a source:** the author's own essay and cover letter, a read-through print of 2026-11-02 | 171,216 | `f9d4b337ffb31a0aae422953c8f99ee1db30de2ab1e652f0e7f3a0e8c937b1d0` | n/a |
+| `NYRB_Architecture-and-Its-Residue_cover-letteressay_read-through_2026-11-02.pdf` | **Not a source:** the author's own essay and cover letter, a read-through print of 2026-11-02 | 171,216 | `f9d4b337ffb31a0aae422953c8f99ee1db30de2ab1e652f0e7f3a0e8c937b1d0` | n/a. **Moved out by the author, 2026-12-04** |
 | `PolicyTalks: The pragmatists who could decide a settlement - Policypress.pdf` | Policypress, "PolicyTalks: The pragmatists who could decide a settlement," interview with Charis Psaltis and Neophytos Loizides, 23 Nov. 2026 (print of the web page) | 1,055,246 | `c50941db497243ad5f649d55fd10d95b89415b4d90d01a4bad9bec3e5bdc346f` | Opening read |
 | `Process_Public_Workbook.xlsx` | The same survey: public workbook, process | 4,887 | `186badb0b43efc5d4ac86f8fad7e4389ea15fedcc6709c21d84b554f52ea6f62` | same |
 | `Substance_Public_Workbook.xlsx` | The same survey: public workbook, substance | 6,170 | `175fea3f6f231bceec0104bfb9be01e25aa8c1daa92b8167d2581328fa2cf532` | same |
@@ -99,16 +99,16 @@ The *Lakota Times* piece is on Docket 74 (the 48 million acres outside the reser
 
 ## 4. Keep, or a tentative delete list
 
-A session's suggestions. Nothing was deleted; a session cannot delete his uploads.
+A session's suggestions. Nothing was deleted; a session cannot delete his uploads. **The rule adopted 2026-12-04:** keep any file from which a fact has been recorded; a file is a candidate for deletion only if nothing has been taken from it.
 
 | File | Suggestion | Why |
 |---|---|---|
-| `NYRB_Architecture-and-Its-Residue_…read-through_2026-11-02.pdf` | Move out of the Sources folder | His own draft, not a source |
-| `Interlibrary Loan - Draft.pdf`; `library-requests_by-chapter-and-priority_2026-11-26.pdf` | Move out | Working papers, not sources; the form carries his personal details |
+| `NYRB_Architecture-and-Its-Residue_…read-through_2026-11-02.pdf` | Move out of the Sources folder | His own draft, not a source. **Moved out by the author, 2026-12-04** |
+| `Interlibrary Loan - Draft.pdf`; `library-requests_by-chapter-and-priority_2026-11-26.pdf` | **Stay in the folder** (the author's decision, 2026-12-04) | Working papers, not sources. Sessions need to reach the loan form and he has no other shared place for it. The folder is private. Nothing from the form is copied into the repository |
 | `EBSCO-FullText-12_03_2026-2.pdf` | Tentative delete | A badly scanned trade paper; its one relevant item is a news brief that the other newsletter covers legibly |
-| `1563014.pdf`, `1563016.pdf`, `1925086.pdf`, `1266267.pdf` | Tentative delete, after noting the two facts in 2.3 | One small unit of the Libby site; none answers the open question |
+| `1563014.pdf`, `1563016.pdf`, `1925086.pdf`, `1266267.pdf` | **Keep** (changed 2026-12-04 at the author's prompting) | Facts from them are recorded in 2.3. A fact that may reach the book needs its source on hand |
 | `100017368.pdf` (the third five-year review) | Keep | The current official account of the site, even though it carries no cost figure |
 | `Cyprus' Elections | Council on Foreign Relations.pdf` | Tentative delete | A 2006 backgrounder; nothing in it that the journal articles on file do not cover better. Not read whole |
-| `Σχέδιο-Ανάν-εδαφικές-αναπροσαρμογές.pdf` | Keep only if the maps matter | Territory, not property |
+| `Σχέδιο-Ανάν-εδαφικές-αναπροσαρμογές.pdf` | Keep only if the maps matter | Territory, not property. **Moved out by the author, 2026-12-04** |
 | `EBSCO-FullText-12_03_2026.pdf` (the oil spill newsletter) | Keep until the UNEP report is in hand | A lead to the figure, not a source for it |
 | Everything else new | Keep | Each either answers a find-list item or bears on an open question |
