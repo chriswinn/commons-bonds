@@ -88,6 +88,8 @@ readers and is written so no referee can fault it. **His constraint:** the frame
 individual, family, community, colony, company, country or civilization", both to settle existing costs and to
 decide choices not yet made. A dedicated literature-positioning session is PROPOSED:
 `tools/workstream-handoffs/literature-positioning-session-kickoff_2026-12-04_PROPOSED.md`.
+(8) **He reads Calabresi first** (his words: decisions from it "might affect how we sit adjacent to the existing
+literature"). Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-04_v1.0.31.html`.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
