@@ -235,3 +235,10 @@ reviewer needs in order to check a claim is the citation, the page and the words
 
 **Earlier files of the same kind, for completeness:** Butler (2010), the author's printout in Drive ("Readings
 2"); the CBO household-income tables (2026-11-24, Chapter 1 session). Add rows when their fingerprints are taken.
+
+**Check of 2026-12-04 (second session).** Twenty-five held files were downloaded from the Sources folder and
+their SHA-256 fingerprints compared with this index: all 25 match, including `CalabresiMelamed.PDF` and
+`1563014.pdf`. The Libby remedial action report (EPA document 1266267, 40 MB) is over the download limit and was
+read through Drive's text, so it has no fingerprint check. Nothing was uploaded, renamed or deleted. The public
+pages fetched for the Libby search are cited by address in
+`libby-cleanup-total_search-and-section-8_extracts_2026-12-04.md` and are not in the folder.

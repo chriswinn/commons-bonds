@@ -60,6 +60,15 @@ and the judge does not need it explained". His question: should it be a restitut
 the sentence names "severed cost", and ruling 47 names the four terms a reader carries away; check the term when
 the anchor is reviewed.
 
+**▸ SOURCE PASS TAKEN IN (2026-12-04, second session; no ruling recorded):** (1) Calabresi and Melamed read
+whole; extracts on who sets the price: `research/citations/calabresi-melamed-1972_verification-and-quotes_2026-12-04.md`.
+(2) Libby's "more than $600 million" is **not at an EPA source**; it is the Associated Press's figure; EPA's latest
+own total is "more than $330 million" (2011). Trail and Section 8's upkeep figures:
+`research/citations/libby-cleanup-total_search-and-section-8_extracts_2026-12-04.md`. The ledger row is unchanged.
+(3) All 47 rows of the ledger's 2026-12-03 section are marked ✔ 12-04 (held copy's fingerprint matches; figure
+found in it). They stay unusable in text until he says that counts as his verification. (4) **Waiting on him:**
+the held items, one at a time, Libby first; then, as its own item, who sets the price.
+
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
 window (from about 14 December) is built around November chapter drafts written from pre-core briefs. Before
