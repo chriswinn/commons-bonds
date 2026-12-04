@@ -23,6 +23,85 @@ originals byte for byte. Both came back identical.
 | `LAED_MDL-2179_Doc-26873_2021-01-22.pdf` | 174,245 | `8dc1b402eb8e05a2ceb438f9e1bb99e84b1071612d2b3bfd29d5b092b88997ce` | 2026-12-04 | Identical |
 | `Amnesty-Afrewatch_2016_This-Is-What-We-Die-For.pdf` | 3,754,384 | `2e8f9192486ca0d4f38b01eaa99ad75c498c32ba5189867d4fad86c2f6e441a9` | 2026-12-04 | Identical |
 
+**The full upload of 2026-12-04.** At the author's instruction every source file the sessions of 2026-12-03 had
+saved was uploaded, then downloaded again and compared byte for byte. **Fifty-three files came back identical; none
+came back different.** With the two test files above, the folder holds 55 good files and two empty ones (below).
+
+*Sixteen PDFs as published* (the author asked for "the remaining 14"; the count was wrong and there were 16):
+
+| File | Size (bytes) | SHA-256 (full) | Downloaded and compared |
+|---|---|---|---|
+| `Alberta-Heritage-Fund_Annual-Report_2019-20.pdf` | 1,356,331 | `b93def19de41b0b8a8847445f70b3a7af5ba0dd20e8f0dc40248e6e10771cbd2` | Identical |
+| `Annan-Plan_2004-03-31_full-text_ATAA-copy.pdf` | 512,336 | `8301bfa813cc880008dd8846d30bea3cb54245c7e04d2b189d6c3f3d7a9a7704` | Identical |
+| `Bahcheli_Saying-Yes-to-EU-Accession_Cyprus-Review.pdf` | 500,077 | `9502a72b35cb46965057a5783bd5b05b4f9887bd631058dec42b8034b405b2fa` | Identical |
+| `Campbell_2012-07-20_House-testimony_helium.pdf` | 674,196 | `50f7485a3601f085f19af929d142681ef7bcf2d7271e63d67da832d8821a3c2c` | Identical |
+| `Catsiapis-Constantinides_Cyprus-referendum_Hellenic-Studies.pdf` | 696,555 | `8719776edec344c2413474463321b89a85494dbc8fcfa6d5ddd24df2081ceed7` | Identical |
+| `ECHR_Demopoulos-v-Turkey_GC-decision_2010.pdf` | 346,127 | `957637072b29d5188d15e09a42b56791198b7406de76ed447aad89c618924a04` | Identical |
+| `ECHR_Loizidou-v-Turkey_Article-50_1998.pdf` | 152,572 | `884a0d1f2bb271036b42588f0abc9c5cdb823effb63cbcd4393d6f9f4eafe233` | Identical |
+| `ECHR_Loizidou-v-Turkey_merits_1996.pdf` | 222,423 | `39b8df2ebe0c2e37bafdaf3e3b8006ff898bc44a032517cd9e8750ceeb449325` | Identical |
+| `Jonung_2009_Swedish-model_EconPapers-360.pdf` | 397,576 | `bddf9b1018b267863b6421a7f693b06fd1b1bd5a6164ca32b5bb1a70b1d910e9` | Identical |
+| `Kirkley_2011_Menhaden_VIMS-2011-14.pdf` | 2,375,218 | `78315757957b5e7d17e1371a9997c5d60c6e19f21250d96fe7fd33469c55229f` | Identical |
+| `Massey-et-al_2017_EPA-NCEE-WP-17-02.pdf` | 2,968,149 | `00881d15683af253995b1d225d84bdc25a6817724206816451014e9a74b05468` | Identical |
+| `Montana-DEQ_LASOC_Annual-Report_SFY2025.pdf` | 224,023 | `1a40b58b5ad7a0dd9f3da280f6cb955c888e4e16b84ae1d68c0c211edae7c023` | Identical |
+| `Montana-Grace_Libby-OU3_Settlement-Agreement_2022.pdf` | 1,145,640 | `a24305122d9c7722b4559fccaf2175329ee15751e7cf90130c1215bd64988ee4` | Identical |
+| `Ostrom_2009_Nobel-lecture.pdf` | 2,428,710 | `5d11eb59b78e94bef479e66216078231dc803aa9bedd907314a96aba0e53c5f1` | Identical |
+| `Potier_2005_Chatham-House_Cyprus-stalemate.pdf` | 477,277 | `2b8e2bf42ab23ff1abd03886c0dd32ff181db7a5ac6178c452ca658800fe8bd7` | Identical |
+| `UN_S-2004-437_SG-report-Cyprus_2004-05-28.pdf` | 229,073 | `a209561fab50e7497cf75f729aa97fd558872bd9ef3dcbc5e577f5c20ea231f4` | Identical |
+
+*Thirty-seven web pages, as PDFs a session made.* These are **not the publishers' own files.** Each is a print of
+the HTML the session saved on 2026-12-03, rendered offline with scripts off and the network blocked. A banner at
+the top of each gives the page's address, the date it was fetched and the SHA-256 of the saved HTML. The layout
+differs from the live page; the text is the page's text. Cite the page, not the PDF.
+
+| File | Size (bytes) | SHA-256 (full) | Downloaded and compared |
+|---|---|---|---|
+| `APFC_History.pdf` | 672,935 | `fc1b609e15c0ea088acfbe9185132536e2513677a95269ebe9e576da29af659a` | Identical |
+| `Appalachian-Voices_Repairing-the-Damage_page.pdf` | 99,321 | `663e68393ee813ba88b2c7c09e7a5082b47ba3857991dd82cd23b06b7730351a` | Identical |
+| `BLM_2013-07-11_House-testimony_helium.pdf` | 132,295 | `66a5bb4e8c1973e3ee47cf1e66b211614543af22560c791b4732c70f45443870` | Identical |
+| `BP_2016-07-14_remaining-liabilities-release.pdf` | 82,483 | `c4dc61038922a835b02671314444b6fcf01418845f7ffed096faae379c9187ab` | Identical |
+| `BP_Gulf-commitment-page.pdf` | 75,556 | `40ae50bdc9eaa38caf4a18e83aef73e0a26f63a41d758e7af752eadb2d0988ce` | Identical |
+| `Chesapeake-Quarterly_V17N1_striped-bass.pdf` | 81,423 | `eb6b37a84028850f54fe1b3e3804240174434fbb9889146e3b6112c63b3914af` | Identical |
+| `Cyprus-PIO_The-Cyprus-Question_2024_p16.pdf` | 31,260 | `7b6a90081533378ca140e9e9151862f9e1126b8e30852a195fb0cf935a5879b0` | Identical |
+| `Cyprus-PIO_The-Cyprus-Question_2024_p17.pdf` | 31,299 | `aaf5467f97d58c0513addd816133012ab2376593304a7a999bdf4c63bfc3d7e0` | Identical |
+| `DOI_2015-10-05_BP-settlement-release.pdf` | 104,664 | `300aeef5250ed03fddf23c496672effe9096b1b68d4779a97530251352e8f183` | Identical |
+| `EPA_2008-03-12_Grace-Libby-release.pdf` | 71,827 | `2f3e10b18c862f290afdd1c5cd76fcad75fd0d7a0b3bb9d669c6b56aaa8d51c9` | Identical |
+| `EPA_Deepwater-Horizon_enforcement-page.pdf` | 140,921 | `f8599900cf409ce902dff8c6574944112695b002e3933810d07f770f4850c3bf` | Identical |
+| `EPA_Libby_Cleanup-Activities.pdf` | 90,149 | `0eb16b25a53c568246b6cdb9e9c411a16ccbfd04e78b2f13a9a731046a1dcc54` | Identical |
+| `EVOSTC_Economic-Impacts.pdf` | 125,417 | `f9d867a2b0be6c5473131247dcd45a7b78cffd849f96d74db6ce6b63a2b17073` | Identical |
+| `EVOSTC_Pacific-Herring.pdf` | 125,042 | `e8da66f3a077e1c1f1a99ce1d7264890b440b1793de98b6cde68858c15288754` | Identical |
+| `EVOSTC_Settlement.pdf` | 125,320 | `125e29abc79be8ad301764a19103fa61342dc2369d99e38635e32d08674a0aaf` | Identical |
+| `Exxon-Shipping-v-Baker_2008_opinion_Cornell-LII.pdf` | 171,240 | `af07efeec7a17e703b13c9d56a1d2e134eb415a8abdf6b7844935c2843df6f25` | Identical |
+| `GAO-26-107612_black-lung.pdf` | 387,516 | `e990f6237e77fc971e73310b0b2d8ceaca63b4efc6c0cde2bd7c84bd6bf26826` | Identical |
+| `Harvard-Gazette_2004-06_Papadopoulos-defends-No.pdf` | 140,203 | `d148560223721d74d66614e9397915c0a6e0e987f34754b074816b90d334c634` | Identical |
+| `House-Oversight_2020-12-17_hearing_116-130.pdf` | 171,594 | `a51bd0c39bfda213f97df8e67144e38bea4eda3a33a8ef49b8f3f328dfdaafeb` | Identical |
+| `Laws-of-Maryland_1985_vol760_p1477.pdf` | 147,024 | `04218985177f2b7dd9007e41b05d3653bbcf66d4c96790065b9540b336e98668` | Identical |
+| `Laws-of-Maryland_1985_vol760_p2413.pdf` | 148,287 | `c9122b02529ea89c7fdd7bff78a6a7e01cb370bae4f53f6fee29c5c4a49eb2bc` | Identical |
+| `Laws-of-Maryland_1985_vol760_p3074.pdf` | 148,301 | `1092ddfbe0c0a80bd19ab4b97db2093c5c69c06a01551f56cf62f0d739408ef1` | Identical |
+| `NBIM_Market-Value_2026-12-03.pdf` | 141,578 | `fb901a3c97ea25e5a294c3c4cc4fc9b4ef79012c468fbd67398d5816d9df43d3` | Identical |
+| `NY-AG_2021-07-21_opioid-agreement-release.pdf` | 124,340 | `3149e30f7cfa44a99d8094d68e4bfe1e974892c888575a83a716c882d139043f` | Identical |
+| `Norskpetroleum_Emissions-to-air.pdf` | 142,837 | `8d01eed5125761506b216418b091fc82a49652f46d15ee03f3053b38eced1e03` | Identical |
+| `Norskpetroleum_Governments-revenues.pdf` | 135,920 | `55c4e3939ca7b353a4550515b33d507ad30ac952e7092360a5daffa8df4987d9` | Identical |
+| `PBS-NewsHour_2011-08-24_Black-Hills-transcript.pdf` | 185,081 | `1faee37a07aa4550d546cedc0629c3e6b0d9e01f889d9c5a1f5a5c09ac8dd8cf` | Identical |
+| `PhysicsToday_2010_helium-report-card.pdf` | 156,655 | `977993e229e2100bf25180310b82881c5573106be47c26cc332604cae0e68290` | Identical |
+| `Schulte-Dridge-Hudgins_2015_Tangier_SciRep.pdf` | 269,473 | `35da07795cc73a407ba884711345196be329eb2e7a701d8cb2c95081b44aa8ef` | Identical |
+| `VA-DWR_Shad-Restoration.pdf` | 64,691 | `74722f720c536a2ea70a7c4eeae4ca71958feef143271713d9b66149c6a5b631` | Identical |
+| `Virginia-Code_28.2_ch6_art4.pdf` | 77,348 | `610eda38e67d46aec80a5182a66661dbe29aa3eecd45e45b08c1d08bbc7176fc` | Identical |
+| `Virginia-Constitution_Art-XI_s3.pdf` | 49,502 | `eca081e47115869a1561ddb61597d63b0ce47e72eb31d66150147124a989d82c` | Identical |
+| `Virginia_RD587_2023_shad-summary-page.pdf` | 66,338 | `d0b2d455c421585eae7964dee2df7bbc853880f544474b4ac0e91a3fe14fb866` | Identical |
+| `WHRO_2026-09-25_coal-dust-study.pdf` | 201,238 | `c546e356c07757cf0a57e3909c784cb1d9531cd14201c0ec7136fdd51655cd93` | Identical |
+| `WorldBank_2026-05-19_carbon-pricing-release.pdf` | 55,480 | `df5dcbd00abeb4c662df707a302befc260376f82c6b5790c31e3bf65c03eb4b6` | Identical |
+| `MD-DNR_Commercial-Striped-Bass_v2.pdf` | 91,674 | `66785d0e99975d302dd432bb11087781405fdb2dd12397baf5e03e72eb795c93` | Identical |
+| `MD-DNR_Winter-Dredge-Survey_v2.pdf` | 79,763 | `2c2b8367ae9f567036b1e111734189eeb34e0f1a60f323eff2126d1720ec0a7e` | Identical |
+
+**Two empty files are in the folder, for the author to delete.** `MD-DNR_Commercial-Striped-Bass.pdf` (2,424
+bytes) and `MD-DNR_Winter-Dredge-Survey.pdf` (1,922 bytes) were uploaded before a word count showed they held the
+banner and no page text (those pages hide their text until scripts run). They were rendered again as the two
+`_v2` files in the table, which carry the text (1,944 and 1,226 words) and the quoted passages. A session does
+not delete in Drive, so the two empty files stay until he removes them. Use the `_v2` files only.
+
+**One file is for him to upload:** the *Cyprus Mail*'s copy of the Annan Plan (30 MB, over the limit). The ATAA
+copy of the same text is in the folder.
+
 **What the test also showed.**
 
 - **Uploads from a session are limited to 10 MB.** A 30 MB file (the *Cyprus Mail*'s copy of the Annan Plan) was
