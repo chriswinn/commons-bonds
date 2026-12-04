@@ -10,6 +10,38 @@ download PDFs in that one folder and nowhere else in Drive
 (`tools/memory/feedback_drive_sources_folder_exception.md`). Until it is connected the files are in his own
 downloads; the copies attached to a session do not outlast it.
 
+**The Drive folder, connected and tested 2026-12-04.** At the author's instruction a session created the folder
+**"Commons Bonds - Sources"** at the top level of his Drive (folder id `1w-t1L2C3lzQhpQ34BinpFUOyrcOz8w6M`;
+private). The exception in `tools/memory/feedback_drive_sources_folder_exception.md` now applies to this folder
+and to no other.
+
+**The round-trip test, and its result.** Two PDFs were uploaded, downloaded again and compared with the
+originals byte for byte. Both came back identical.
+
+| File | Size (bytes) | SHA-256 (full) | Uploaded | Downloaded and compared |
+|---|---|---|---|---|
+| `LAED_MDL-2179_Doc-26873_2021-01-22.pdf` | 174,245 | `8dc1b402eb8e05a2ceb438f9e1bb99e84b1071612d2b3bfd29d5b092b88997ce` | 2026-12-04 | Identical |
+| `Amnesty-Afrewatch_2016_This-Is-What-We-Die-For.pdf` | 3,754,384 | `2e8f9192486ca0d4f38b01eaa99ad75c498c32ba5189867d4fad86c2f6e441a9` | 2026-12-04 | Identical |
+
+**What the test also showed.**
+
+- **Uploads from a session are limited to 10 MB.** A 30 MB file (the *Cyprus Mail*'s copy of the Annan Plan) was
+  refused and nothing was uploaded. Files over 10 MB he uploads himself; a session can still download and
+  fingerprint them.
+- A download arrives as a file on the session's disk, not as text in the conversation, so large files can be
+  checked without cost.
+- Drive's own record of a file gives its size and not a checksum. So the check is: the size Drive reports on
+  upload, then a download and a byte-for-byte comparison.
+- A file a session uploads is private and is owned by him.
+
+**The procedure from here** (a session's reading of his instruction; he has not ruled each step):
+
+1. PDFs only. A web page is saved as a dated PDF before it is uploaded.
+2. Each file is named as this index names it, at upload. Nothing already in Drive is renamed, moved or deleted.
+3. After every upload: download, compare, and record the full SHA-256, the size and the date here. A file that
+   comes back different is reported to him and not relied on.
+4. Extracts and notes stay in this repository. Nothing a session writes goes to Drive.
+
 **Why not in the repository.** These are publishers' copies obtained through a library subscription. The
 licences (JSTOR, EBSCO, Project MUSE, Elsevier) allow personal research use and do not allow passing the file
 on, and a git repository keeps every file in its history for good, for anyone who is ever given access. What a
