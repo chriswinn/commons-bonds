@@ -77,6 +77,10 @@ The $600 million is now read at the *Daily Inter Lake* (24 Nov 2019; news, from 
 manager). Montana's reports give balances, not a total. The World Bank 2026 report is read and confirms its row.
 The court results he saved are the wrong case (*United States v. Libby*, D.D.C.). **Waiting on him:** his Libby
 ruling, or a go-ahead to draft the EPA records request.
+(6) **His question, same day:** the test for a figure is whether it would pass an economist's referee read, not
+whether the search is exhausted. Guidance found and filed:
+`research/citations/referee-and-peer-review-guidance_extracts_2026-12-04.md` (referee practice in economics; the
+university presses' peer review handbook; the economics association's data policy). No standard adopted yet.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
