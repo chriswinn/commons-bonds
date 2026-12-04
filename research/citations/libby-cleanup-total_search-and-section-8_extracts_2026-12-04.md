@@ -160,6 +160,114 @@ Montana committee papers.
 
 ---
 
+## Third round, same day: the author's uploads
+
+The author opened the routes that had refused a session and saved the files to his Sources folder. Fingerprints
+and what was read of each: `source-files-index.md`, the section for the afternoon of 2026-12-04.
+
+### The $600 million now has a source that can be read
+
+*Daily Inter Lake*, 24 November 2019, Kianna Gardner, "EPA reaches milestone in Libby after decades of asbestos
+cleanup". The piece is built on an interview with Mike Cirian, EPA's project manager at Libby since 2005:
+
+> "Since making the national priorities list, more than $600 million has been spent on investigation, research
+> and cleanup efforts. That figure includes $250 million that Grace agreed to pay the federal government in 2008"
+
+**What this is and is not.** It is the earliest appearance of the figure found (the Associated Press's first is
+July 2020). The sentence sits in the reporter's narration between two passages attributed to Cirian; the figure
+itself is not inside a quotation and is not attributed. Standing: *news*. It says the total **includes** Grace's
+$250 million, which no other source says in so many words. "Since making the national priorities list" (2002)
+is the reporter's phrase; EPA's work began in 1999–2000.
+
+The same piece, attributed to Cirian: "more than 8,200 properties have been inspected in Lincoln County. Of
+those, about 2,600 were in need of decontamination."
+
+### Montana's budget reports: what remains of the money
+
+Montana DEQ, Libby Asbestos Superfund Oversight Committee, *Site Funding and Budgets Report*, to 30 September
+2026 (marked draft). Read whole. It reports balances, not EPA's cumulative spending; it says so: "this current
+level of information does not address the level of funds that have been spent from the original $12 million
+fund by EPA".
+
+- On the settlement: "EPA entered into a settlement agreement with Grace in 2008 whereby they paid $250 million
+  to cash out its liability for all of the OUs except OU3. EPA deposited the $250 million into a special account
+  and has used these funds to pay for response actions at Libby."
+- **Unspent cleanup money:** "The remaining funds are about $31.7 million (July 2026)." These are "remaining EPA
+  held remedial action settlement monies". EPA's regional administrator "committed in a December 19, 2018, letter
+  to Montana Governor Bullock that the remaining remedial action funds would be retained for the site, to be
+  used if other existing and planned O&M funding resources are insufficient." (May and September 2025 reports:
+  "about $30.9 million".)
+- **EPA's upkeep fund:** "EPA had about $12 million in O&M funds for all operable units excluding OU3 (mine site)
+  and OU6 (funded by BNSF). This money was set aside at the time of bankruptcy settlement". "The EPA estimates
+  that about $9.7 million remain in the account (July 2026)." (2025 reports: "about $10 million".)
+- **The state's own settlement:** "The State of Montana DEQ received $5,167,000 as part of their 2008 bankruptcy
+  settlement with W.R. Grace." Fund balance at 30 June 2026: $5,462,708.80.
+- **The state's trust fund:** $600,000 a year from the Orphan Share account for ten years ("a total of $6
+  million"); trust fund balance $5,685,920.95; "Access to the Trust Fund monies (Fund 09033) begins in 2029".
+- **Grants from EPA to the state:** site-wide, 2009 to 2022, "$9,706,508" awarded and $9,461,812.57 spent; mine
+  unit, 2019 to 2026, $2,648,252 awarded; upkeep, 2017 to 2024, $5,231,197 awarded and $2,930,232.27 spent; the
+  replacement upkeep grant, $4,481,713 awarded and $2,668,645.13 spent by September 2026.
+
+**A tension between sources (a session's observation).** In February 2016 the Associated Press reported EPA's
+project manager saying what was left of the $250 million "could run out by the end of 2017". Montana's reports
+show about $31 million of settlement money still held in 2025 and 2026. Both can be true (the fund earns
+interest; EPA also spent appropriated money), but no document read explains it. It bears on how the $600
+million divides between Grace's money and the public's, which no source read states.
+
+### The 2020 estimate of what the state will carry
+
+"Estimate of Cost: Federal O&M Funding Shortfalls" (G. Jamison for the committee, revised 3 February 2020).
+It lists the situations EPA's upkeep money will not pay for and prices them, on figures supplied by EPA's
+project manager. It is small-scale (for example "$9,000 to $11,000 per year" for developers' sampling) and
+concludes "The upper end of estimated annual costs is less than half of the $120,000 allocated to the cleanup
+trust annually." Not a cleanup total. Pages 5 to 7 were not read.
+
+### New to the record: the 2023 settlement for the mine and the forest (unit 3)
+
+State of Montana, fact sheet on the proposed settlement with W.R. Grace (2023). Read whole.
+
+- "$18.5 million, plus interest, over ten years, with the first $5 million due within six months", to be used
+  "solely to restore, replace, rehabilitate, or acquire the equivalent of injured natural resources and services
+  in or related to Operable Unit 3 or the Lincoln County area".
+- "$6.2 million in financial assurance (trusts and bonds) to ensure funding is available for Grace to meet its
+  ongoing obligations for components and maintenance of the Kootenai Development Impoundment Dam (KDID) whenever
+  it is needed over the next 100 years, regardless of whether Grace remains a viable company." "By maturity, the
+  trusts are expected to be worth up to $300 million."
+- "Up to $1.5 million to repay DEQ and NRDP's certain costs".
+- "DEQ previously received a $5.1 million settlement for operation and maintenance costs and other site-related
+  action at the other Operable Units at the Site in a 2008 bankruptcy settlement with Grace. This proposed
+  settlement is in addition to that payment."
+- The state "agrees not to sue for a natural resource damage claim" unless there is a "catastrophic" new release.
+
+The agreement itself (136 pages) confirms "$18.5 million ('NRD Funds')" and was otherwise only searched. The
+program's questions and answers (October 2026): "Natural resource damages cannot be spent on cleanup activities
+at the Libby Asbestos site." This is the dam agreement the ledger's held list calls "the 2022 agreement with
+Montana"; the documents date it 2023.
+
+### The court file uploaded is the wrong case
+
+The CourtListener results saved (125 entries) are for *United States v. Libby*, D.D.C. 2005, 1:05-cr-00394: the
+prosecution of I. Lewis Libby. The case wanted is **United States v. W.R. Grace & Co.-Conn., D. Mont.,
+CV 01-72-M-DWM**, opinion of 26 August 2003, 280 F. Supp. 2d 1149 (CourtListener opinion 2501231); appeal, 429
+F.3d 1224 (9th Cir. 2005). It would confirm costs through 2001 only, which the 2008 agreement already recites.
+
+### Where the question stands after three rounds
+
+| Claim | Best source read | Standing |
+|---|---|---|
+| EPA's spending passed $330 million by May 2011 | EPA's release | Record |
+| It passed $540 million by 2015 | Associated Press, unattributed | News |
+| It passed $600 million by late 2019 | *Daily Inter Lake*, from an interview with EPA's project manager, figure unattributed; then the Associated Press | News |
+| That total includes Grace's $250 million | *Daily Inter Lake* | News |
+| Grace paid $250 million for everything outside the mine, including the 2003 judgment | The settlement agreement; Grace's filings; EPA's case summary | Record |
+| About $31.7 million of settlement money is unspent, July 2026 | Montana DEQ's committee report | Record (the state reporting EPA's estimate) |
+| The mine is outside all of these figures | The settlement agreement | Record |
+
+**Still not found:** any EPA document stating the total after 2011. The remaining routes are EPA's unposted
+cost summary (a records request) and the two reporters.
+
+---
+
 ## Section 8 of the remedial action report: the upkeep figure and the exclusion wording
 
 **Source.** EPA and U.S. Army Corps of Engineers, *Final Remedial Action Report, Libby Asbestos Superfund Site,

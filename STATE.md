@@ -72,6 +72,11 @@ before the price question. A second round was run the same day (same extracts fi
 2008; nothing posted confirms $540 or $600 million. **Waiting on him:** open the Montana committee papers in a
 browser (addresses in the file), and say whether to draft a records request to EPA and a note to the AP reporter.
 Then the remaining held items, one at a time.
+(5) **Third round, same day:** he uploaded 19 files; all indexed (`research/citations/source-files-index.md`).
+The $600 million is now read at the *Daily Inter Lake* (24 Nov 2019; news, from an interview with EPA's project
+manager). Montana's reports give balances, not a total. The World Bank 2026 report is read and confirms its row.
+The court results he saved are the wrong case (*United States v. Libby*, D.D.C.). **Waiting on him:** his Libby
+ruling, or a go-ahead to draft the EPA records request.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break

@@ -255,3 +255,36 @@ pages fetched for the Libby search are cited by address in
   7.5 MB a call. The author can save it from that address under the name
   `Carson-et-al_1992_Exxon-Valdez-contingent-valuation-study.pdf`. Searched, not read whole.
 
+## The author's uploads of 2026-12-04, afternoon (19 files)
+
+Indexed and read the same day by the session. Fingerprints are of the copy downloaded from the Sources folder.
+Four files are over the 10 MB download limit and were read through Drive's text; they have no fingerprint.
+"Whole" means every page was read; "searched" means the text was searched for the figures at issue and the
+passages found were read.
+
+| File name in the folder | What it is | Size (bytes) | SHA-256 | Read |
+|---|---|---|---|---|
+| `LASOC Budget Report Oct 13 2026 draft.pdf` | Montana DEQ, Libby Asbestos Superfund Oversight Committee, *Site Funding and Budgets Report*, 1 July 2019 to 30 September 2026 (marked draft), 8 pp. | 631,158 | `c82a6e8723fb3f6a868be37f4477595f76970a6599bf7134b36d9cf46372f335` | Whole |
+| `LASOC Budget Report Sept 30 2025.pdf` | The same report, to 30 September 2025, 8 pp. | 539,111 | `066dcae3480d6e2d1f702a45f8598e9f431cc412fc80b0bddd4df8634304033e` | Balances and totals compared with the 2026 report; not read line by line |
+| `LASOC Budget Report May 31 2025.pdf` | The same report, to 31 May 2025, 8 pp. | 237,321 | `41f1efb0547149372838d5b79e3334b11821ac960fb8e6eb62947e843852ab24` | The same |
+| `Estimate_of_Cost-_Unfunded_Categories.pdf` | G. Jamison for the committee, "Estimate of Cost: Federal O&M Funding Shortfalls", 16 Dec 2019, revised 3 Feb 2020, 8 pp. | 88,814 | `bca94d46611c3a1792d80d688ee4e3d91c404fb9b7337ff956a0f6224ca1307e` | Pages 1–4 and 8 whole; 5–7 not read |
+| `EPA reaches milestone in Libby after decades of asbestos cleanup \| Daily Inter Lake.pdf` | Kianna Gardner, *Daily Inter Lake*, 24 November 2019 | 14,070,185 | (over the limit) | Whole, through Drive's text |
+| `Libby-Settlement-Fact-Sheetv2.pdf` | State of Montana, fact sheet on the proposed 2023 settlement with W.R. Grace for the mine unit, 2 pp. | 146,596 | `9316c8b59f126a94054e3f685db99fa72814c9b2013806560809333866b63749` | Whole |
+| `Libby-Asbestos-Settlement-Agreement-rs.pdf` | The 2023 settlement agreement between Montana and W.R. Grace, with exhibits, 136 pp. | 1,145,640 | `a24305122d9c7722b4559fccaf2175329ee15751e7cf90130c1215bd64988ee4` | Searched |
+| `Exhibit-E-NRD-report-1.pdf` | Exhibit E to that agreement: alleged injury and restoration options, 17 pp. | 176,058 | `4fc59dc2579fd89d62c1fd829d131336bca70aba7f83d26b6a796d5c1a58609f` | First page; searched |
+| `2023.03.21-33305-Filed-Libby-OU3-Bankruptcy-Claim-Settlement-Agreement-Response-in-Support-2.pdf` | Montana's response to public comments, filed in *In re W.R. Grace*, Bankr. D. Del. 01-01139, Doc. 33305, 21 March 2023, 59 pp. | 5,610,169 | `1c5f9532e401e1fb18df1993abbc6552ca990c8434e8a603955fef19f81f9b4c` | Searched |
+| `Libby-NRD-Fact-Sheet.pdf` | Montana Natural Resource Damage Program, fact sheet on the mine unit, 2 pp. | 248,986 | `2089ed303216380592555cb3ff46f874bf271f37eca9305a68e39237e709696b` | Searched |
+| `2026.10.21-FAQs.pdf` | The same program, questions and answers, updated 21 October 2026, 11 pp. | 232,246 | `2faba137b4525032f86801331a2d1a3053b8ab8fcd0ae3d95aa0d60b414082d7` | Searched |
+| `2024.11.04-Final-Interim-Restoration-Plan-signed.pdf` | The same program, *Libby Asbestos Operable Unit 3 Interim Restoration Plan* (September 2024) | 19,503,307 | (over the limit) | Searched, through Drive's text |
+| `100017465.pdf` | EPA, slides for the Libby public meeting of 15 July 2025, 26 pp. | 4,264,221 | `2ce97089ba54b5527a60273facfc35e5f9d335de44c37ad95809550c409d95a8` | Searched |
+| `1562963.pdf` | EPA, *Final Site-Wide Human Health Risk Assessment, Libby Asbestos Superfund Site* (November 2015) | 19,428,694 | (over the limit) | Searched, through Drive's text; no cost figure |
+| `175197.pdf` | EPA, "This is Superfund: A Community Guide to EPA's Superfund Program" (a general brochure, not about Libby), 12 pp. | 1,187,806 | `0d0a5222ec2bedac2e6ba65812df719836a89dfd1b4b9e5ebe06b095d72c7fd4` | Searched; nothing on Libby |
+| `&deid=292394.html` | EPA's web page for the IRIS toxicological review of Libby amphibole asbestos | 69,505 | `52873f9d1db38e06052a691892adc574bcaa420dc21dbde94282b27615b3e5c6` | Searched; no cost figure |
+| `State and Trends of Carbon Pricing 2026-2.pdf` | World Bank, *State and Trends of Carbon Pricing 2026* (the report) | 15,253,357 | (over the limit) | Searched, through Drive's text |
+| `State and Trends of Carbon Pricing 2026.pdf` | A one-page print of the World Bank's press release of 19 May 2026 (not the report; the release is already held) | 78,844 | `ff70af2c542ecf5e4d6a3a0700ecdbaf81570e0f9407a195ae77fb1660b80080` | Whole |
+| `econ5.pdf` | Carson and others, the 1992 Exxon Valdez contingent valuation study, 133 pp. | 8,130,399 | `fec373e193f2529f61501156c5c03b59fa78bdcd2fa46ced9ce1c778c0bca1d8` | Searched. **Identical, byte for byte, to the copy the session fetched** |
+| `Search Results for Courts: All › Query: docket_id:4203296 opinion — 1 Result — CourtListener.com.pdf` | CourtListener search results. **The wrong case:** *United States v. Libby* (D.D.C. 2005, 1:05-cr-00394), the prosecution of I. Lewis Libby. Nothing to do with Libby, Montana | 221,737 | `e611179e480173a7c6302cd915eec3f657fda810acbaccf82426a24f1d476dc5` | Whole |
+
+Nothing was renamed, moved or deleted. Two candidates for the author's tentative delete list: the CourtListener
+results (wrong case) and the one-page print of the press release (a duplicate).
+
