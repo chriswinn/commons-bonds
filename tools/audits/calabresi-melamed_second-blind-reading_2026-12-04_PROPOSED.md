@@ -448,3 +448,105 @@ article's weighing of benefits: the scope note sets it aside in terms.
 ---
 
 *Written blind and committed before any sealed file was opened. Step 3's comparison follows as a new section.*
+
+---
+
+# Step 3. The two readings compared (added after unsealing; nothing above this line was changed)
+
+**Opened for this section, after the blind reading was committed and pushed (commit `8cfa944`):** the first
+session's report (`tools/audits/calabresi-melamed_against-the-core_agreement-and-price_2026-12-04_PROPOSED.md`),
+its extracts (`research/citations/calabresi-melamed-1972_verification-and-quotes_2026-12-04.md`), the sealed
+section of handoff v1.0.31 and the sealed sentence of handoff v1.0.30. "First" is the first session's report;
+"second" is the reading above. Decision numbers are the first's; letters are the second's.
+
+## 3.1 The table
+
+| | Raised by both | Only by the first session | Only by the second |
+|---|---|---|---|
+| **Payment without the bearer's yes** | The "or" in choice 1 is the line between a liability rule and a property rule; the article's test is whether the taker could have asked (first, decision 1; second, A option 4 and Part 5 point 1). | Treated as its own decision, apart from whose figure it is. | That the asteroid example assumes a right to refuse, which the "or" as worded does not give. |
+| **Whose figure** | The core says "sourced figure" and not whose; the article names three valuers and faults two; record on each line who set the figure and whether the bearer accepted (decision 2; A, G). | Where the bearer rejects the figure, the difference becomes an open line (2b). Self-assessment as a device (n.38). | That a bearer's figure, once entered, means the total is no longer plainly a floor. That the price a bearer names depends on which side holds the entitlement (p. 1095). Whether the framework names any price-setter at all, given users with no state (G). |
+| **Before and after** | A yes afterwards is a different thing from agreement beforehand; record it as acceptance of a payment (decision 3; B). | The escrow condition: acceptance closes the whole line only where the bearer could have refused and kept the claim (3c). | That "free to refuse it" in concept 3 may already settle this, so a clarifying sentence could do. |
+| **Risk or harm** | Agreement to a risk is not sale of the thing lost (n.37) (decision 4; F). | That this is the standard wage-premium objection and decides whether many of the book's cases close. | None. |
+| **Many bearers** | Holdouts; a body's yes lowers each member from a veto to a payment; ruling 36 (decision 5; I). | That looking ahead, a colony has to know what would count as agreement, which ruling 36 does not supply. Three options. | None; the second parks it, as the kickoff advises. |
+| **Limits on agreement** | Agreement that is defective or barred (decision 6; F option 4). | Agreement given out of poverty: does "free to refuse" fail when refusing leaves no living (n.51)? | That the core handles harm to third parties through their own open lines, where the article bans the sale. |
+| **Those not at the table** | Later generations; only what is set aside can cover them (decision 7; E). | That no decision is needed, only a sentence. | That for them someone else always sets the figure; a stand-in's agreement shown as a fact; a later bearer may accept or refuse on arrival (ruling 67's own reason). That the article never treats a later person as a holder, only as a worry of the living. |
+| **Taking without asking** | The "undefinable kicker"; options run from nothing, to recording the fact, to something owed (decision 8; D). | That anything owed for it moves toward punishment and bears on the question held for Darity. | That not being asked can be entered as a cost in its own right (n.71), a candidate under concept 2, without any penalty. |
+| **Cause** | "Whose act causes it" is a choice on the article's view, and the core already says so. | None. | Whether choice 1 is given reasons, and whether the opposite ledger is acknowledged (H). |
+| **What cannot be priced** | Both hand the question from a price to a rule; a thing not for sale is still compensated (n.44). | None as a decision. | **Decision C: a bearer who refuses every figure is neither "cannot be priced" nor "set aside". The article keeps veto, ban and no-figure apart, and on its terms the Black Hills refusal is a veto.** Who may say a loss cannot be priced. |
+| **Other** | The framework is an account, the article is advice to a state. | The article's efficiency test nets gains against losses and needs no payment made (p. 1094), against concept 4. Valuing is costly, and sourcing every line is a real cost for a small user (p. 1119). "It follows the unit through every hand." | That absent a state the article expects people to "agree on rules of behavior" that bind as obligations (n.4, pp. 1090–1091): noticed while reading, used by neither list, and relevant to his constraint on scale. |
+
+## 3.2 Where the two disagree on what the article says (the page checked)
+
+1. **A page number.** The first session's extracts file gives "after an accident, the loser of the arm or
+   leg…" as p. 1108. It is on p. 1109 (the page turns in the middle of the paragraph). The first session's
+   report has it right. The extracts file is corrected in this commit, with a note.
+2. **What that sentence shows.** The first reads it as: after the harm, the holder's stated price is "unreliable
+   as evidence" (its decision 2 and its Part 3). The sentence says the holder "can always very plausibly deny"
+   the buyer's figure. **The second's reading is nearer the page:** the article is saying that the bargain that
+   never happened cannot be rebuilt by either side, not that the holder is the unreliable one. The place where
+   the article does say holders misstate is p. 1107 ("an incentive to hide their true valuation"), and that is
+   about many sellers before a sale. The first session's conclusion (do not let a stated price become the cost)
+   can still be supported, from p. 1107, not from p. 1109.
+3. **Later generations.** The first lists "Later generations cannot bargain" as ground shared with the article
+   and calls it the "same concern, a different tool". The page (1124) presents it as "A different kind of
+   externality or moralism": the living "may be hurt by the expectation". **The second is right on the text.**
+   The article has no later bearer. This moves later bearers from "beside" to "beyond (to test)".
+4. **"Err on the side of overestimating the cost" (n.71).** The first cites it for where the law "must guess".
+   The note is narrower: intentional harms where "we assume that the benefits of Taney's act are not worth the
+   harm". **The first's use is a little wide;** the quotation itself is exact.
+5. **"The article has two parties."** It has two sides, each often many, and third parties (Chase; "many
+   injured Marshalls", p. 1111). The first's point survives in a narrower form: the article does not follow a
+   unit along a chain of hands.
+
+Checked and found exact in the first report: "we will not without special reasons impose an objective selling
+price on the vendor" (p. 1126), which the second missed and should have quoted; "could compensate those who
+lost" (p. 1094); "a minimum of state intervention is always necessary" (p. 1090); the arithmetic drawn from
+n.37.
+
+## 3.3 Where the two agree on a question and lean differently
+
+1. **One decision or two.** The first separates "does payment cover" (leaning: yes, either way covers, with
+   the line marked) from "whose figure" (leaning: where the bearer rejects, the difference is an open line).
+   The second treats them as one. **They should stay two, and the two leanings of the first do not sit
+   together:** if a rejected remainder is an open line, then payment at the outside figure has not covered the
+   cost, which is its option 1(c) reached by another road. Also, a remainder is an open line only if the
+   bearer's rejection is taken as showing that a further cost exists, and the article says an outside figure
+   may be "over or under" (p. 1108). So 2(b) carries a choice inside it: the bearer's word is enough to keep a
+   line open. That may be what he wants. It should be decided knowingly.
+2. **After the fact.** Same lean. The first's escrow condition (3c) is a real addition and ties to his own
+   reason for ruling 67. The second's point is that concept 3's "free to refuse it" may already carry the
+   answer.
+3. **Those not at the table.** The first: the core already answers, a sentence will do. The second: it is a
+   decision, because for these bearers the figure is always someone else's, and his reason for ruling 67 ("if
+   and when a descendant chooses to accept it") implies they can reopen it. Why the difference: the first
+   looked at what covers the line; the second at who set the figure on it.
+4. **Taking without asking.** The first holds it for the Darity conversation as a matter of penalty. The second
+   places it early, because it is the answer to the strongest pressure on the core (the "or"), and offers a
+   route that is not a penalty: a cost line. The first's own lean on decision 1 already takes in the recording
+   option, so the two meet at "record whether asking was possible".
+5. **Many bearers.** The first sets out options and leans to "as ruled"; the second parks it for the literature
+   session. The first's point about looking ahead should travel with it.
+
+## 3.4 One merged list, in a proposed order
+
+| # | Decision | From |
+|---|---|---|
+| 1 | Does a payment the bearer has not agreed to cover the line? Includes whether the line records that asking was possible. | First 1, 8(b); second A, D option 3, Part 5 point 1 |
+| 2 | Whose figure is entered, and what a bearer's rejection does to the line: recorded only, or an open remainder, or the bearer's figure governs. Includes whether the framework names any price-setter. | First 2; second A, G |
+| 3 | A yes before and a yes after: the same or different, and when acceptance afterwards closes a line. | First 3; second B |
+| 4 | A bearer who refuses every figure: its own state of a line, or under concept 6, or recorded only. Who may say a loss cannot be priced. (The Black Hills.) | Second C; ruling 67's "not ruled" |
+| 5 | Agreement to a risk: does it cover the harm when it lands? | First 4; second F |
+| 6 | Those who cannot be at the table: a clarifying sentence, or more (a stand-in shown as a fact; reopening on arrival). | First 7; second E |
+| 7 | Agreement that should not count though knowing and free: poverty; limits. | First 6; second F option 4 |
+| 8 | Whether anything is owed or entered for not asking, beyond recording it. | First 8(c); second D option 2 |
+| 9 | Reasons for choice 1, cause, and the opposite ledger. For the literature session. | Second H; both readings' pressure lists |
+| 10 | Many bearers: whose yes counts, looking back and looking ahead. Parked for the literature session unless he wants it now. | First 5; second I |
+
+Items 1 to 3 are his question of 2026-12-03. Item 4 came only from the second reading and answers a question
+already waiting on him (the Black Hills, step 3 report part 5). The order is a proposal; he chooses.
+
+**Claims of "beyond the article", both readings together, for the literature session's find-list (all untested):**
+an account that needs no state; no netting; the remainder kept visible; who set each figure and whether it was
+accepted, recorded per line; the unit followed along its chain; later people as bearers; reading backward with a
+debt that outlasts the taker. The first session's names to look for (from general knowledge, unread, unverified):
+Kaplow and Shavell; Ayres and Talley; Krier and Schwab; Epstein; the work on compensating wage differentials.

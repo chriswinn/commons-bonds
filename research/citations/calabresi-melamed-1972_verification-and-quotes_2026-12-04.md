@@ -92,7 +92,10 @@ The article draws the line itself. A property rule against accidents would
 and after the harm the holder's own price can no longer be trusted as evidence:
 
 > "after an accident, the loser of the arm or leg can always very plausibly deny that he would have sold it at
-> the price the buyer would have offered" (p. 1108)
+> the price the buyer would have offered" (p. 1109)
+
+(Page corrected 2026-12-04 by the second-reading session: this sentence is on p. 1109, not p. 1108; the page
+turns mid-paragraph. The quotation is unchanged.)
 
 Settlements before trial occur "largely because the alternative is the collective valuation of the damages"
 (p. 1109). Note 37: the thing sold before the event (a chance of harm) is not the same good as the thing taken

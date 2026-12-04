@@ -95,6 +95,15 @@ article blind, writes its own list of what has to be decided, then compares that
 then discusses and decides with him. Kickoff, which says what stays sealed until the comparison:
 `tools/workstream-handoffs/calabresi-discussion-session-kickoff_2026-12-04.md`. **Do not open the first
 session's report or extracts before the kickoff says to.** The literature session runs after it.
+(10) **Calabresi session, steps 1 to 3 DONE (2026-12-04, third session); no ruling recorded.** The article was
+read whole and blind, and a second list written and pushed before the first session's files were opened; then
+the two were compared. One file holds both: `tools/audits/calabresi-melamed_second-blind-reading_2026-12-04_PROPOSED.md`
+(a report, PROPOSED). The comparison ends in one merged list of ten decisions in a proposed order; the first three
+are his question of 2026-12-03, and the fourth (a bearer who refuses every figure) bears on the Black Hills
+question already waiting on him. One page number corrected in the first session's extracts. **Waiting on him
+(kickoff step 4):** first, what he took from his own reading, in his words, before he is shown either list; then
+the decisions one at a time in the order he chooses. Handoff:
+`tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-04_v1.0.32.html`.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
