@@ -1,0 +1,450 @@
+# Calabresi and Melamed (1972): a second, blind reading set against the core
+
+**Status:** PROPOSED. A report. Nothing is ruled here and nothing is applied.
+**Date:** 2026-12-04. **Kickoff:** `tools/workstream-handoffs/calabresi-discussion-session-kickoff_2026-12-04.md`.
+**Which side of the line (ruling 66):** built from the core of 2026-12-02 and rulings 36, 37 and 67. The core is
+quoted, never patched.
+
+**The article.** Guido Calabresi and A. Douglas Melamed, "Property Rules, Liability Rules, and Inalienability:
+One View of the Cathedral," *Harvard Law Review* 85, no. 6 (April 1972): 1089–1128. Read whole, footnotes
+included, from the author's copy in Drive (`CalabresiMelamed.PDF`, 1,003,433 bytes, SHA-256
+`33e63cdabd9ee27bcea188abcd3bc357b67c70a3377cd541a209ff3d86e2116c`; size and fingerprint checked and matching),
+by `pdftotext -layout`. Quotations below are from that text with the scanner's run-together words separated;
+nothing else is altered. "n." is a footnote. The article is not in the repo.
+
+## What this session had seen before writing (the blind rule)
+
+The sealed files were not opened and the sealed passages were not read. Three things were seen:
+
+1. **By accident:** the subject lines of the last three commits, shown by a routine `git log` at the start of the
+   session. One of them says the first session's report sets the article "against the core" and lists "eight
+   areas to decide on agreement and price". So this session knew the first list has eight areas and that its
+   subject is agreement and price. It did not see what the eight are.
+2. The sealed files' names, which the kickoff and STATE.md give (one contains "agreement-and-price").
+3. STATE.md's line that the first session's extracts are "on who sets the price".
+
+The author's own remark of 2026-12-03 already frames the question as agreement and price, so items 2 and 3 add
+little. Item 1 adds the number eight. The list below was written without trying to reach or avoid that number.
+
+**Labels used below.** [Article] = the article says it, at the page given. [Core] = the core or a ruling says
+it. [Inference] = this session's reading, not stated in either.
+
+---
+
+## Part 1. What the article says
+
+The article is about what a legal system decides. Its actor throughout is "the state" or "society". It names its
+own limit: it is "only one of Monet's paintings of the Cathedral at Rouen" (n.2, p. 1090), and it sets aside the
+question of "what institutions and what procedures are most suitable for making what decisions" (n.2, p. 1089).
+
+### 1.1 Who is entitled
+
+- The first decision is who prevails. "Whenever a state is presented with the conflicting interests of two or
+  more people, or two or more groups of people, it must decide which side to favor" (p. 1090). Its examples
+  include "the entitlement to pollute versus the entitlement to breathe clean air" (p. 1090).
+- Leaving a loss where it falls is also a decision. "When a loss is left where it falls in an auto accident, it
+  is not because God so ordained it. Rather it is because the state has granted the injurer an entitlement to be
+  free of liability" (p. 1091).
+- There is no neutral starting point. "We either are entitled to have silence or entitled to make noise in a
+  given set of circumstances. … We may buy or sell ourselves into the opposite position, but we must start
+  somewhere" (pp. 1100–1101). "Any entitlement given away free implies a converse which must be paid for"
+  (n.23, p. 1099).
+- The reasons for choosing one side "can be grouped under three headings: economic efficiency, distributional
+  preferences, and other justice considerations" (p. 1093). Under efficiency, costs go to "the party or activity
+  which can most cheaply avoid them" (pp. 1096–1097). The article does not assign a cost by asking whose act
+  caused it. [Inference: the phrase "whose act causes" has no counterpart in the article; the two sides of a
+  conflict are treated as symmetrical until the state chooses.]
+- The entitlement can go to the party doing the harm. Rule three: "Taney may pollute at will and can only be
+  stopped by Marshall if Marshall pays him off" (p. 1116). Rule four, the article's addition: "Marshall may stop
+  Taney from polluting, but if he does he must compensate Taney" (p. 1116).
+- Where the holder sits changes who is richer and can change the outcome: "In a society which entitles Taney to
+  make noise and which forces Marshall to buy silence from Taney, Taney is wealthier and Marshall poorer than
+  each would be in a society which had the converse set of entitlements" (p. 1095).
+
+### 1.2 Who sets a price
+
+Three ways of protecting an entitlement, and the price-setter differs in each.
+
+- **Property rule: the holder sets it.** "An entitlement is protected by a property rule to the extent that
+  someone who wishes to remove the entitlement from its holder must buy it from him in a voluntary transaction
+  in which the value of the entitlement is agreed upon by the seller" (p. 1092). The state "lets each of the
+  parties say how much the entitlement is worth to him, and gives the seller a veto if the buyer does not offer
+  enough" (p. 1092).
+- **Liability rule: an outside body sets it.** "Whenever someone may destroy the initial entitlement if he is
+  willing to pay an objectively determined value for it, an entitlement is protected by a liability rule. This
+  value may be what it is thought the original holder of the entitlement would have sold it for. But the
+  holder's complaint that he would have demanded more will not avail him once the objectively determined value
+  is set" (p. 1092). The value is "determined by some organ of the state rather than by the parties themselves"
+  (p. 1092).
+- **Inalienability: no price is allowed.** "An entitlement is inalienable to the extent that its transfer is not
+  permitted between a willing buyer and a willing seller" (p. 1092).
+- The same thing can be under all three: "Taney's house may be protected by a property rule in situations where
+  Marshall wishes to purchase it, by a liability rule where the government decides to take it by eminent domain,
+  and by a rule of inalienability in situations where Taney is drunk or incompetent" (p. 1093).
+- **Why move from the holder's price to an outside price.** The stated reason is the cost of bargaining: "a very
+  common reason, perhaps the most common one, for employing a liability rule rather than a property rule to
+  protect an entitlement is that market valuation of the entitlement is deemed inefficient, that is, it is
+  either unavailable or too expensive compared to a collective valuation" (p. 1110).
+- **What the outside price costs the holder.** The article says so plainly. "Taney may be sentimentally attached
+  to his land. As a result, eminent domain may grossly undervalue what Taney would actually sell for, even if it
+  sought to give him his true valuation of his tract. In practice, it is so hard to determine Taney's true
+  valuation that eminent domain simply gives him what the land is worth 'objectively,' in the full knowledge
+  that this may result in over or under compensation" (p. 1108). The costs of a liability rule are "the costs of
+  collectively valuing the damages to all concerned plus the cost in coercion to those who would not sell at the
+  collectively determined figure" (p. 1119). "Liability rules represent only an approximation of the value of
+  the object to its original owner and willingness to pay such an approximate value is no indication that it is
+  worth more to the thief than to the owner" (p. 1125).
+- **An outside price can carry the price-setter's own view.** "Collective valuation of costs also makes it easier
+  to value the costs at what the society thinks they should be valued by the victim instead of at what the
+  victim would value them in a free market … The former kind of valuation is, of course, paternalism" (n.40,
+  p. 1110). The figure is also used to move wealth: the compensation "has clearly varied with society's
+  distributive goals" (p. 1110); a society "might intentionally increase 'objective' damage awards" for poor
+  victims (n.61, p. 1121).
+- **The holder's own price has a problem too.** With many sellers, "The sellers have an incentive to hide their
+  true valuation and the market will not succeed in establishing it" (p. 1107).
+
+### 1.3 Agreement before and after a harm
+
+- **Before, with unknown victims, is said to be impractical.** "If we were to give victims a property
+  entitlement not to be accidentally injured we would have to require all who engage in activities that may
+  injure individuals to negotiate with them before an accident, and to buy the right to knock off an arm or a
+  leg. Such pre-accident negotiations would be extremely expensive, often prohibitively so" (pp. 1108–1109).
+- **After is not the same bargain.** "And, after an accident, the loser of the arm or leg can always very
+  plausibly deny that he would have sold it at the price the buyer would have offered. Indeed, where
+  negotiations after an accident do occur—for instance pretrial settlements—it is largely because the
+  alternative is the collective valuation of the damages" (p. 1109).
+- **What is agreed to before is a risk, not the loss.** If a man waives recovery for a leg before the fact, "he
+  is negotiating for a joint product which can be described as his 'desire or aversion to gamble' and 'his
+  desire to have a leg.' The product actually taken, however, is the leg" (n.37, p. 1108). A man who asks
+  $1,000 for a one-in-a-thousand chance "may well demand … more than $1,000,000 for the sale of his leg"
+  (n.37, pp. 1108–1109).
+- **Where asking first was possible, an outside price afterwards is not enough.** The thief "could have
+  negotiated without undue expense … because we assume he knew what he was going to do and to whom he would do
+  it" (p. 1127). To charge him only the objective value "would be to convert all property rule entitlements
+  into liability rule entitlements" (p. 1125). So "we must add to each case an undefinable kicker which
+  represents society's need to keep all property rules from being changed at will into liability rules"
+  (p. 1126).
+- **The polluter is the middle case.** "There the polluter knows what he will do and, often, whom it will hurt"
+  (p. 1127). A liability rule is accepted there because of many victims and uncertainty, "even though it
+  permitted the non-accidental and unconsented taking of an entitlement" (p. 1127). But "where transaction costs
+  do not bar negotiations between polluter and victim, or where we are sufficiently certain who the cheapest
+  cost avoider is, there are no efficiency reasons for allowing intentional takings, and property rules,
+  supported by injunctions or criminal sanctions, are appropriate" (p. 1127).
+- **Not being asked can itself be a loss.** Where the taker had "less justification for … not having purchased
+  the entitlement in an ex ante bargain", "the actual, subjective injury to the victim from the tort is
+  enhanced … his injury is made greater by the knowledge that the loss was intentional, wilful, or otherwise
+  avoidable" (n.71, pp. 1126–1127).
+- **Conditions on a valid agreement** are treated as partial inalienability: the law regulates a sale "by, for
+  example, prescribing preconditions for a valid sale or forbidding a sale altogether" (p. 1111); this explains
+  "the invalidity of contracts entered into when drunk, or under undue influence or coercion" (p. 1113).
+
+### 1.4 What cannot be priced
+
+- Costs are meant broadly, including "the loss to an individual of his leg—the very expression of which in
+  monetary terms would seem callous. One of the consequences of not being able to put monetary values on some
+  disutilities or 'costs' is that the market is of little use in gauging their worth, and this in turn gives
+  rise to one of the reasons why liability, or inalienability rules, rather than property rules may be used"
+  (n.11, p. 1094).
+- Where no outside figure is acceptable, the article moves from a price to a rule. Some costs "do not lend
+  themselves to collective measurement which is acceptably objective and nonarbitrary" (p. 1111). For those,
+  "liability rules are inappropriate because any monetization is, by hypothesis, out of the question. The state
+  must, therefore, either ignore the external costs to Marshall, or if it judges them great enough, forbid the
+  transaction that gave rise to them" (p. 1112).
+- On bodily integrity: "we would not presume collectively and objectively to value the cost of a rape to the
+  victim against the benefit to the rapist even if economic efficiency is our sole motive" (p. 1125).
+- Not for sale does not mean not compensated: "even if a society forbids the sale of one's kidneys it will
+  still probably compensate the person whose kidney is destroyed in an auto accident" (n.44, pp. 1112–1113).
+- One kind of loss no payment reaches: where a man believes "God suffers if such a choice is made. No amount of
+  compensation will help Chase in this situation since he suffers nothing which can be compensated" (n.30,
+  pp. 1102–1103).
+- Asking people to price everything has a cost of its own: "there are enormous nonmonetizable, as well as
+  monetizable, costs involved in making people put money values on all their belongings and limbs" (n.38,
+  p. 1109).
+
+### 1.5 Many bearers
+
+- Many holders is the article's main reason for taking the price away from the holder. With 1,000 owners,
+  "If enough of the owners hold-out for more … no park will result" (pp. 1106–1107). With many buyers, "Some
+  citizens may try to free-load" (p. 1107). With "10,000 injured Marshalls … The cost of buying out all the
+  Marshalls, given holdout problems, is likely to be too great" (p. 1119).
+- A body can be given the holders' say. The right "may instead be given to a class of potential buyers. This
+  'class' may be a municipality, a sewer authority, or any other body which can decide to buy an entitlement and
+  compel those benefited to pay an objective price. When this is done, the individuals within the class have
+  themselves only an entitlement … protected by a liability rule" (n.62, p. 1122). The result is "collective
+  payments not unanimously agreed upon"; the price "is not subjectively determined and voluntarily assented to
+  by each" (n.62, p. 1122).
+- A whole people can hold an entitlement: an inalienable right in Taney "is in many respects the same as
+  granting most of the people a property entitlement to keep Taney free. The people may bargain and decide to
+  surrender their entitlement, i.e., to change the law" (n.42, p. 1112).
+- The article asks and does not answer: "How do the homeowners decide to stop the factory's use of low grade
+  coal?" (p. 1122).
+- A member forced to pay for a benefit he denies is an "anomaly" (n.57, p. 1117).
+
+### 1.6 Later generations
+
+There is one passage. "The Marshalls may be hurt by the expectation that, while the present generation might
+withstand present pollution levels with no serious health dangers, future generations may well face a despoiled,
+hazardous environmental condition which they are powerless to reverse" (p. 1124). It is offered as a ground for
+making an entitlement inalienable, and it is classed as "A different kind of externality or moralism" felt by
+people living now. [Inference: the article never treats a later person as a holder of an entitlement. The later
+person's loss enters only as a present person's distress, and the remedy offered is a ban on sale, not a
+payment.] Two side passages touch time: the vote is given in kind because "virtually no amount of money would
+assure individuals of having those future benefits" (n.29, p. 1101), and people pass "a bill of rights so that
+they will be prevented from yielding to momentary temptations" (p. 1113).
+
+---
+
+## Part 2. Where the core is the same as the article, and where it differs
+
+### The same
+
+| | Core | Article |
+|---|---|---|
+| The starting point is a choice | "These are the framework's choices, not its findings. A reader who chooses differently will get a different ledger from the same facts." | "it must decide which side to favor" (p. 1090); "we must start somewhere" (p. 1101) |
+| Two routes: the holder's yes, or a payment | "A cost can be covered in only two ways: by what is set against it, or by the agreement of the person who bears it." (Concept 3) | Property rule and liability rule (p. 1092) |
+| Agreement has conditions | "at the table when the deal was made, could see the cost, and was free to refuse it" (concept 3); "knowing and free" (choice 1, ruling 37) | "prescribing preconditions for a valid sale" (p. 1111); contracts "when drunk, or under undue influence or coercion" (p. 1113) |
+| Where no figure will do, a rule replaces the price | "the choice passes to a rule" (concept 6) | "any monetization is, by hypothesis, out of the question. The state must, therefore, either ignore the external costs … or … forbid the transaction" (p. 1112) |
+| A payment before the act lets the act be tested | "so that anyone deciding whether to take, reserve or accept can see costs they would otherwise miss" (concept 5) | "if he cannot make a go of it, the nuisance was not worth its costs" (p. 1120); "effluent fees charged to polluters" (n.62, p. 1123) |
+| It matters who pays | "when someone other than the taker pays for repair, the harm shrinks but the taker's debt does not" (concept 4) | if society pays "from the general societal coffers … the thief will not feel the impact" (n.69, p. 1125) |
+| A group's yes is not each member's yes | Ruling 36: a government's agreement "is not counted as the agreement of the people who bear the cost" | "not subjectively determined and voluntarily assented to by each" (n.62, p. 1122) |
+| An outside figure is not the holder's acceptance | Ruling 67: "set aside, not accepted. Setting money aside is not the bearer's agreement" | "the holder's complaint that he would have demanded more will not avail him" (p. 1092) |
+
+On the last two rows the facts described are the same and the treatment differs. The article describes the
+member and the holder as overridden. The core keeps their answer on the page.
+
+### Different
+
+1. **Where the entitlement sits.** [Core] "The right not to bear a cost belongs to the person who would bear
+   it" (choice 1), in every case. [Article] The side is chosen case by case on three grounds, and may be the
+   polluter's (rules three and four, p. 1116).
+2. **How a cost is assigned.** [Core] "Each cost is charged to the party whose act causes it" (choice 4).
+   [Article] Costs go to whoever "can most cheaply avoid them" (p. 1097), or follow a distributional preference.
+3. **Who sets the figure when there is no agreement.** [Article] Stated: "some organ of the state" (p. 1092).
+   [Core] Not stated. Concept 1 asks for "a sourced figure". [Inference: a sourced figure is an outside figure.
+   The core as worded therefore lets a cost be covered at a figure the bearer never accepted. Ruling 67 confirms
+   that reading for money set aside and requires the line to say "not accepted".]
+4. **Whether the taker may choose between the two routes.** [Core] "The taker must cover the cost or have that
+   person's knowing and free agreement" (choice 1). [Article] The choice between holder's price and outside
+   price belongs to society, not to the taker, and the article warns against letting a taker convert one into
+   the other "at will" (p. 1126). [Inference: the core does not say whose "or" it is. See Part 5, point 1.]
+5. **What the instrument is.** [Article] A rule a state enforces. [Core] A ledger: "The ledger measures what is
+   owed and unpaid. It does not weigh benefits, and it does not say whether a taking was worth it" (scope note).
+   The article weighs benefits throughout.
+6. **Who is at the centre.** [Article] The state. [Core] No state is assumed; who answers for a vanished taker
+   "is decided by law and politics, case by case" (concept 7). The author's constraint of 2026-12-04 asks that
+   the framework serve "an individual, family, community, colony, company, country or civilization".
+7. **Later generations.** [Core] They are bearers: "now or later" (concept 2, choice 2); the unit itself "is
+   gone for those who come later" and "only rent saved for those who come later covers it" (note to concept 2).
+   [Article] They appear once, as a worry of the living (p. 1124).
+8. **What the unpriceable rule is.** [Article] A ban on sale. [Core] "keep the option, unless what is given up
+   by keeping it is itself too large to bear" (concept 6). The core's test has two parts ("cannot be priced and
+   cannot be undone"); the article's has one (no acceptable figure).
+9. **Looking back.** [Article] Almost wholly about which rule to set going forward. [Core] "The ledger reads
+   both ways" (concept 5), and restitution is one of the bond's two forms (concept 7).
+10. **Accounting.** The core's line-by-line count, no offsetting, open lines and floor (concepts 1 and 4) have
+    no counterpart in the article.
+
+---
+
+## Part 3. What has to be decided for the framework: this session's own list
+
+Options are points to cover, not wording. Where a sentence of clarification would serve, that is said. "Places
+the framework" means relative to this 1972 article only; the later literature is unread.
+
+### Decision A. With no agreement, at whose figure does a cost count as covered?
+
+- **The question.** The author's: who sets the price for a bearer's burden?
+- **Ruled now.** Concept 3 gives two routes. Concept 1 enters "a sourced figure". Ruling 67: money set aside
+  counts as set aside and the line reads "set aside, not accepted". Nothing says who fixes the figure a payment
+  must reach.
+- **The article.** Either the holder (property rule) or an outside body (liability rule), and it is candid that
+  the outside figure "may grossly undervalue" (p. 1108) and that the holder's own figure may be inflated
+  (p. 1107).
+- **Options.**
+  1. The outside, sourced figure covers the line. The bearer's refusal is recorded and changes nothing.
+     Places the framework inside the article's liability rule (its rule two), as an accounting of it.
+  2. Only a figure the bearer accepts covers the line. Places it inside the property rule, and it meets the
+     article's holdout objection head on.
+  3. Both are kept and neither replaces the other: a line can be paid at a stated outside figure, and
+     separately agreed or not agreed. "Paid" and "agreed" are two facts on the line. This extends what rulings
+     36 and 67 already do. Places the framework beside the article: it records what the article's two rules
+     decide, and does not choose between them.
+  4. It depends on whether the taker could have asked. Where the bearer was known and could be asked, only
+     their figure covers; where they could not be, an outside figure may. This is the article's own line
+     (p. 1127). Places the framework on the article's ground.
+- **Points for a recommendation.** Option 3 needs the least new text and keeps the ledger a measure. Option 4 is
+  the one his asteroid example describes (known bearers, a buyer who can ask). Options 3 and 4 can be combined:
+  record both facts, and record whether asking was possible.
+
+### Decision B. Does agreement count the same before and after the cost is carried?
+
+- **The question.** The author's second: does it matter whether they agree before or after? He says yes.
+- **Ruled now.** Concept 3: "at the table when the deal was made … free to refuse it". Concept 5 looks back at
+  what was "knowingly accepted". The core does not say whether a yes given after the harm is "agreement".
+- **The article.** After the fact the holder can no longer refuse the loss, only the price, and bargains then
+  happen "largely because the alternative is the collective valuation of the damages" (p. 1109).
+- **Options.**
+  1. Agreement in concept 3's sense exists only before. A yes afterwards is acceptance of a payment: a separate
+     fact, recorded as such.
+  2. A yes at any time counts alike.
+  3. A yes afterwards settles the amount and is not agreement to have borne the cost.
+- **Places the framework.** Option 1 or 3 matches the article and states something it leaves implicit. Option 2
+  departs from it. [Inference: "free to refuse it" already points to option 1 or 3, since after the fact the
+  cost cannot be refused. A clarifying sentence may be all this needs.]
+
+### Decision C. A bearer who will not sell at any price: is "not for sale" a third thing?
+
+- **The question.** Is a bearer's refusal of every figure the same as "cannot be priced"?
+- **Ruled now.** Concept 6 needs both "cannot be priced and cannot be undone". Ruling 67 left unruled "who may
+  say a loss cannot be priced". Step 3 reported the Black Hills as the one failure under concept 6: the land
+  still exists, and a court priced it.
+- **The article.** It keeps these apart. A holder's refusal is the property rule's "veto" (p. 1092). A sale
+  forbidden to everyone is inalienability. A cost with no acceptable outside figure is non-monetizable
+  (pp. 1111–1112).
+- **Options.**
+  1. Refusal is recorded on the line and nothing more (ruling 67 as it stands).
+  2. Refusal is its own state of a line, distinct from concept 6: a figure exists, the holder has not agreed to
+     any, and what the holder asks for (for instance return in kind) is shown.
+  3. The bearer is the one who may say a loss cannot be priced, which would bring such a case under concept 6.
+- **Places the framework.** Option 2 uses the article's own distinction and may answer the Black Hills question
+  without touching concept 6. Option 3 goes past the article, which gives that judgment to the collective.
+  [Inference: on the article's terms the Black Hills refusal is a property-rule claim, not a claim that the loss
+  has no figure.]
+
+### Decision D. Where the taker could have asked and did not, is anything more owed, or shown?
+
+- **The question.** Is paying the outside figure afterwards the same as having had agreement?
+- **Ruled now.** Concept 7: after the fact the debt is restitution, the severed cost. The scope note: the ledger
+  does not judge.
+- **The article.** No: the "undefinable kicker" (p. 1126), and the injury "is made greater by the knowledge
+  that the loss was … avoidable" (n.71, p. 1127).
+- **Options.**
+  1. Nothing more. The ledger measures; punishment is for law.
+  2. Being taken from without being asked is a candidate cost under concept 2, entered if sourced and otherwise
+     left as an open line.
+  3. No figure; the line states the fact: the bearer could have been asked and was not.
+- **Places the framework.** Option 1 leaves the framework where a reader of the article will say it turns every
+  entitlement into a liability rule. Options 2 and 3 answer that from inside the core.
+
+### Decision E. Bearers who cannot be at the table: the unborn, children, the dead, those not yet identified
+
+- **The question.** For them agreement is impossible, so someone else always sets the figure. Does the core say
+  who, or by what convention, and can they reopen it?
+- **Ruled now.** Note to concept 2: scarcity rent as "the standard measure" where there is an owner and a price;
+  otherwise open. Ruling 36 lists "agreement given for someone who cannot give it (a parent for a child)" for
+  the sorting list. Ruling 67's reason: the money "is there if and when a descendant chooses to accept it".
+- **The article.** Little: p. 1124; paternalism toward minors (n.46, p. 1113).
+- **Options.**
+  1. For these bearers only what is set aside covers, at a stated convention, and the line says the figure was
+     set without them.
+  2. A stand-in's agreement is shown as a fact, as ruling 36 does for a government, and is not counted as
+     theirs.
+  3. A later bearer may accept or refuse when they arrive; until then the line reads "set aside, not accepted".
+- **Places the framework.** All three go past the article, which has no later bearer. These are claims to test
+  against later work.
+
+### Decision F. What exactly a bearer agrees to: a risk or the loss; and whether agreement has limits
+
+- **The question.** If a worker agrees to a known risk, is the loss covered when it arrives? May a knowing, free
+  bearer agree to anything?
+- **Ruled now.** Concept 1: "what the person bearing a cost knowingly and freely agreed to bear". Ruling 37 and
+  the oil-worker example: an unknown risk cannot have been agreed to.
+- **The article.** The risk and the loss are different goods (n.37). Some agreements are barred whatever the
+  holder wants (pp. 1111–1114), partly because a sale harms third parties.
+- **Options.** (1) Agreement to a risk covers the loss, if the risk was seen at its true size. (2) Agreement to
+  a risk covers the risk only. (3) No limit on what may be agreed, since other people's lines stay open under
+  choices 3 and 4. (4) Some losses cannot be agreed away.
+- **Places the framework.** (1) and (3) keep the core as it reads; the core already handles third parties
+  through its other lines, which the article handles by banning the sale. (4) would adopt the article's
+  inalienability.
+
+### Decision G. Does the framework name a price-setter at all?
+
+- **The question.** The article's outside figure comes from "some organ of the state". A family, a colony or a
+  civilization may have none.
+- **Ruled now.** Concept 7: "decided by law and politics, case by case". His constraint on scale.
+- **Options.** (1) Name none; require each figure to carry who set it and whether the bearer accepted it.
+  (2) Name a default by setting. (3) Leave it wholly to law and politics.
+- **Places the framework.** (1) is where the framework would differ in kind from the article: a record that
+  works without a state. It overlaps Decision A option 3.
+
+### Decision H. Whether choice 1 is given reasons, and whether the opposite ledger is acknowledged
+
+- **The question.** The article would ask why the entitlement always sits with the bearer and why costs follow
+  the act.
+- **Ruled now.** Choices 1 and 4, stated as choices; "A reader who chooses differently will get a different
+  ledger".
+- **Options.** (1) As ruled, no reasons. (2) State the reason. (3) Say in one sentence that the opposite
+  starting point is the article's rules three and four.
+- **Places the framework.** Not a question about the core's content. A clarifying sentence in the appendix would
+  do; it belongs with the literature session.
+
+### Decision I. Many bearers: whose yes counts for a town or a country
+
+- **Ruled now.** Ruling 36, open to revision after Darity; the "person" question open.
+- **The article.** Its central difficulty (pp. 1106–1107, 1119; n.62).
+- **Note.** The kickoff advises parking this until later work has been read. This session agrees: the article
+  states the problem and offers only the state's valuation as the way out.
+
+**A proposed order:** A, B, C, D, then E, F, G; H at the literature session; I parked.
+
+---
+
+## Part 4. Where the framework sits beside the article, and where it goes beyond it
+
+"Beyond" here means beyond this one article of 1972. More than fifty years of later work is unread, and every
+item under "beyond" is a claim to test, not a finding.
+
+**Beside it.**
+
+- The framework's two ways of covering a cost are the article's property rule and liability rule, seen from the
+  bearer's side.
+- The reserve per unit is close to the article's rule two run through a fee (n.62, p. 1123).
+- Concept 6 and the article's inalienability both leave price for a rule where no figure is acceptable.
+- Concept 3's test of agreement is the article's "preconditions for a valid sale".
+- Both say the starting entitlement is chosen, not found.
+
+**Beyond it (claims to test).**
+
+1. Later people as bearers with lines of their own, and the unit itself as a cost.
+2. A record that needs no state: it reports who agreed and at whose figure, where the article has the state
+   decide.
+3. Keeping the overridden party's answer on the page (rulings 36 and 67), where the article says the complaint
+   "will not avail him".
+4. Reading backward as well as forward, with a debt that outlasts the taker.
+5. Line-by-line counting with no offsetting, and open lines that make the total a floor.
+
+**Short of it.** The article answers the author's question of who sets the price, three ways. The core does not
+yet answer it.
+
+---
+
+## Part 5. What in the article presses on the core
+
+None of these is called a break. For each, what would meet it is noted.
+
+1. **"Cover the cost or have … agreement" reads, on the article's terms, as a liability rule at the taker's
+   option** (pp. 1125–1126). If a taker may always pay an outside figure and never ask, the bearer's right in
+   choice 1 is a right to be paid, not a right to refuse. The asteroid example assumes a right to refuse. Met by
+   Decisions A and D; possibly by a clarifying sentence.
+2. **Both price-setters are fallible, and the article says how.** An outside figure "may grossly undervalue"
+   (p. 1108) and can carry the valuer's view of what the bearer should want (n.40). A bearer's figure can be
+   inflated (p. 1107). If the bearer's figure is entered, the total is no longer plainly "a floor" in concept
+   1's sense. Met by Decision A.
+3. **Agreement to a risk is not sale of the thing lost** (n.37). This presses on "agreed to bear" wherever the
+   cost is a chance of harm. Met by Decision F.
+4. **"Cannot be priced" has three meanings in the article**: the market cannot, the collective cannot do so
+   acceptably, the holder will not. Concept 6 does not say which. Met by Decision C.
+5. **Cause.** A reader from this tradition will say harm is a conflict between two uses and that "whose act
+   causes it" assumes the answer. The core already declares this a choice (choice 4). Met by a sentence, at
+   Decision H.
+6. **Many bearers.** If each bearer's own agreement is needed, the article predicts holdouts. [Inference: this
+   presses less on a ledger than on a law, since the ledger forbids nothing; an unagreed line is shown as owed.
+   But it returns through Decision A if the bearer's figure is the only one that covers.]
+
+**Does not press.** A sale that harms third parties (p. 1111): the core leaves those parties' lines open. The
+article's weighing of benefits: the scope note sets it aside in terms.
+
+---
+
+*Written blind and committed before any sealed file was opened. Step 3's comparison follows as a new section.*
