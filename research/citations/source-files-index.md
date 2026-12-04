@@ -113,12 +113,17 @@ listed all of them and checked for duplicates.
   every file he uploaded as not removable by it. The session's copies carry the index's names, so those were
   kept and the eleven `(1)` copies are left for him to delete.
 - **No other exact duplicates:** no two other files share a size.
+- **The 37 `.html` files are the pages already converted.** Each has the same name and size as the saved page
+  a session converted on 2026-12-04, and each has its PDF in the folder; three were downloaded and compared
+  byte for byte (identical). No new conversion was needed. The saved pages are also kept nowhere else that
+  lasts (a session's working disk is cleared), so the Drive `.html` files are the only durable originals.
 - **Same source in two forms, both kept:** the 37 `.html` files are the saved pages themselves; the 37 PDFs a
   session made are prints of them. The `.html` is the evidence (its fingerprint is in the PDF's banner).
 - **A third copy of the Annan Plan:** `annanplanmarch302004.pdf` (1,226,958 bytes; 182 pages; made from Word on
   1 April 2004; SHA-256 `a1814fe181c854933994a4764be0979aa50f4f18b7800711a5ec6f16a279242f`). It opens "31 March
-  2004, The Comprehensive Settlement of the Cyprus Problem" and carries the property provisions. **Where he got
-  it is not recorded;** if it is the United Nations' own copy it closes a find-list item.
+  2004, The Comprehensive Settlement of the Cyprus Problem" and carries the property provisions. **It is the United Nations' own copy:** he downloaded
+  it from `https://peacemaker.un.org/sites/default/files/document/files/2024/05/annanplanmarch302004.pdf`
+  (his statement, 2026-12-04). Quotations of the plan should be checked against this copy and cited to it.
 - **In his upload and not yet in the table below** (to be identified and recorded): `oct14.pdf` (the NBER Digest,
   October 2014, 6 pages); `amsterdam-portrait.pdf`; `2026-04-21-Menhaden-Petition.pdf`; the Maryland Matters
   article; `The Problem of Justice Between Generations_….pdf`; `The Swedish Trade Union Confederation - The

@@ -61,7 +61,7 @@ the Introduction; Ostrom, pp. 90–91). Both rows now say so.
 
 | First | Source | Where | What it settles |
 |---|---|---|---|
-| First | The Annan Plan in the United Nations' own copy | The UN peacemaker database | Confirms the property annex's wording. It was read in two copies hosted by interested parties. **2026-12-04:** he uploaded `annanplanmarch302004.pdf` (182 pages). If that came from the UN's site, say so and this row is done |
+| First | The Annan Plan in the United Nations' own copy | The UN peacemaker database | Confirms the property annex's wording. It was read in two copies hosted by interested parties. **2026-12-04:** he uploaded `annanplanmarch302004.pdf` (182 pages). **DONE:** he downloaded it from the UN peacemaker site (`peacemaker.un.org/sites/default/files/document/files/2024/05/annanplanmarch302004.pdf`). A session still owes a check of the property annex's quoted wording against this copy |
 | First | A survey or exit poll of why people voted as they did, on both sides | The University of Cyprus; Cypriot research centres | Voters' own reasons. The journal article on file cites a poll without naming it |
 | | President Papadopoulos's broadcast of 7 April 2004, in full | The Cyprus Press and Information Office; the Cyprus News Agency archive | The No case in his own words |
 | | His letter to the Secretary-General of 7 June 2004, as a United Nations document | The UN Digital Library, Security Council documents, June 2004 | On file only as reprinted in a journal, with scanning errors |
