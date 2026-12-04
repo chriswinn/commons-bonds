@@ -242,3 +242,16 @@ their SHA-256 fingerprints compared with this index: all 25 match, including `Ca
 read through Drive's text, so it has no fingerprint check. Nothing was uploaded, renamed or deleted. The public
 pages fetched for the Libby search are cited by address in
 `libby-cleanup-total_search-and-section-8_extracts_2026-12-04.md` and are not in the folder.
+
+**Added 2026-12-04 (second session, second round).**
+- `Appalachian-Voices_2021_Repairing-the-Damage_report.pdf`: Appalachian Voices, *Repairing the Damage: The
+  costs of delaying reclamation at modern-era mines* (July 2021), 44 pages, 3,071,743 bytes, SHA-256
+  `5622b0b01314d3d02972cfc40fc4fa4570e950c6d4b427d3bbc86111ce896b49`. Fetched from appvoices.org. **Uploaded to
+  the Sources folder, downloaded again and compared: identical.** Searched, not read whole.
+- Carson, Mitchell, Hanemann, Kopp, Presser and Ruud, *A Contingent Valuation Study of Lost Passive Use Values
+  Resulting from the Exxon Valdez Oil Spill*, report to the Attorney General of Alaska (10 November 1992), 133
+  pages, 8,130,399 bytes, SHA-256 `fec373e193f2529f61501156c5c03b59fa78bdcd2fa46ced9ce1c778c0bca1d8`. Fetched
+  from `evostc.state.ak.us/media/3992/econ5.pdf`. **NOT uploaded:** it is over the connector's limit of about
+  7.5 MB a call. The author can save it from that address under the name
+  `Carson-et-al_1992_Exxon-Valdez-contingent-valuation-study.pdf`. Searched, not read whole.
+

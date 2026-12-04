@@ -66,8 +66,12 @@ whole; extracts on who sets the price: `research/citations/calabresi-melamed-197
 own total is "more than $330 million" (2011). Trail and Section 8's upkeep figures:
 `research/citations/libby-cleanup-total_search-and-section-8_extracts_2026-12-04.md`. The ledger row is unchanged.
 (3) All 47 rows of the ledger's 2026-12-03 section are marked ✔ 12-04 (held copy's fingerprint matches; figure
-found in it). They stay unusable in text until he says that counts as his verification. (4) **Waiting on him:**
-the held items, one at a time, Libby first; then, as its own item, who sets the price.
+found in it). They stay unusable in text until he says that counts as his verification. (4) **His reply, 2026-12-04:** no Libby ruling until the search has gone deeper; he will read Calabresi himself
+before the price question. A second round was run the same day (same extracts file): the $250 million includes the
+2003 judgment and covers past and future costs outside the mine; EPA's project leader gave $168 million in March
+2008; nothing posted confirms $540 or $600 million. **Waiting on him:** open the Montana committee papers in a
+browser (addresses in the file), and say whether to draft a records request to EPA and a note to the AP reporter.
+Then the remaining held items, one at a time.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break

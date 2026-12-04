@@ -66,6 +66,100 @@ matches the Record of Decision's two present values.
 
 ---
 
+## Second round, same day (the author's instruction: dig deeper before he decides)
+
+**Standing.** Added after the author declined to rule until the search had gone further. Part A above stands;
+this adds to it. The finding in three lines at the top is unchanged in substance, with one sharpening: **every
+total on record traces to a named EPA project manager speaking to the Associated Press, or to no named source.
+None is in a posted EPA document after May 2011.**
+
+### What the totals look like in order
+
+| As of | Figure | Who says it | Kind |
+|---|---|---|---|
+| 31 Dec 2001 | $54,527,081.11 (Grace) and $5,213,458 (Kootenai Development) | U.S. District Court, 26 Aug 2003, as recited in the 2008 settlement agreement | Record (court) |
+| Dec 2002 | "approximately $79 million" | GAO-03-469 | Record |
+| 2002 through 2005 | "EPA has documented additional remediation costs at the Libby Site of $108 million" | W.R. Grace, Form 8-K, March 2008 | Statement (the payer's, in a securities filing) |
+| March 2008 | "Expenses total $168 million and another $175 million in costs are likely, said Paul Peronard, EPA's Libby project leader." | Associated Press, 12 March 2008 (as carried by *Lincoln Daily News*) | News, attributed to a named EPA official |
+| May 2011 | "more than $330 million" | EPA release, 3 May 2011 | Record (EPA's own words) |
+| May 2015 | "$540 million" | Associated Press; no source named | News |
+| Feb 2016 | "exceeded $540 million last year"; "an estimated $64 million" to finish, "according to documents released Monday" | Associated Press; the $64 million matches the Record of Decision | News; the $64 million is EPA's estimate |
+| 2020, 2022 | "more than $600 million" | Associated Press; no source named | News |
+| 2021, 2022 | "about $600 million, according to various estimates" | Asbestos.com (a law-firm-sponsored site) | News, second-hand |
+
+Wikipedia's "$425 million" by 2015 cites a 2011 *Huffington Post* piece; not opened; it is not a source.
+
+**The two court-and-record sums add up.** $54.5 million through 2001 plus $108 million for 2002–05 is about
+$163 million, close to the $168 million Peronard gave in March 2008. That is a session's sum and comparison.
+
+### The 2008 settlement, from the agreement itself
+
+Source: the Settlement Agreement, filed as Exhibit 10.1 to W.R. Grace's Form 8-K of March 2008
+(`sec.gov/Archives/edgar/data/0001045309/000110465908016758/a08-7429_2ex10d01.htm`); notice of lodging, 73
+Fed. Reg. (17 March 2008), document E8-5229.
+
+> "Debtors shall pay to the EPA Hazardous Substance Superfund $250,000,000 for Past Response Costs and Future
+> Response Costs"
+
+> "'Past Response Costs' shall mean all costs, including but not limited to direct and indirect costs, that EPA,
+> ATSDR, or DOJ on behalf of EPA has paid at or in connection with the Site through December 31, 2005, with the
+> exception of costs incurred or paid at or in connection with OU-3."
+
+"Future Response Costs" are the same, "after December 31, 2005". The Site, for the agreement, "shall not
+include Operable Unit 3" (the mine).
+
+**The $250 million includes the 2003 judgment.** Grace's Form 10-Q for the second quarter of 2008: the
+settlement is "for a payment by Grace of $250 million (including the $54.5 million referenced above). The
+settlement covers all past and future remediation costs in the Libby area, except for those relating to the
+Grace-owned mine." The Associated Press (12 March 2008) reports the Justice Department saying the same. **This
+closes the open line in Part C.** The same 10-Q: the bankruptcy court approved the agreement in June 2008.
+A later filing, per a search summary not opened here, says Grace paid the $250 million plus about $2 million
+of interest.
+
+**What this means for the row (a session's observation, not a ruling).** Grace paid $250 million for
+everything outside the mine, past and future. If the federal spending outside the mine was $540 million or
+more, the public paid the difference. Both ends of that comparison are sourced; the $540 million end is news.
+
+### Other documents opened in this round that give no total
+
+- Federal Register: the 2008 notice of lodging (gives the $250 million only); the 2018 notice of an
+  administrative settlement with Grace for past costs at the mine unit ($219,308 to the Forest Service is the
+  only sum on the page read); the 2020 notice for the railroad decree; the 2019 and 2020 partial-deletion
+  notices. None states what EPA has spent.
+- The railroad consent decree (2020): says the railroad "has previously paid all Past Response Costs"; no sum.
+- EPA's fire-preparedness cost analysis for the mine unit (March 2017, semspub 1871190): no site total.
+- EPA Inspector General's testimony, 1 March 2007: on Libby's funding shortfall and the missing toxicity
+  assessment; no total.
+
+### Where a total would be, and what refused
+
+1. **Montana DEQ's Libby oversight committee papers** (the budget reports of 2020, 2021 and 2025, and
+   "Estimate of Cost: Unfunded Categories", February 2020). Found by search. deq.mt.gov would not connect to a
+   session (three tries, two routes); the Internet Archive holds copies but refuses sessions. **The author can
+   open these in a browser.** Addresses:
+   - `deq.mt.gov/Files/Land/FedSuperFund/Documents/Libby/October 2025/LASOC Budget Report Sept 30 2025.pdf`
+   - `deq.mt.gov/Files/Land/FedSuperFund/Documents/Libby/June 2025/LASOC Budget Report May 31 2025.pdf`
+   - `deq.mt.gov/Files/Land/FedSuperFund/Documents/Libby/2021 Meetings/August 2021/Libby Budget Overview August 2021.pdf`
+   - `deq.mt.gov/Files/Land/FedSuperFund/Documents/Libby/2020 Meetings/February 2020 Meeting/Estimate of Cost- Unfunded Categories.pdf`
+   A search summary says these deal mainly with what remains in the accounts, not with what EPA spent.
+2. **EPA's own cost summary for the site.** EPA keeps an itemized cost summary for every Superfund site (it is
+   what the 2003 judgment was computed from). It is not posted. It can be asked for: from EPA Region 8's Libby
+   project staff, or by a Freedom of Information Act request for "the cumulative site cost summary for the Libby
+   Asbestos Superfund Site, site ID MT0009083840, by operable unit". Nothing is sent without the author.
+3. **The reporter.** Matthew Brown of the Associated Press wrote every piece that carries the $540 million and
+   the $600 million. He can be asked what document or official each came from. Again the author's to send.
+4. **Court files.** The Montana cost-recovery case (*United States v. W.R. Grace*, D. Mont., CV 01-72-M-DWM)
+   holds EPA's sworn cost summaries through 2001 only. The bankruptcy file (*In re W.R. Grace*, Bankr. D. Del.,
+   01-01139) holds the government's proof of claim (No. 9634) and the 2008 motion to approve, which should state
+   costs through about 2007. Both are on PACER; neither would bring the total past 2008. CourtListener refused a
+   session's search (it wants a login).
+
+**A session's assessment.** The court route can confirm about $168 million by 2008 and no more. The only places
+a figure near $600 million can be confirmed are EPA's unposted cost summary, the reporter, or possibly the
+Montana committee papers.
+
+---
+
 ## Section 8 of the remedial action report: the upkeep figure and the exclusion wording
 
 **Source.** EPA and U.S. Army Corps of Engineers, *Final Remedial Action Report, Libby Asbestos Superfund Site,
