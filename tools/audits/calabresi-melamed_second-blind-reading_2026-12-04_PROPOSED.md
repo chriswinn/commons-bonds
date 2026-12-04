@@ -550,3 +550,44 @@ an account that needs no state; no netting; the remainder kept visible; who set 
 accepted, recorded per line; the unit followed along its chain; later people as bearers; reading backward with a
 debt that outlasts the taker. The first session's names to look for (from general knowledge, unread, unverified):
 Kaplow and Shavell; Ayres and Talley; Krier and Schwab; Epstein; the work on compensating wage differentials.
+
+---
+
+# Step 4. The discussion with the author (begun 2026-12-04)
+
+## 4.1 What he took from his own reading, in his words (given before he was shown either list)
+
+Recorded as given, 2026-12-04. A remark, not a ruling.
+
+> "I found almost countless parallels and points between some unsettled points and set assumptions / decisions
+> in the framework. One thing was the requirement of perfect knowledge in their article when it comes to costs
+> and agreements. Another was the discussion of free choice in agreement, and the might makes right argument. A
+> side I was expecting was the various entitlement preferences such and economic efficiency, distribution goals,
+> other justice reasons. It occurred to me that the inversion test addresses the less than "perfect knowledge",
+> and if you flip the entitlements to relate to preferences then the entitlement to not bear  coerced costs you
+> didn't agree to becomes an inalienable right that will put wealth with the cost bearers vs the value takers
+> and it would serve as a common tenant in the unspoken social contract that makes society possible. Otherwise
+> you show a preference to the taker and the person or group that can take without compensating the cost bearers
+> will naturally become more and more wealthy by the act of taking and the inability of the cost bearers to seek
+> redress for the cost they didn't see and were forced to bear. That feels like a significant position that we
+> haven't previously considered or voiced."
+
+**The session's notes on it (not his words; each checked against the page).**
+
+1. *Perfect knowledge.* The article does not require it. It says the no-transaction-cost result holds only if
+   "no transaction costs" is "understood extremely broadly as involving both perfect knowledge and the absence
+   of any impediments or costs of negotiating" (p. 1095), and adds "no one makes an assumption of no transaction
+   costs in practice" (p. 1096). [Inference, his: the inversion test is the framework's answer to knowledge
+   that is less than perfect. Neither session's list had this. It fits concept 2 as worded ("The costs are
+   found, not assumed") and concept 3's "could see the cost".]
+2. *Might makes right.* p. 1090: without a decision on entitlement, "whoever is stronger or shrewder will win".
+3. *Wealth follows the entitlement.* The article says so for a single placement: "the placement of entitlements
+   has a fundamental effect on a society's distribution of wealth" (p. 1098); p. 1095 on Taney and Marshall.
+   That the taker grows "more and more wealthy" over time is his extension; the article does not say it.
+4. *The social contract.* Nearest passage: absent the state, people "would probably agree on rules of behavior"
+   and these "social compacts" would "give rise to what may be called obligations" (n.4, pp. 1090–1091).
+5. *Where it lands on the merged list.* It supplies reasons for choice 1 (item 9), and they are two of the
+   article's three kinds: a distributional reason and a justice reason. It also bears on item 1.
+6. *One word to settle before anything is built on it: "inalienable".* In the article an inalienable
+   entitlement is one the holder may not sell even willingly (p. 1092). Concept 3 lets a bearer's knowing and
+   free agreement cover a cost. Put to him as a question; see the chat of this date.
