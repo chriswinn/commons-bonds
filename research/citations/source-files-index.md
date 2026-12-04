@@ -25,7 +25,7 @@ originals byte for byte. Both came back identical.
 
 **The full upload of 2026-12-04.** At the author's instruction every source file the sessions of 2026-12-03 had
 saved was uploaded, then downloaded again and compared byte for byte. **Fifty-three files came back identical; none
-came back different.** With the two test files above, the folder holds 55 good files and two empty ones (below).
+came back different.** With the two test files above, the folder holds 55 files.
 
 *Sixteen PDFs as published* (the author asked for "the remaining 14"; the count was wrong and there were 16):
 
@@ -90,14 +90,13 @@ differs from the live page; the text is the page's text. Cite the page, not the 
 | `Virginia_RD587_2023_shad-summary-page.pdf` | 66,338 | `d0b2d455c421585eae7964dee2df7bbc853880f544474b4ac0e91a3fe14fb866` | Identical |
 | `WHRO_2026-09-25_coal-dust-study.pdf` | 201,238 | `c546e356c07757cf0a57e3909c784cb1d9531cd14201c0ec7136fdd51655cd93` | Identical |
 | `WorldBank_2026-05-19_carbon-pricing-release.pdf` | 55,480 | `df5dcbd00abeb4c662df707a302befc260376f82c6b5790c31e3bf65c03eb4b6` | Identical |
-| `MD-DNR_Commercial-Striped-Bass_v2.pdf` | 91,674 | `66785d0e99975d302dd432bb11087781405fdb2dd12397baf5e03e72eb795c93` | Identical |
-| `MD-DNR_Winter-Dredge-Survey_v2.pdf` | 79,763 | `2c2b8367ae9f567036b1e111734189eeb34e0f1a60f323eff2126d1720ec0a7e` | Identical |
+| `MD-DNR_Commercial-Striped-Bass.pdf` | 91,674 | `66785d0e99975d302dd432bb11087781405fdb2dd12397baf5e03e72eb795c93` | Identical |
+| `MD-DNR_Winter-Dredge-Survey.pdf` | 79,763 | `2c2b8367ae9f567036b1e111734189eeb34e0f1a60f323eff2126d1720ec0a7e` | Identical |
 
-**Two empty files are in the folder, for the author to delete.** `MD-DNR_Commercial-Striped-Bass.pdf` (2,424
-bytes) and `MD-DNR_Winter-Dredge-Survey.pdf` (1,922 bytes) were uploaded before a word count showed they held the
-banner and no page text (those pages hide their text until scripts run). They were rendered again as the two
-`_v2` files in the table, which carry the text (1,944 and 1,226 words) and the quoted passages. A session does
-not delete in Drive, so the two empty files stay until he removes them. Use the `_v2` files only.
+**The two empty renders are gone (2026-12-04, at the author's instruction).** `MD-DNR_Commercial-Striped-Bass.pdf`
+(2,424 bytes) and `MD-DNR_Winter-Dredge-Survey.pdf` (1,922 bytes) had uploaded with the banner and no page text.
+A session moved both to Drive's trash, then renamed the two re-rendered files to take their names. The contents
+and fingerprints of the re-rendered files are unchanged; only the `_v2` was removed from each name.
 
 **One file is for him to upload:** the *Cyprus Mail*'s copy of the Annan Plan (30 MB, over the limit). The ATAA
 copy of the same text is in the folder.
@@ -116,7 +115,9 @@ copy of the same text is in the folder.
 **The procedure from here** (a session's reading of his instruction; he has not ruled each step):
 
 1. PDFs only. A web page is saved as a dated PDF before it is uploaded.
-2. Each file is named as this index names it, at upload. Nothing already in Drive is renamed, moved or deleted.
+2. Each file is named as this index names it, at upload. Inside this folder a session may rename a file or move
+   one to the trash (his instruction, 2026-12-04); it looks at the file first and records the change here.
+   Nothing outside this folder is touched.
 3. After every upload: download, compare, and record the full SHA-256, the size and the date here. A file that
    comes back different is reported to him and not relied on.
 4. Extracts and notes stay in this repository. Nothing a session writes goes to Drive.

@@ -31,6 +31,11 @@ library). Nothing else changes.
 *His words: "let's use Google Drive but only use it for this … allow you to upload and download .pdf files to
 google drive for this usecase." The "how to apply" list is the session's reading.*
 
-**Note for him:** his personal settings still say "Never write to Google Drive." Until that line carries this
-exception, a new session may decline. Suggested wording: "Never write to Google Drive, except to upload or
-download source PDFs in my private Sources folder (see tools/memory/feedback_drive_sources_folder_exception.md)."
+**Widened 2026-12-04 (his words: "change the settings to allow you to delete & rename files in drive").** A
+session may also rename files and move files to the trash. *The session's reading:* this applies inside the
+Sources folder only; everything else in Drive stays read-only, and /Noema/ and /Berggruen Institute - Essay/ are
+never touched. Before a delete or rename: read the file's record (name, size, folder), then act, then record it in
+`research/citations/source-files-index.md`. Trash is not permanent deletion; he can restore for 30 days.
+
+**Note for him:** the replacement settings text given to him on 2026-12-04 carries this exception. Until he
+pastes it, his settings still say "Never write to Google Drive" and a new session may decline.
