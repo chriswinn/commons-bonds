@@ -651,3 +651,43 @@ states, and a payment without agreement leaves the line marked "paid, not agreed
 4. The claim that such a society becomes "unstable and untenable" is his argument, a claim about the world with
    no source on file. It is held as a claim to test. The nearest ruled text is concept 1: "When someone else
    pays, the cost has moved, not gone."
+
+## 4.4 His correction of the session's mode (2026-12-05), and his thoughts so far, sorted
+
+**His correction, recorded as given:**
+
+> "I'm not making rulings I'm having a discussion of thoughts and asking for you to help me sort them out and
+> figure out if they add to the book/framework, settle or raise unresolved points in the book/framework, and how
+> they sit adjacent to or extend beyond existing work."
+
+The session had asked him twice to rule on item 1. That was the session's error of mode. **From here this is
+a discussion. No ruling is sought until he says he wants to give one.** Sections 4.1 to 4.3 are remarks.
+
+**His thoughts so far, sorted (the session's sorting, all of it inference unless a page or a ruling is given).**
+"Existing work" means the 1972 article only, plus named works known by title and unread.
+
+| # | His thought | Adds to the framework? | Settles or raises | Against existing work |
+|---|---|---|---|---|
+| T1 | The inversion test answers knowledge that is less than perfect. | Yes: it ties concept 2 to concept 3. A bearer "could see the cost" only if the cost has been found; the inversion test is how it is found. | Helps settle "the agreement test … in the appendix" (listed as not closed). Raises: whose job it is to run the test before a deal, and what follows for a cost nobody could have found at the time (ruling 37's oil worker). | The article treats perfect knowledge as part of an assumption nobody makes in practice (pp. 1095–1096) and offers no way of finding costs. A method for finding them is beyond the article. To test. |
+| T2 | The right not to bear a cost one did not agree to is intrinsic, a basic right. | Yes: a ground for choice 1. The core states its choices and gives no reasons. | Raises merged item 9 (whether reasons are stated, and where: the appendix, not the core's plain text, on the pattern of ruling 36). Does not change that it is a choice: "A reader who chooses differently will get a different ledger". | The article says the starting entitlement is chosen on efficiency, distribution or "other justice reasons", and admits "it is hard to know what content can be poured into that term" (p. 1102). T2 is content for that third heading. |
+| T3 | Behind a veil of ignorance nobody would accept a rule under which a taker may always pay an outside figure and never ask. | Yes: an argument for T2, and the first reason of its kind in the project. | Raises merged item 1 sharply: choice 1's "or", as worded, permits what he says nobody would accept. That is a question about ruled text, to bring to him when he chooses. It must also meet two cases from the article: the holdout (pp. 1106–1107) and the bearer who cannot be asked. | Beyond the article, which sets justice aside ("We have said that we would say little about justice, and so we shall", p. 1123) and whose own no-knowledge experiment ends in indifference (p. 1102). **Not beyond the field:** this is Rawls's method and a long contract tradition, unread here. What may be his own is the use: applying it to who holds the right over a cost nobody priced, and joining it to a ledger. To test. |
+| T4 | Favour the taker and takers grow wealthier by taking, while bearers cannot seek redress for costs they did not see. | As a reason behind the veil, yes. As a statement about the cases, no: see the next column. | Meets ruling 40: the finding "claims no pattern across the cases", and "no recourse" was found not to hold for all of Deepwater. T4 can stand as an argument about a rule (what a society with that rule would tend to), not as something the cases show. Also touches the question held for Darity: whether the taker includes those who benefit. | The article gives the one-step version: "the placement of entitlements has a fundamental effect on a society's distribution of wealth" (p. 1098). The build-up over time is his. To test. |
+| T5 | Costs then shift from individuals to communities, companies, governments, until the society is unstable. | A claim about the world. It restates concept 1 ("the cost has moved, not gone") and concept 4 ("who pays matters") as a prediction. | Same limit as T4 under ruling 40 ("Paid later, and from the public" failed for Deepwater). Needs evidence before it is said as fact. Could be said as a labelled thought experiment (ruling 64). | Not in the article. The nearest line is n.69, p. 1125: when society pays, the thief "will not feel the impact". Later work unread. |
+| T6 | Free choice in agreement; might makes right. | Already in the core: "free to refuse it". | Settles nothing new; confirms the core's test is aimed where the article's baseline is. | Same ground: without a decision on entitlement "whoever is stronger or shrewder will win" (p. 1090). |
+| T7 | Anyone could take for a token fee what another taker has already taken. | Two points in one. The token fee is about the size of the figure (item 2). The second taker is about the chain: the taker "is a role, filled by every party whose act causes a cost along the unit's life". | Raises a small question for the cases: when a taken thing changes hands, what does the later hand owe? Choice 4 answers in principle ("each for the costs its own act causes"). | The article has two sides, not a chain. To test. |
+
+**What the sorting shows, in three lines.**
+
+1. Most of what he has said is one new layer: *reasons* for choice 1. The core has none; the article offers a
+   menu and mostly argues from efficiency. He is arguing from justice and distribution. That is a position, and
+   it is his.
+2. One thought (T1) is not about reasons at all. It joins two concepts already ruled and may close an open
+   item.
+3. Two thoughts (T4, T5) are strong as arguments about a rule and unsupported as statements about the cases.
+   Ruling 40 already drew that line.
+
+**The strongest reply a reader of the article would make**, so it can be thought about: nobody behind the veil
+would choose "always ask" either, because they might be the one who needs the park, or a bearer who cannot be
+asked. The article's answer is the outside figure. The framework's possible answer is that it forbids nothing:
+it shows a cost as paid and not agreed, and leaves the decision to those deciding (scope note). Whether that is
+enough of an answer is his to think about.
