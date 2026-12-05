@@ -30,6 +30,9 @@ underneath it; for something current it reports what any current review of it re
 2. Rulings 57 onward: the end of `tools/audits/framework-core-sentences_economic-translation_2026-11-29_PROPOSED.md`.
    Ruling 69 (2026-12-05; four statements on agreement and money) is provisional: flagged by him for review after
    the literature sessions.
+   **Ruling 70 (2026-12-05): the four are written into the core** as a note after concept 3, so that the
+   literature sessions read "covered" as he means it. No other sentence of the core is changed. He is not yet
+   satisfied with the wording; it is reviewed after the literature sessions.
 3. The plan: `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 4. The case inventory: `tools/audits/case-inventory_cases-first-build_2026-12-03.md`.
 5. The register of working rules: `tools/audits/working-rules-register_2026-12-03.md`.
@@ -138,7 +141,8 @@ literature sessions are completed"):** four statements on agreement and money ar
 (nothing ends the matter without the bearer's knowing and free agreement; what is given is part of what is
 agreed to and never stands in for it; money set aside, held for or received without agreement is shown, marked
 not agreed; a bearer who cannot be asked can still have money set aside or held, and the line says so). FLAGGED:
-reviewed after the literature sessions. The core's text is unchanged. **Literature reading in four parallel lanes,
+reviewed after the literature sessions. **RULING 70 (same day): the four are written into the core as a note
+after concept 3;** no other sentence changed; wording still open to him. **Literature reading in four parallel lanes,
 PROPOSED:** `tools/workstream-handoffs/literature-reading_four-lanes_kickoff_2026-12-05_PROPOSED.md`, with a dated
 exception written into CLAUDE.md that is in force only once he confirms it. **Waiting on him:** his go-ahead for
 the lanes. Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.

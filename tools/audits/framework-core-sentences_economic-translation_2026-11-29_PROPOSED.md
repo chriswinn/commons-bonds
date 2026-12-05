@@ -2308,3 +2308,19 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
       The veil's use, the few for the many, and every claim of going beyond the literature stay parked.
     - **Not confirmed by this message:** the go-ahead for the four literature lanes and the dated exception
       in CLAUDE.md.
+
+70. **The four statements are written into the core, 2026-12-05.** His words: "Write the four into the core so
+    the literature sessions don't read them with the same error we have been running into. I'm not convinced we
+    got the prose perfect, but I don't want to negatively effect the literature sessions by not including them
+    as they are."
+    - **What was done.** A "Note on agreement and money" carrying the four statements of ruling 69, word for
+      word, was added to the core's reference text after concept 3
+      (`tools/audits/slim-core_seven-concepts_assembled-for-set-ruling_2026-12-02.html`), with a line at the
+      head of the file saying the text has changed once since 2 December. This corrects the session's record
+      under ruling 69, which had left the core unchanged.
+    - **What was not done.** No other sentence of the core was changed. The flagged passages keep their
+      wording; the note says how they are read.
+    - **The session's choices, for him to correct:** the placement (after concept 3), the note's title and
+      question, and the sentence naming which passages it governs. None of those is his wording.
+    - **Standing.** Provisional by his own words. The note and the flagged passages are reviewed together
+      once the literature sessions are completed.

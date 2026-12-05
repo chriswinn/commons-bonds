@@ -1714,3 +1714,13 @@ together.
 the flagged passages (4.20 A, with the two added in 4.21) stand as worded until the single rewording session.
 **For him to correct if he meant otherwise:** "add them" was taken as "add them to the record of rulings", not
 "write them into the core now". The message was not taken as the go-ahead for the four lanes.
+
+## 4.23 The four written into the core (2026-12-05; his words as given; ruling 70)
+
+> "Write the four into the core so the literature sessions don't read them with the same error we have been
+> running into. I'm not convinced we got the prose perfect, but I don't want to negatively effect the literature
+> sessions by not including them as they are."
+
+Done as a note after concept 3 in the core's reference text; no other sentence changed. The reading in 4.22
+("add them" as the record of rulings only) is corrected by this. Placement, title and the line naming the
+passages it governs are the session's and are his to change.

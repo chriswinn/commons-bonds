@@ -109,3 +109,7 @@ The author added four statements on agreement and money to the record of rulings
 report) and flagged them for review once the literature sessions are completed. Each lane notes, in its findings
 file, any source that bears on one of the four, with page. The merging session gathers those notes and puts the
 four back to him. No lane rewords them.
+
+**Added later the same day (ruling 70).** The four are now in the core itself, as the "Note on agreement and
+money" after concept 3. Read the core with that note: no sentence of the core means that a taker may pay and take
+without the bearer's agreement. The note's wording is provisional; compare the literature against its meaning.
