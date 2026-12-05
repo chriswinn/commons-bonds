@@ -1206,3 +1206,43 @@ filled and the second is not, or when both are empty.
   unagreed for good. Ruling 27's note takes the other view for them: covering is what can be done. His reason
   for ruling 67 offers a middle: the money waits, and a later bearer may accept it or not on arrival.
 - The few speaking for the many (merged item 10). Still parked.
+
+## 4.15 The money that waits, and why waiting is not enough (2026-12-05; his words as given; a remark)
+
+> "I think the "middle: the money waits, and a later bearer may accept it or not." Is exactly what would happen
+> if a later Cyprus vote or Lakota acceptance happened. However they will never have standing to really
+> renegotiate the terms they are happy with unless they are granted the right to not bear costs they didn't
+> agree to. Same as the descendants of enslaved people. Otherwise they are negotiating from a position where
+> they are just trying to recoup some of the damages with little standing to force the taker to pay as much as
+> the cost bearer wants."
+
+**Sorted (the session's; inference unless a page or ruling is given).**
+
+- **What it distinguishes.** Two things a bearer may or may not have after the fact:
+  - a *veto*: the power to accept or refuse what is offered;
+  - a *voice*: a say in the terms, their form and amount.
+  Money that waits gives the first and not the second. The offer can be refused for ever and never improved.
+  His point is that only the right in choice 1 gives the second.
+- **Beside the article.** This is its liability rule seen from the holder's side: "the holder's complaint that
+  he would have demanded more will not avail him once the objectively determined value is set" (p. 1092).
+  Waiting money lets the complaint stand on the record; it still does not avail.
+- **Where it bites in the framework: the cost side, not the covered side.** Ruling 67 says a sum set aside
+  "counts as set aside" against its cost and is shown as "not accepted". If the cost on that line is entered at
+  the figure the taker's court set, and the sum set aside equals it, the line shows nothing owed, though
+  refused. On his thought that cannot be the whole reading, because the figure itself was never the bearer's.
+  So the question is whose figure defines the cost (merged item 2). The first session's option there (where the
+  bearer rejects the figure, the remainder is an open line) is what his thought asks for. This session noted
+  in 3.3 that the option carries a choice inside it, that the bearer's word is enough to keep a line open. He
+  has now made that choice in discussion and given the reason for it (4.10, 4.11, here). Not a ruling.
+- **"Granted", and by whom.** The framework cannot grant a right in law. It can adopt the right as its own
+  choice, which choice 1 does, and keep its account accordingly: a line is not closed by a figure the bearer had
+  no voice in. That is standing in the framework's accounting, his distinction of 2026-12-03. Legal standing
+  stays with "law and politics" (concept 7).
+- **"As much as the cost bearer wants."** A reader will take this as a bearer naming any sum (4.10, point 1).
+  The open line answers it without a number: the sourced figure stands as a floor, the remainder is open, and
+  the ledger enters no sum the bearer merely states. He may want to put the thought in that form, so the claim
+  is to a voice in the terms and not to whatever is asked.
+- **The two directions differ.** Looking ahead, the right does its full work: the taker must ask, either side
+  can walk away, and cases like these three do not arise. Looking back, the harm cannot be withdrawn, and the
+  most the ledger can do is refuse to call the matter closed. His three cases are all looking back, which is
+  why they feel intractable; the right's strongest ground is the look ahead.
