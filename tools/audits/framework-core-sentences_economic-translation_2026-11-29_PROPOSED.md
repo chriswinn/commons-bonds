@@ -2324,3 +2324,18 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
       question, and the sentence naming which passages it governs. None of those is his wording.
     - **Standing.** Provisional by his own words. The note and the flagged passages are reviewed together
       once the literature sessions are completed.
+
+71. **The veil, on the middle course, is included in the core, 2026-12-05; its use is not decided.** His words:
+    "Also include the veil 'middle course: the framework states the veil as a reason, and the book offers it to
+    readers as a labelled thought experiment they can run themselves, outside the seven concepts. That keeps
+    most of what a tool would give and loses none of the four things. I'd decide it after the reading.'"
+    - **What was done.** A note beneath the framework's choices in the core's reference text: his version of
+      the veil in his words of the same day ("you don't know if you will be a cost bearer or taker or if you
+      are the strongest taker"), as a reason offered for choice 1, with the middle course stated.
+    - **How the session took "include" (for him to correct):** into the core, as with the four (ruling 70),
+      so that the literature sessions read it. If he meant only the lanes' kickoff, the note comes out.
+    - **Not decided:** whether the veil is a reason, a tool, or the middle course. He decides after the
+      reading. No concept, choice or scope-note sentence is changed.
+    - **The session's sentences in the note, not his:** the one-sentence statement of his argument, and the
+      line that it is not a concept, a choice or a test the ledger applies.
+    - **Sources.** The device is Rawls's; Rawls, Locke and Rousseau are unread and uncited.

@@ -1724,3 +1724,12 @@ the flagged passages (4.20 A, with the two added in 4.21) stand as worded until 
 Done as a note after concept 3 in the core's reference text; no other sentence changed. The reading in 4.22
 ("add them" as the record of rulings only) is corrected by this. Placement, title and the line naming the
 passages it governs are the session's and are his to change.
+
+## 4.24 The veil's middle course included in the core (2026-12-05; his words as given; ruling 71)
+
+> "Also include the veil "middle course: the framework states the veil as a reason, and the book offers it to
+> readers as a labelled thought experiment they can run themselves, outside the seven concepts. That keeps most
+> of what a tool would give and loses none of the four things. I'd decide it after the reading."
+
+Done as a provisional note beneath the choices in the core's reference text, carrying his version from 4.20.
+Its use stays undecided until after the reading.
