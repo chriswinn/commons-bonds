@@ -1662,3 +1662,45 @@ philosophy lane to find.
 ### D. The literature reading: broad, in parallel lanes
 
 Kickoff written, PROPOSED: `tools/workstream-handoffs/literature-reading_four-lanes_kickoff_2026-12-05_PROPOSED.md`.
+
+## 4.21 The words for money without consent (2026-12-05; his words as given; suggestions; nothing ruled)
+
+> "Consider, instead of marked "paid" or "set aside" for numbers 2-4 how about something like "held for" or
+> "set aside" or "bonded" but marked as not consented or agreed to. ; What are your suggestions?"
+
+**The session's suggestions (he asked; these are words offered for his choice).**
+
+1. **Drop "paid" as a status word.** It is the taker's word and it sounds like a discharge, which is the
+   misreading this whole discussion has been about. But it cannot simply become "held": in some cases money did
+   reach the bearers without their agreement, and the ledger has to be able to say so.
+2. **Name the money by where it sits, in three plain words.**
+   - *set aside*: put toward a named cost, still under the taker's control. The core's own word (concepts 1, 4
+     and 5; ruling 67).
+   - *held for*: out of the taker's hands, in the bearer's name, waiting. This is his word and it fits the case
+     behind ruling 67 exactly (his reason then: "kept in escrow and not forfeited").
+   - *received*: it has reached the bearer. The bearer's word, where "paid" is the taker's. It states a fact
+     and claims no settlement.
+   The difference between the first two is real: what a taker has set aside on its own books it can take back.
+   Whether that difference changes what counts is the cross-case question "what counts as paid" (step 3 report,
+   part 6), which is where it should be settled.
+3. **"Bonded": hold it back for now.** It is attractive because it ties the status to the framework's own name.
+   Three cautions. "Commons bond" is one of the four names a reader is to carry away, and its two forms are
+   still unnamed (hard call 8); a status word built on it should wait for that. "Bond" already means a traded
+   promise to pay, and one of his own cases turns on such paper (the Cyprus plan's "compensation bonds"), where
+   "bonded" would mean nearly the opposite of money safely held. And "bonded" does not say where the money is.
+4. **One word for the other column, and four states.** "Agreed", since the core's word throughout is
+   "agreement". Then: *agreed*; *refused*; *not asked*; *cannot be asked*. "Accepted" is kept for the narrower
+   act of taking money that is waiting, so that the veto and the voice (4.15) do not blur: a bearer can accept
+   a sum and still not have agreed that it ends the matter, and the line would say which.
+5. **His four statements with these words (for him to correct).**
+   1. Nothing ends the matter without the bearer's knowing and free agreement.
+   2. What is given is part of what is agreed to. It never stands in for agreement.
+   3. Money set aside, held for a bearer, or received by them without agreement is real and is shown, marked
+      not agreed.
+   4. Where a bearer cannot be asked, money can still be set aside or held for them, and the line says they
+      could not be asked.
+
+**For the revisit list (4.20 A), found while checking the core's use of "paid":** concept 5's second sentence
+("actually been paid, set aside or knowingly accepted") and concept 4 ("What is paid toward no named cost";
+"pays for repair") use the same word. They stand as worded; they belong with the passages to be looked at
+together.
