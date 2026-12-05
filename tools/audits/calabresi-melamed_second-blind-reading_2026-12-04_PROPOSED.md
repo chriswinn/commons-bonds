@@ -913,3 +913,38 @@ work and the contract tradition are read.
    later work on property and liability rules. Item 9 (reasons) is written into the appendix only after that.
 4. Kept for the unsent Darity points file if he wishes: whether the veil argument fits or cuts across Darity
    and Mullen's grounds. Nothing is sent.
+
+## 4.9 "A taker may pay and never ask": whose sentence it is (2026-12-05)
+
+**His words, recorded as given:**
+
+> "I definitely didn't mean to write or state that, "a taker may pay and never ask." Let's revisit that text and
+> strike it."
+
+**For the record: he never wrote or said it.** The sentence is the session's. It first appeared in chat on
+2026-12-05 as the session's reading of choice 1 ("As worded, a taker may always pay an outside figure and never
+ask"), and he quoted it back in 4.3 in order to reject it. It also stands behind Part 5 point 1, the Step 3
+table, and 4.8 "What needs refining", point 2. **Wherever it appears in this file it is the session's inference
+about how the ruled wording can be read, and never a statement of his position.** His position, in his words,
+is in 4.1, 4.3 and 4.5: he rejects it.
+
+**Where the reading comes from (the ruled text, quoted, unchanged).**
+
+- Choice 1: "The taker must cover the cost or have that person's knowing and free agreement."
+- Concept 3: "A cost can be covered in only two ways: by what is set against it, or by the agreement of the
+  person who bears it."
+- Concept 1: "what the taker has covered: what the taker has paid or set aside toward each cost, and what the
+  person bearing a cost knowingly and freely agreed to bear."
+
+**How far the reading is fair (the session's view, corrected).**
+
+- The session overstated it. The core nowhere says a taker *may* do anything. It is a ledger: "It does not
+  weigh benefits, and it does not say whether a taking was worth it" (scope note). Concepts 1 and 3 say when a
+  line no longer shows money owed. They give no permission.
+- Ruling 67 already separates the two things for money set aside: "Setting money aside is not the bearer's
+  agreement, and the ledger does not treat it as one."
+- What remains is narrower: choice 1's second sentence uses "must … or", and a reader can take that "or" as
+  the taker's to choose. Nothing ruled says so, and nothing ruled says otherwise.
+
+**Nothing in the core has been struck or changed.** The core is ruled text and only he can change it. What he
+wants struck has to be settled first; put to him in chat.
