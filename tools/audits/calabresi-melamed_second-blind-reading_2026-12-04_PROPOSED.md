@@ -1100,3 +1100,43 @@ agreement to the restitution, its form and amount.
 - Add a clarifying point that paying is not agreeing, extending ruling 67 from money set aside to money paid.
 - Reword choice 1's second sentence so the two halves are tied to their situations. This alone changes ruled
   text.
+
+## 4.13 What the "or" was meant to say (2026-12-05; his words as given; his account of his own meaning, not a new ruling)
+
+> "We spoke about this before and this later session are bringing up a point either I or a previous session
+> warned might happen. The "or" reads as a logical "either or" statement. But it was meant as a "this and / or
+> that". E.g. you can proceed with my fully informed and free agreement (and no payment). Or you can proceed
+> with my fully informed and free agreement and compensation I agreed to."
+
+**Checked against the record: he is right, and it was already ruled.** Ruling 20 (2026-12-01), on the wording
+of concept 3:
+
+> "'Alone or together' was considered and left out for readability. With it goes a line for the economic
+> translation beside the sentence, not for the plain text: cover may be partial, and the two may combine on one
+> cost."
+
+With it, his suggestion of the same day, which became the line ahead of the core: the seven "are read as a
+set, so that no sentence is quoted against the others."
+
+So the inclusive sense was decided, and the words that would have shown it in the plain text were left out for
+readability, with a line owed to the economic translation. That line has not yet been written, because the
+translation has not been drafted. **Both sessions that read the article missed ruling 20** (the kickoff listed
+rulings 36, 37 and 67 only). The first session called the "or" "the difference between a liability rule and a
+property rule"; this session read it as the taker's option (R1 in 4.12). Both readings were of the plain text
+without the ruling that governs it. R1 is withdrawn. This is the misreading ruling 20 foresaw. A search of the
+rulings report and the 2026-12-02 conversation found ruling 20 and no separate passage worded as a warning.
+
+**What follows for the comparison above.** Part 5 point 1, merged item 1 and 4.8 point 2 were built on R1. On
+his meaning there is no conflict between his reasoning and choice 1. What remains of item 1 is whether the
+plain text should show the meaning, or whether the owed line in the translation is enough. His to weigh; not
+pressed.
+
+**One thing his statement adds beyond ruling 20, and one thing it leaves unsaid.** [Inference.]
+
+- Ruling 20 says the two "may combine". His two examples both *contain* agreement: agreement with no payment;
+  agreement with compensation "I agreed to". In neither is there payment without agreement. That is stronger
+  than "alone or together": it makes agreement the constant and payment something agreed within it.
+- The record also holds cases with payment and no agreement: ruling 27's note ("for people who come later only
+  the first half can apply (they cannot be at the table, so the taker must cover the cost)") and ruling 67
+  ("set aside, not accepted"). His statement does not mention these. It may be that his examples were of a
+  bearer who can be asked, and the other cases stand as ruled. Put to him as a question of what he meant.
