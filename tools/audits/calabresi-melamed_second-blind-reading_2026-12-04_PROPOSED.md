@@ -786,3 +786,38 @@ not yet verified by him; nothing from Darity's call is used).
 article's vocabulary in the appendix's case sections. Raises: item 4; and whether the finding may say something
 about the *form* an answer took (a fact of each case) without claiming a pattern. Beside existing work: the
 article's p. 1091 is direct support. Beyond: untested.
+
+## 4.6 His correction of thought T5 (2026-12-05; recorded as given; a remark)
+
+The session had summed up T5 in chat as costs shifting "upward". That word was the session's, not his.
+
+> "I didn't mean to infer that costs would shift "upwards" but that value would simply be taken again and again
+> by whomever was stronger or had other means to let them keep taking. A knock on effect would be that any
+> larger person, or entity with more sources could simply step in and take from the taker. So the cost wouldn't
+> shift upwards. They would simply shift haphazardly around society and be forced again and again upon people
+> without standing to stop it."
+
+**T5 as corrected, sorted (the session's sorting; inference unless a page is given).**
+
+- **What it says.** Under a rule of take and pay without asking, taking repeats; a stronger party can take
+  from the taker in turn; costs move around with no direction and land on whoever lacks the standing to stop
+  them.
+- **Beside existing work: closely.** This is the article's starting point and its reason for refusing to let a
+  thief simply pay. Without a decision on entitlement, "whoever is stronger or shrewder will win" (p. 1090);
+  "If Marshall's gang possesses superior brain and brawn to that of Taney, Marshall's gang will get the
+  cabbages" (n.5, p. 1091). And: "The thief not only harms the victim, he undermines rules and distinctions of
+  significance beyond the specific case" (p. 1126). It is also old ground in the contract tradition he named
+  (unread here). So this thought is not beyond the article; it is the article's own reason, which he reached
+  independently.
+- **What it adds to his veil argument.** It answers the weakness noted in 4.5 A. If a taker's own holdings can
+  be taken by anyone stronger for an outside figure, then a person behind the veil rejects the rule even if
+  they expect to be a taker. The argument no longer depends on the two positions being unequal. One limit: if
+  the outside figure were truly full, the taken-from taker is paid; so the argument still leans on the figure
+  falling short, which the article grants: it is "only an approximation" and "no indication that it is worth
+  more to the thief than to the owner" (p. 1125).
+- **Against the rulings.** "Haphazardly" agrees with ruling 40, which found no pattern in who ends up paying.
+  It fits concept 1 ("When someone else pays, the cost has moved, not gone") without adding a direction. "Take
+  from the taker" fits the taker as "a role, filled by every party whose act causes a cost along the unit's
+  life". "Without standing" is his word from 2026-12-03 for standing within the framework's accounting.
+- **Still a claim about a hypothetical society**, not about the cases. Usable as a labelled thought experiment
+  (ruling 64).
