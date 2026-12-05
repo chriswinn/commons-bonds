@@ -1704,3 +1704,13 @@ Kickoff written, PROPOSED: `tools/workstream-handoffs/literature-reading_four-la
 ("actually been paid, set aside or knowingly accepted") and concept 4 ("What is paid toward no named cost";
 "pays for repair") use the same word. They stand as worded; they belong with the passages to be looked at
 together.
+
+## 4.22 The four statements added (2026-12-05; his words as given; recorded as ruling 69, flagged)
+
+> "The four as suggested add them, yet flag them for review after the literature sessions are completed."
+
+**How it was recorded.** As ruling 69 at the end of the rulings report, with the four statements as worded in
+4.21 item 5 and his flag: reviewed once the literature sessions are completed. The core's text is not changed;
+the flagged passages (4.20 A, with the two added in 4.21) stand as worded until the single rewording session.
+**For him to correct if he meant otherwise:** "add them" was taken as "add them to the record of rulings", not
+"write them into the core now". The message was not taken as the go-ahead for the four lanes.

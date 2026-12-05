@@ -2281,3 +2281,30 @@ Register: `tools/audits/working-rules-register_2026-12-03.md`. Part 1 rows are p
     - **His correction on question 3, recorded earlier as a remark:** a cost caused by one act being
       reserved as a single sum is not a break; "the whole" can be a whole act of taking, as against many
       along a supply chain. The step 3 kickoff adds a mark, "needs a convention", for cases of that kind.
+
+69. **Four statements on agreement and money, added 2026-12-05; FLAGGED FOR REVIEW once the literature
+    sessions are completed.** His words: "The four as suggested add them, yet flag them for review after the
+    literature sessions are completed." The four, as last worded for him (second-reading file, section 4.21,
+    item 5):
+    1. Nothing ends the matter without the bearer's knowing and free agreement.
+    2. What is given is part of what is agreed to. It never stands in for agreement.
+    3. Money set aside, held for a bearer, or received by them without agreement is real and is shown, marked
+       not agreed.
+    4. Where a bearer cannot be asked, money can still be set aside or held for them, and the line says they
+       could not be asked.
+    - **Standing.** Added to the record of rulings at his word, and provisional by his own flag: they are
+      reviewed after the literature sessions and may be reworded or withdrawn then.
+    - **How the session recorded "add them" (for him to correct).** Recorded here, as a ruling. The core's
+      text is not changed. The passages he flagged for revisit (concept 1's third sentence; concept 3; choice
+      1's second sentence; the last clause of the note to concept 2; concept 5's second sentence; concept 4's
+      "paid"; rulings 20, 27's note and 67) stand as worded until the single rewording session after the
+      reading. Until then, where one of those passages can be read two ways, these four say which way he means.
+    - **The words that came with them, not separately ruled:** the three words for where money sits (set
+      aside; held for; received) and the four states of agreement (agreed; refused; not asked; cannot be
+      asked). "Bonded" is held back. "Paid" is dropped as a status word in new work; it stays where the core
+      has it.
+    - **Not ruled:** his direction on points 2 to 4 of 2026-12-05 (the sourced figure as a floor; agreement to
+      the restitution closes the line after the fact; "cannot be asked") is still provisional and unnumbered.
+      The veil's use, the few for the many, and every claim of going beyond the literature stay parked.
+    - **Not confirmed by this message:** the go-ahead for the four literature lanes and the dated exception
+      in CLAUDE.md.

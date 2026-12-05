@@ -28,6 +28,8 @@ underneath it; for something current it reports what any current review of it re
 
 1. The core: `tools/audits/slim-core_seven-concepts_assembled-for-set-ruling_2026-12-02.html`.
 2. Rulings 57 onward: the end of `tools/audits/framework-core-sentences_economic-translation_2026-11-29_PROPOSED.md`.
+   Ruling 69 (2026-12-05; four statements on agreement and money) is provisional: flagged by him for review after
+   the literature sessions.
 3. The plan: `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 4. The case inventory: `tools/audits/case-inventory_cases-first-build_2026-12-03.md`.
 5. The register of working rules: `tools/audits/working-rules-register_2026-12-03.md`.
@@ -131,7 +133,12 @@ rulings. **FLAGGED FOR REVISIT at his word (section 4.20 A; all stand as worded 
 says a cost is covered and a line is closed (concept 1's third sentence; concept 3; choice 1's second sentence;
 the last clause of the note to concept 2; rulings 20, 27's note, 67). The meaning he wants: nothing ends the
 matter without the bearer's knowing and free consent; payment is part of what is consented to and never a
-substitute. Suggested: reword once, after the literature reading. **Literature reading in four parallel lanes,
+substitute. Suggested: reword once, after the literature reading. **RULING 69 (2026-12-05; "The four as suggested add them, yet flag them for review after the
+literature sessions are completed"):** four statements on agreement and money are added to the record of rulings
+(nothing ends the matter without the bearer's knowing and free agreement; what is given is part of what is
+agreed to and never stands in for it; money set aside, held for or received without agreement is shown, marked
+not agreed; a bearer who cannot be asked can still have money set aside or held, and the line says so). FLAGGED:
+reviewed after the literature sessions. The core's text is unchanged. **Literature reading in four parallel lanes,
 PROPOSED:** `tools/workstream-handoffs/literature-reading_four-lanes_kickoff_2026-12-05_PROPOSED.md`, with a dated
 exception written into CLAUDE.md that is in force only once he confirms it. **Waiting on him:** his go-ahead for
 the lanes. Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.

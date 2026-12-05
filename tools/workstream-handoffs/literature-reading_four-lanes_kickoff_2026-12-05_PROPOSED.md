@@ -102,3 +102,10 @@ session that rewords the flagged passages once.
 
 The same line with `Lane B (resource and environmental economics)`, `Lane C (political philosophy)`, or
 `Lane D (reparations and the return of what was taken)`.
+
+## Added 2026-12-05: ruling 69 is flagged for review after the lanes
+
+The author added four statements on agreement and money to the record of rulings (ruling 69, end of the rulings
+report) and flagged them for review once the literature sessions are completed. Each lane notes, in its findings
+file, any source that bears on one of the four, with page. The merging session gathers those notes and puts the
+four back to him. No lane rewords them.
