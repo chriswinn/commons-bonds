@@ -1442,3 +1442,83 @@ His view: "the bearers informed and free agreement to the restitution would clos
 
 - Stay parked for the literature session. Ruling 36 stands meanwhile. The Cyprus vote goes with it as a case
   where each bearer was asked.
+
+## 4.18 His replies on the seven points (2026-12-05; his words as given)
+
+> "In response to your earlier message, "My direction on points 2 to 4 can be taken as provisional for the
+> comparison" ; this reads clunky and I can't imagine seeing it twice in the framework would make it clearer.
+> "The "or" in both is inclusive. A cost may be covered by what is set against it, by the bearer's agreement, or
+> by both together, and either may cover only part. The two are different things and neither stands in for the
+> other: what is paid or set aside is shown as paid or set aside, and whether the bearer agreed is shown
+> separately." Perhaps we should refine this a bit then mark both sections with this as a footnote? I'm open to
+> suggestions on how to clarify and include this. ; 2-4 as you suggested ; 5 what is lost if we make it a test
+> handed to users? Just curious what your reasoning is for using it as a stated reason? 7) sounds like this and
+> maybe a couple of others need to stay parked until the literature read"
+
+**How the session has recorded it.**
+
+- **Points 2, 3 and 4: his direction is "as you suggested" (4.17).** Recorded as a direction he has given, held
+  as provisional for the literature comparison, and **not numbered as a ruling until he says so** (the same
+  footing as item (7) of STATE.md's 2026-12-04 block). His reply opens by quoting the session's phrase about a
+  provisional direction, and the session reads that as his assent to it; he is asked to confirm.
+- **Point 6** follows from point 2 with no rule of its own, on the same footing.
+- **Point 1:** the draft line is not accepted as worded ("reads clunky"). Shorter drafts and a placement are
+  below, PROPOSED.
+- **Point 5:** a question to the session, answered below. Not decided.
+- **Point 7, and others, parked until the literature is read.** Parked on this footing: point 5 (the veil's
+  use), point 7 (the few for the many), and every "beyond the literature" claim in 4.16 D.
+
+### Point 1 again: shorter drafts, and where it goes (PROPOSED; his to choose or reword)
+
+**Three drafts, shortest first.**
+
+- A. "Either, or both. Paying is not agreeing; each is shown on its own."
+- B. "'Or' here means either or both. Payment and agreement are recorded separately, and neither counts as the
+  other."
+- C. "A cost may be covered by payment, by the bearer's agreement, or by both, in whole or in part. Each is
+  recorded on its own; neither counts as the other."
+
+**Placement (the session's suggestion; points).**
+
+- Print it once, not twice. The core already has a form for this: the "Note to concept 2". A "Note to concept
+  3" in the same form would carry it.
+- Choice 1 already ends "(Concepts 1 and 3.)", which sends the reader to concept 3. So one note serves both
+  places and nothing is repeated.
+- A footnote mark on both sentences would also work; it adds a mark to ruled text in two places where a note
+  adds none.
+- Either way this changes where ruling 20 put the line (the translation, "not for the plain text"). The plain
+  sentences themselves stay as ruled. It would be his ruling, amending ruling 20 as to placement.
+- The session's reason for moving it at all: two sessions misread the plain text without it.
+
+### Point 5: what is lost if the veil is a test handed to users (the session's reasoning, as he asked)
+
+**What would be lost.**
+
+1. *The framework's claim to measure and not judge.* The scope note allows one exception and says so. A
+   reader can at present reject every reason and still use the ledger: "A reader who chooses differently will
+   get a different ledger from the same facts." If the veil is part of the framework, the framework holds a
+   view on how rules ought to be made, and a reader who rejects that view has grounds to set the whole aside.
+2. *Sameness of result.* The ledger gives the same reading to anyone who starts from the same facts and
+   choices. The veil does not. In this discussion alone it gave "never without asking", then "ask where
+   asking is possible", then "it depends who carries the error" (4.5, 4.6, 4.11). A test that different users
+   answer differently is a weaker tool than the things beside it.
+3. *The burden of defending it.* As a reason, it is cited and its critics are someone else's problem. As a
+   tool, the framework must answer them itself: what people behind a veil would in fact choose; who stands
+   behind it (later generations; other beings). That is a second book's worth of argument, in the literature
+   where the framework has least of its own.
+4. *Ownership.* The device is Rawls's. As a reason it is a citation. As a tool the framework would be handing
+   out another's instrument as part of itself.
+
+**What would be gained, fairly put.**
+
+- His constraint of 2026-12-04 wants the framework to help "decide for or against choices not yet made". A
+  test for rule-makers serves that directly, for a colony or a company setting its rules.
+- There is a precedent inside the core: the inversion test is itself an act of imagining handed to users.
+
+**The difference between the two tests, which is the session's main reason.** The inversion test is followed
+by a check on the facts: "Imagining only turns up candidates. A candidate counts only if the taking would in
+fact leave less of the commons". The veil has no such check. What comes out of it is a judgment.
+
+**A middle course (a point).** The framework states it as a reason. The book offers it to readers as a labelled
+thought experiment they can run for themselves, outside the seven concepts. That keeps most of what a tool
+would give and loses none of the four things above. To be decided after the reading.

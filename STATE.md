@@ -120,7 +120,14 @@ anything is written in (4.16 B); the ledger is not surplus; nine candidate contr
 (4.16 D). **Suggested next step, his to choose:** run the literature session next, built around 4.16 D. **Waiting
 on him:** that choice; and, whenever he wishes, the points in 4.16 B. Two facts in his remarks have no source on
 file (a judge's opinion in the Black Hills litigation on a lawyer and a client's consent; who was seen as paying
-under the Cyprus plan). Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.
+under the Cyprus plan). **His direction, same day (section 4.18; "2-4 as you suggested"; NOT numbered as rulings
+until he says so; held as provisional for the literature comparison):** a sourced figure is a floor and a refused
+remainder is an open line with no number; after the fact, the bearer's knowing and free agreement to the
+restitution closes the line; for a bearer who cannot be asked, covering is what can be done and the line reads
+"cannot be asked". **Parked until the literature is read:** the veil's use (reason or tool), the few for the many,
+and every "beyond the literature" claim. **Open with him:** the wording and placement of the line ruling 20 owes
+(three short drafts and a "Note to concept 3" suggested, section 4.18); whether to number the direction as
+rulings. Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
