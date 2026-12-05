@@ -620,3 +620,34 @@ Asked whether "inalienable" meant the article's sense (may not be sold even will
    tested, not something the article supplies.]
 4. Where it goes: merged item 9 (reasons for choice 1). It is a new candidate reason, his, of the kind the
    article calls "other justice reasons", with a distributional reason beside it (his remark in 4.1).
+
+## 4.3 Item 1 put to him; his reasoning (2026-12-05; recorded as given; NOT yet a ruling)
+
+Item 1 was put with three options: (a) as ruled, either route covers and the line shows which; (b) as ruled,
+plus a recorded fact, whether the bearer could have been asked; (c) paid and agreed are two different end
+states, and a payment without agreement leaves the line marked "paid, not agreed". His reply:
+
+> "My reasoning for the veil of ignorance test of not knowing where you sit in the society that has the rules
+> you agree on in place is that I can't imagine anybody would agree to, "As worded, a taker may always pay an
+> outside figure and never ask." As anyone could then just take for a token fee what another taker has already
+> taken from a cost bearer. And I would argue a society built like that would have debts and cost burdens
+> shifting from individuals, to communities, to companies, to entire societies and governments to the point it
+> eventually becomes unstable and untenable."
+
+**The session's notes (not his words).**
+
+1. This speaks against option (a) standing alone. It does not choose among (b), (c) or both, so no ruling is
+   recorded; he is asked.
+2. His reply carries two separate objections. One is to never being asked (item 1). The other is to the size
+   of the figure, "a token fee" (item 2). The article's outside figure is meant to be the full value, not a
+   token, and the article itself concedes it "may grossly undervalue" (p. 1108). So the second objection is to
+   what an outside figure tends to become, and it belongs to item 2.
+3. A point the same test has to meet, from the article: behind the veil one might also be among those who lose
+   when every bearer holds a veto (the park that is never built because some hold out, pp. 1106–1107), or a
+   bearer who cannot be asked at all (unknown at the time, or not yet born). [Inference: the test may therefore
+   pick the holder's price where asking is possible and a full outside figure, shown as not agreed, where it is
+   not. That is options (b) and (c) together, and it is the article's own dividing line (p. 1127). A point to
+   cover, not a finding.]
+4. The claim that such a society becomes "unstable and untenable" is his argument, a claim about the world with
+   no source on file. It is held as a claim to test. The nearest ruled text is concept 1: "When someone else
+   pays, the cost has moved, not gone."
