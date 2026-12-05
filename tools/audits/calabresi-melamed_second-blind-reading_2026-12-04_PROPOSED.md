@@ -591,3 +591,32 @@ Recorded as given, 2026-12-04. A remark, not a ruling.
 6. *One word to settle before anything is built on it: "inalienable".* In the article an inalienable
    entitlement is one the holder may not sell even willingly (p. 1092). Concept 3 lets a bearer's knowing and
    free agreement cover a cost. Put to him as a question; see the chat of this date.
+
+## 4.2 His clarification of two words (2026-12-05; recorded as given; a remark, not a ruling)
+
+Asked whether "inalienable" meant the article's sense (may not be sold even willingly) or "cannot be overridden":
+
+> "I was thinking something closer to intrinsic, or basic right. And by social contract I meant something closer
+> to John Locke, Jean-Jacques Rousseau, and decisions made behind a "veil of ignorance" where they agree on
+> rules without knowing where they are in a society that these rules are then enforced upon."
+
+**The session's notes (not his words).**
+
+1. "Intrinsic, or basic" describes where the right comes from: the bearer has it without anyone granting it.
+   It is not the article's inalienability, so concept 3 is not in question. [Inference: it does not by itself
+   say how the right is protected, which is merged item 1. A basic right can be one a taker must buy at the
+   holder's price or one a taker may override by paying an outside figure. Put to him as item 1.]
+2. The "veil of ignorance" is John Rawls's device (*A Theory of Justice*, 1971), in the contract tradition of
+   Locke and Rousseau. From general knowledge; **none of the three has been read for this purpose**, and an
+   earlier claims check found the appendix quoting Rawls from the wrong edition (library list, items L3 and L4).
+   Nothing is to be cited from them until read. On the find-list for the literature session.
+3. The article runs a thought experiment close to his and reaches a different result. "Let us assume finally
+   that we do not know Taney's and Marshall's wealth or, indeed, anything else about them. Under these
+   circumstances … We also are indifferent, from a general wealth distribution point of view, as to what the
+   initial entitlement is because we do not know whether it will lead to greater equality or inequality"
+   (p. 1102). [Inference: the two differ in who is ignorant. In the article the rule-maker does not know the
+   parties. In his version the parties do not know which of them will be the taker and which the bearer. The
+   article does not consider that case. Whether his version yields choice 1 is an argument to be made and
+   tested, not something the article supplies.]
+4. Where it goes: merged item 9 (reasons for choice 1). It is a new candidate reason, his, of the kind the
+   article calls "other justice reasons", with a distributional reason beside it (his remark in 4.1).
