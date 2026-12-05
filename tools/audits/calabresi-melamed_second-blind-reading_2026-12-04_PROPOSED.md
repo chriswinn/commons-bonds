@@ -1140,3 +1140,69 @@ pressed.
   the first half can apply (they cannot be at the table, so the taker must cover the cost)") and ruling 67
   ("set aside, not accepted"). His statement does not mention these. It may be that his examples were of a
   bearer who can be asked, and the other cases stand as ruled. Put to him as a question of what he meant.
+
+## 4.14 His difficulty with "payment without agreement" (2026-12-05; his words as given; a remark)
+
+> "I honestly find myself struggling with how to handle, "Neither has payment without agreement". As the Darity,
+> Cyprus, and Lakota problems and really all coercion falls under and around that point. The Lakota had the taker
+> remove their access to their rightful land and then that same government admitted fault and yet assigned a
+> value the Lakota still didn't agree with. So the Lakota's position is very understandably they do not accept
+> the money. Similarly Cyprus has land that was take from the north and south. And when offered a chance to
+> resolve they refused as accepting a portion of the value in cash now and bonds guaranteed by a newly formed
+> government from the two half's (only one of which has an economy with any significant current activity was
+> seen as that side really paying for the debt of both sides). Darity and really reparations for descendants of
+> enslaved people in America are at a position where they don't have a table to negotiate at and it becomes very
+> hard to envision a situation where it would not be the few representing the many. And yet the Lakota trial had
+> a judges opinion that a lawyer could not force a client to accept a deal that the client did not agree to. So
+> therein you have the issue. People that are carrying a burden have to be fully aware and freely able to say
+> they agree or disagree."
+
+**Facts in it, set against what is on file** (he asked that Cyprus be built from published sources; the extracts
+are session-read and not yet verified by him).
+
+| His statement | On file |
+|---|---|
+| The government "admitted fault" and assigned a value | The Court held the 1877 Act "effected a taking" implying "just compensation", and set the figure (pilot-ledgers extracts). A court's holding, which is nearer "was held liable" than "admitted". |
+| The Lakota do not accept the money | Sourced: PBS NewsHour, 24 August 2011. A tribal attorney on the record: "the tribes must have some of their ancestral lands returned to them"; the reporter: "the land was never for sale" (sourcing-pass extracts, section 9). |
+| A judge's opinion that a lawyer could not force a client to accept a deal | **Not on file. No source read.** To find before any use. |
+| Cyprus: "a portion of the value in cash now and bonds" | The plan's text as extracted differs: no cash at the start. One third in bonds "redeemable for cash" 25 years after issue; two thirds in certificates (Cyprus extracts, Annex VII). |
+| That the side with the working economy was seen as paying for both | **Not confirmed in the extracts.** The Secretary-General's report lists "Economic cost of the proposed settlement" among the reasons given; who was seen as paying is not in what was extracted. To find. |
+| Many refused | On file: the President's published defence says "about 70 percent of the refugees … voted against the plan". |
+| Descendants of the enslaved have no table | No extract quoted; nothing from the May 2026 call is used. |
+
+**Sorting the difficulty (the session's; inference throughout).**
+
+His last sentence is concept 3 restated: "at the table … could see the cost, and was free to refuse it". The
+difficulty is not with the test. It is that in the cases that matter most the test cannot be met cleanly, and
+what exists instead is money without agreement. The three cases fail the test in three different ways:
+
+1. **Black Hills: there was a table, and it belonged to the taker.** The figure was set by the taker's own
+   court. The bearers answered, and the answer was no, to the form as much as the amount.
+2. **Cyprus: there was a table, and each bearer was asked.** A vote is the rare instance of concept 3's test at
+   the scale of a people: at the table, able to see the terms, free to refuse. They refused. It also shows the
+   limit ruling 36 names: those who voted the other way are carried by the result.
+3. **The descendants of the enslaved: there is no table.** And any table would seat a few for the many, which
+   ruling 36 shows on the ledger and does not count as each person's agreement.
+
+**A way to hold "payment without agreement" that asks nothing new of the core.** Treat money and agreement as
+two separate facts about a line, never one standing in for the other:
+
+- *Money*: nothing; offered; set aside; paid. With who set the figure.
+- *Agreement*: agreed; refused; not asked; cannot be asked. With what the bearer asked for instead, where
+  known.
+
+On that footing "payment without agreement" is not a third way of covering a cost and not a contradiction of
+his two examples. It is a line whose money column has an entry and whose agreement column reads refused, not
+asked, or cannot be asked. Ruling 67 already treats one such line this way ("set aside, not accepted"). The
+three cases then read: Black Hills, set aside by the taker's court, refused, land asked for; Cyprus, offered,
+refused by vote; the third, nothing, not asked. Coercion is what the ledger shows when the first column is
+filled and the second is not, or when both are empty.
+
+**What this does not solve, and should not pretend to.**
+
+- It does not get anyone to a table. Concept 7 leaves that to "law and politics, case by case".
+- For bearers who can never be asked (the dead; those not yet born) the agreement column can never read
+  "agreed". Under "agreement is always needed", even a fully funded reserve for later generations would stay
+  unagreed for good. Ruling 27's note takes the other view for them: covering is what can be done. His reason
+  for ruling 67 offers a middle: the money waits, and a later bearer may accept it or not on arrival.
+- The few speaking for the many (merged item 10). Still parked.
