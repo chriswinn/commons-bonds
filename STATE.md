@@ -110,9 +110,17 @@ file, each sorted against the core, the rulings and the article. Section 4.8 is 
 request: what he has added (a layer of reasons for choice 1, built on a veil-of-ignorance argument; the inversion
 test as the answer to imperfect knowledge; that leaving a cost where it lies is the rule-maker's decision; a
 reading of three cases by the form the answer took), what needs refining (eight points), and suggested next steps.
-Nothing from Rawls, Locke or Rousseau is citable until read. **Waiting on him:** his marks on section 4.8; then,
-when he is ready to rule, merged items 1 to 4 one at a time; then the literature session. Handoff:
-`tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.
+Nothing from Rawls, Locke or Rousseau is citable until read. **Later the same day (sections 4.9 to 4.16):**
+ruling 20 found to govern the "or" in choice 1 and concept 3 (the two may combine; "alone or together" was left
+out of the plain text for readability and a line is owed to the economic translation); both sessions that read
+the article had missed it, and the session's reading "a taker may pay and never ask" is WITHDRAWN. His thoughts
+on bargaining after the fact, on money that waits, and on three cases are recorded and sorted. Section 4.16 is the
+session's reflection at his request: the thoughts help if placed with care; seven points need his decision before
+anything is written in (4.16 B); the ledger is not surplus; nine candidate contributions listed as claims to test
+(4.16 D). **Suggested next step, his to choose:** run the literature session next, built around 4.16 D. **Waiting
+on him:** that choice; and, whenever he wishes, the points in 4.16 B. Two facts in his remarks have no source on
+file (a judge's opinion in the Black Hills litigation on a lawyer and a client's consent; who was seen as paying
+under the Cyprus plan). Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
