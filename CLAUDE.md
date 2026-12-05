@@ -66,6 +66,14 @@ what's waiting on the author · the exact next paste line.
 > quoted passage. Separate sessions still run one at a time. Limits in full:
 > `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 
+> **DATED EXCEPTION (PROPOSED by the author 2026-12-05; IN FORCE ONLY ONCE HE CONFIRMS IT; ends when the merging
+> session starts).** Up to four literature-reading sessions may run in parallel, one per lane (A law and
+> economics; B resource and environmental economics; C political philosophy; D reparations and the return of what
+> was taken). Each writes only its own two new files and touches nothing else, STATE.md included; none sends
+> anything; none seeks a ruling. No other session runs alongside them. One session, alone, then merges and
+> updates STATE.md. Limits in full:
+> `tools/workstream-handoffs/literature-reading_four-lanes_kickoff_2026-12-05_PROPOSED.md`.
+
 Live plan: [`tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md`](tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md).
 
 Doctrine routing (the four homes, canonical→summary):

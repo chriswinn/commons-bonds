@@ -1592,3 +1592,73 @@ other") fits (i). Its first sentence fits (ii). The two pull slightly apart.
   before the taking, per unit. And from this discussion: ask first wherever the bearer can be asked. Both are
   things a user can do; neither is a claim about the whole economy.
 - Parked with the other "beyond the literature" claims, as he says.
+
+## 4.20 Four things from him (2026-12-05; his words as given; nothing numbered as a ruling)
+
+> "So again, "As the core currently uses the word "covered", that collides with four ruled passages" ruling 20
+> was supposed to clarify the meaning of "or" and the prose you are saying collides was supposed to clarify it.
+> I'm thinking we should probably revisit that part of the core framework. ; Concept 2 & rulings 27 & 67, those
+> that come afterwards would be able to accept or reject the money. But they wouldn't be able to negotiate the
+> amount. I'm not sure how to handle this and am open to suggestions ; Regarding, "what is lost if the veil
+> becomes a test handed to users". What about if the veil is used as a reason and I give my version of the
+> "veil of ignorance" e.g. you don't know if you will be a cost bearer or taker or if you are the strongest
+> taker. And then give that as a reason. I like your middle way suggestion and agree to decide it after the
+> reading. ; I could see the literature covering a lot of different things. I'm tempted to suggest you go
+> broader vs shallow and I can use a fable reset so you can run as many literature reading sessions across all
+> of these literatures as necessary (law and economics, resource economics, political philosophy, reparations);
+> let me know if I should reset fable (as it's 91% for the week) and then kick off a variety of parallel
+> literature readings for all of those areas of literature."
+
+### A. "Revisit that part of the core" (his intention, recorded; not yet a ruling to change any wording)
+
+He is right about the history: the sentences were worded to make the meaning plain, and they have not. Two
+sessions misread them, and the drafts of 4.17 and 4.18 repeated the fault.
+
+**FLAGGED FOR REVISIT, at his word:** how the core says a cost is covered and a line is closed. The passages:
+concept 1's third sentence; concept 3; choice 1's second sentence; the last clause of the note to concept 2;
+with rulings 20, 27 (its note) and 67. Until he rules, all stand as worded.
+
+**The meaning he wants carried, gathered from 4.13, 4.17 to 4.19 (for him to correct):**
+1. Nothing ends the matter without the bearer's knowing and free consent.
+2. Payment is part of what is consented to. It never substitutes for consent.
+3. Money paid or set aside without consent is real and is shown, as paid and not agreed.
+4. Where a bearer cannot be asked, money can still be set aside for them; the line says they could not be asked.
+
+**The session's suggestion on when (a point).** Do the rewording once, after the literature reading, in a short
+session of its own: the passages side by side, two or three candidate wordings, his redline. The reading may
+bear on the words, and his rule is to rewrite once. The meaning above is enough for the reading to go on.
+
+### B. Those who come afterwards can accept or refuse but cannot negotiate (suggestions, as he asked; points)
+
+The fact underneath: for a later bearer the taking is always already done when they arrive. They are always in
+the after-the-fact position of 4.10. No wording gives them a seat at a table that met before they existed. What
+the framework can do for them is limited to five things, and it can do all five:
+
+1. *The same voice on arrival as any other bearer.* They may refuse, and the line then reads "open: refused",
+   with what they ask for. They cannot bargain beforehand; they are not held to the figure afterwards.
+2. *No one closes their line for them.* A predecessor's or a government's agreement is shown and not counted as
+   theirs (ruling 36).
+3. *The error is placed on the taker's side.* Since they cannot correct the figure in advance, the convention
+   that sets it should lean high, and say that it does. The article takes this side where the taker knows what
+   he is doing ("if we err we will err on the side of overestimating the cost", n.71, p. 1126). Which
+   convention, and how high, is for the measurement study.
+4. *The form is kept open where the amount cannot be known.* Concept 6 already does this for a loss that cannot
+   be priced or undone ("keep the option"). The same thought, short of that extreme, is a reserve held in a
+   form that keeps its worth, not a fixed sum.
+5. *The debt waits with the money* (concept 7: "The debt does not end if the taker no longer exists").
+
+What stays unsolved and should be said so: when the later bearer refuses, the taker may be gone, and who
+answers is "decided by law and politics, case by case". The ledger keeps the line honest. It does not seat
+anyone.
+
+### C. The veil, his version (recorded; decision after the reading, as he says)
+
+His version: the chooser does not know whether they will be a cost bearer, a taker, **or the strongest taker**.
+To be used as a stated reason beside choice 1, with the book free to offer it as a labelled thought experiment
+(the middle course of 4.18). The third position is what distinguishes his version in this discussion (4.6: even
+a taker is not secure against a stronger one). Whether it is already in the literature is for the political
+philosophy lane to find.
+
+### D. The literature reading: broad, in parallel lanes
+
+Kickoff written, PROPOSED: `tools/workstream-handoffs/literature-reading_four-lanes_kickoff_2026-12-05_PROPOSED.md`.

@@ -127,7 +127,14 @@ restitution closes the line; for a bearer who cannot be asked, covering is what 
 "cannot be asked". **Parked until the literature is read:** the veil's use (reason or tool), the few for the many,
 and every "beyond the literature" claim. **Open with him:** the wording and placement of the line ruling 20 owes
 (three short drafts and a "Note to concept 3" suggested, section 4.18); whether to number the direction as
-rulings. Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.
+rulings. **FLAGGED FOR REVISIT at his word (section 4.20 A; all stand as worded until he rules):** how the core
+says a cost is covered and a line is closed (concept 1's third sentence; concept 3; choice 1's second sentence;
+the last clause of the note to concept 2; rulings 20, 27's note, 67). The meaning he wants: nothing ends the
+matter without the bearer's knowing and free consent; payment is part of what is consented to and never a
+substitute. Suggested: reword once, after the literature reading. **Literature reading in four parallel lanes,
+PROPOSED:** `tools/workstream-handoffs/literature-reading_four-lanes_kickoff_2026-12-05_PROPOSED.md`, with a dated
+exception written into CLAUDE.md that is in force only once he confirms it. **Waiting on him:** his go-ahead for
+the lanes. Handoff: `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break
