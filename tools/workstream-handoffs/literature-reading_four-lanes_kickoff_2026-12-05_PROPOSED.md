@@ -113,3 +113,8 @@ four back to him. No lane rewords them.
 **Added later the same day (ruling 70).** The four are now in the core itself, as the "Note on agreement and
 money" after concept 3. Read the core with that note: no sentence of the core means that a taker may pay and take
 without the bearer's agreement. The note's wording is provisional; compare the literature against its meaning.
+
+**Added later the same day (ruling 71).** The core also now carries, beneath the choices, the author's version of
+the veil as a reason offered for choice 1 (the chooser may be a cost bearer, a taker, or the strongest taker). Read
+it as a reason, not as a tool or a concept. Its use is undecided. Lane C in particular reports, with page, what
+the literature already says of a veil of this kind and of the third position.

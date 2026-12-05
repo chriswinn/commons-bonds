@@ -33,6 +33,9 @@ underneath it; for something current it reports what any current review of it re
    **Ruling 70 (2026-12-05): the four are written into the core** as a note after concept 3, so that the
    literature sessions read "covered" as he means it. No other sentence of the core is changed. He is not yet
    satisfied with the wording; it is reviewed after the literature sessions.
+   **Ruling 71 (2026-12-05): the veil, on the middle course, is included in the core** as a provisional note
+   beneath the choices: stated as a reason for choice 1; offered by the book as a labelled thought experiment,
+   outside the seven concepts. Its use is NOT decided; he decides after the reading. Rawls unread; nothing cited.
 3. The plan: `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 4. The case inventory: `tools/audits/case-inventory_cases-first-build_2026-12-03.md`.
 5. The register of working rules: `tools/audits/working-rules-register_2026-12-03.md`.
