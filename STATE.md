@@ -104,6 +104,15 @@ question already waiting on him. One page number corrected in the first session'
 (kickoff step 4):** first, what he took from his own reading, in his words, before he is shown either list; then
 the decisions one at a time in the order he chooses. Handoff:
 `tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-04_v1.0.32.html`.
+(11) **Calabresi session, step 4 begun as a DISCUSSION (2026-12-05; his instruction: thoughts, not rulings); no
+ruling recorded.** His reading and seven exchanges are recorded in his words in sections 4.1 to 4.7 of the same
+file, each sorted against the core, the rulings and the article. Section 4.8 is the session's assessment at his
+request: what he has added (a layer of reasons for choice 1, built on a veil-of-ignorance argument; the inversion
+test as the answer to imperfect knowledge; that leaving a cost where it lies is the rule-maker's decision; a
+reading of three cases by the form the answer took), what needs refining (eight points), and suggested next steps.
+Nothing from Rawls, Locke or Rousseau is citable until read. **Waiting on him:** his marks on section 4.8; then,
+when he is ready to rule, merged items 1 to 4 one at a time; then the literature session. Handoff:
+`tools/workstream-handoffs/commons-bonds-session-handoff-2026-12-05_v1.0.33.html`.
 
 **▸ FLAG FOR THE AUTHOR (2026-12-03; his yes to flagging it; not a decision):** there is no process yet for
 bringing the chapters in line with the core, and the work plan v1.0.7 predates the core. Its winter-break

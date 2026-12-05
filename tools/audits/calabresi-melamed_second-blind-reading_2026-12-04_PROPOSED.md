@@ -857,3 +857,59 @@ from taking compensation" (p. 1091). The decision is the state's. Its effect fav
 - **His constraint on scale.** "Government and law & enforcement" has to be read wider for a family or a
   colony: whoever sets and enforces the rules in that unit. The article's n.4 (pp. 1090–1091) allows for this:
   absent the state, people "would probably agree on rules of behavior".
+
+## 4.8 Where the discussion stands (2026-12-05; the session's assessment at his request; no ruling)
+
+He asked what he has added to or beyond the work, what needs refining, and what the next step should be.
+"Beyond" means beyond the 1972 article. Whether anything is beyond the field cannot be said until the later
+work and the contract tradition are read.
+
+**Added to the framework (not in the core or the rulings before this discussion).**
+
+1. **A layer of reasons for choice 1.** The core states its choices without reasons. He has given three: the
+   right is basic (4.2); a person who did not know whether they would be taker or bearer would not accept "take
+   and pay without asking" (4.3, 4.5); and under such a rule no holding is secure, the taker's included (4.6).
+   The third makes the second hold even for someone who expects to be a taker.
+2. **The inversion test as the answer to imperfect knowledge** (4.1). It joins concept 2 to concept 3: a bearer
+   "could see the cost" only if the cost has been found.
+3. **The decision to leave a cost where it lies belongs to whoever makes and enforces the rules** (4.7), and the
+   veil is a check on that party. With it, a feature of at least one case: rule-maker and taker were the same.
+4. **A reading of three cases by the form the answer took** (4.5): the right left unenforced, or answered after
+   the fact with a figure the bearer did not set, where the bearer asked for the thing.
+
+**Beside or beyond the article.**
+
+- Beside, and reached independently: might makes right; repeated taking (4.6); that leaving a loss in place is
+  a decision of the state (4.7).
+- Beyond the article: giving justice reasons at all (the article declines, p. 1123); the veil as a check on the
+  rule-maker; a method for finding costs. **Each of these is very likely inside other existing work** (Rawls
+  and the contract tradition; later work on these rules), unread here.
+- The candidate for what is his own is the combination: a contract-style reason, for an entitlement fixed in
+  the bearer, joined to a ledger that needs no state and records paid and agreed as separate facts, with the
+  inversion test supplying the knowledge that agreement requires. Untested.
+
+**What needs refining.**
+
+1. The statement "nobody would agree" is too strong as first put. It needs its conditions (4.5 A): who decides,
+   who sets the figure, whether the bearer could be asked, whether the figure can see the whole cost.
+2. His reasoning does not fit choice 1's "or" as worded (merged item 1). A question about ruled text, for him.
+3. The argument leans on the outside figure falling short. That ties it to item 2 (whose figure).
+4. Two claims read as patterns ("society … siding with the side of the takers"; costs moving around society).
+   Ruling 40 allows them as a labelled thought experiment or as a fact of each case, not as a finding.
+5. Which use the veil has: a reason given in the appendix, or a test handed to users (4.7). The second touches
+   the scope note.
+6. The argument has not yet met the bearer who cannot be asked or the case of many bearers (items 6 and 10).
+7. Three of his words are terms of art with fixed meanings elsewhere: "inalienable", "standing", "social
+   contract". Each needs care or a plain substitute.
+8. Nothing from Rawls, Locke or Rousseau can be cited until read.
+
+**Suggested next steps, in order (points; his to choose).**
+
+1. He marks this section: what is wrong, what is missing.
+2. Items 1 to 4 of the merged list, one at a time, when he is ready to rule. His discussion has already moved
+   toward them and the article is enough for these four.
+3. Then the literature session, with these added to its find-list: Rawls on the veil and on what one
+   generation owes the next; the dispute over what choosers behind a veil would pick; Locke and Rousseau; the
+   later work on property and liability rules. Item 9 (reasons) is written into the appendix only after that.
+4. Kept for the unsent Darity points file if he wishes: whether the veil argument fits or cuts across Darity
+   and Mullen's grounds. Nothing is sent.
