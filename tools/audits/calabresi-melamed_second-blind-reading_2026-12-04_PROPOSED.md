@@ -1522,3 +1522,73 @@ fact leave less of the commons". The veil has no such check. What comes out of i
 **A middle course (a point).** The framework states it as a reason. The book offers it to readers as a labelled
 thought experiment they can run for themselves, outside the seven concepts. That keeps most of what a tool
 would give and loses none of the four things above. To be decided after the reading.
+
+## 4.19 What he meant by "covered"; and a larger thought (2026-12-05; his words as given; nothing ruled)
+
+> "Hmm, so all of these would be read as a taker can pay and take without consent. "A cost may be covered by
+> payment, by the bearer's agreement, or by both, in whole or in part. Each is recorded on its own; neither
+> counts as the other." I meant "A cost can only be considered covered with the bearers fully aware and free
+> consent. A component of covered cost might include payment for cost, in whole or in part, as agreed with cost
+> bearers consent. Each is recorded on its own; neither counts as the other." ; the more I think about it the
+> more I feel that perhaps just like our earlier version of the framework broke when we tested it against edge
+> cases. The framework might be showing ways that our economic system of renumeration before and after harm are
+> broken and could be leading towards a suggestion on fixing it. Though that is likely an over estimate of the
+> framework and can't be verified until after the literature review."
+
+**Drafts A, B and C of 4.18 are set aside.** He is right that each can be read as pay-and-take. They followed
+ruling 20's "alone or together", and "alone" is the trouble.
+
+### A. His sentence set against the ruled text (quoted; nothing patched)
+
+His meaning: a cost is covered only with the bearer's consent, and payment is a part of what is consented to.
+As the core now uses the word "covered", that meets four ruled passages:
+
+1. Concept 3: "A cost can be covered in only two ways: by what is set against it, or by the agreement of the
+   person who bears it." Ruling 20: "Alone or together".
+2. Concept 1: "what the taker has covered: what the taker has paid or set aside toward each cost, and what the
+   person bearing a cost knowingly and freely agreed to bear."
+3. The note to concept 2: "only rent saved for those who come later covers it." Later people cannot consent. On
+   his sentence, a reserve kept for them would cover nothing.
+4. Ruling 27's note and ruling 67: for those who cannot be at the table "the taker must cover the cost"; money
+   set aside and not accepted "counts as set aside".
+
+It also meets his own direction on point 4 earlier today ("as you suggested": for a bearer who cannot be asked,
+covering is what can be done).
+
+**This need not be a break.** The collision is in one word. The core uses "covered" for the money side. He is
+using it for the end of the matter. His direction on points 2 and 3 already used a different word for that:
+what "closes the line".
+
+### B. Two ways to hold his meaning (points; his to choose)
+
+- **(i) Keep "covered" as the core has it and say "closed" for what he means.** Payment covers money owed, up
+  to the sourced figure. Only the bearer's knowing and free agreement closes a line. A line can therefore be
+  paid in full and not closed. Where the bearer cannot be asked, the line is covered or set aside and reads
+  "cannot be asked"; it is not closed and not refused. Nothing ruled changes. Concepts 1 and 3, the note to
+  concept 2, and rulings 20, 27 and 67 stand as worded, and his meaning is carried by a note.
+- **(ii) Change what "covered" means,** so that nothing is covered without consent. That rewrites concept 3,
+  touches concept 1 and the note to concept 2, and reopens rulings 20, 27 and 67. It also needs an answer for
+  bearers who cannot consent, or every reserve for later people reads as covering nothing.
+
+**The session's suggestion: (i).** It says what he means, in the words he already used for points 2 and 3, and
+it leaves a taker no reading under which paying ends the matter.
+
+**A draft note on footing (i), since he asked for wording on this line (PROPOSED):**
+
+> **Note to concept 3.** Payment and agreement are recorded separately. Payment reduces what is owed. Only the
+> bearer's knowing and free agreement closes a line. Where the bearer cannot be asked, the line says so.
+
+One thing in his own draft to look at: its last sentence ("Each is recorded on its own; neither counts as the
+other") fits (i). Its first sentence fits (ii). The two pull slightly apart.
+
+### C. The larger thought (recorded as a remark; he marks it himself as unverified)
+
+- **What holds now.** The ledger is a diagnostic. Read on these cases, it shows where money moved without
+  agreement or nothing moved at all. That is a statement about each case (ruling 40).
+- **What does not hold yet.** That the system of paying for harm, before or after, is "broken". That is a
+  pattern claim, and the article is the standing reply to it: the law pays at an outside figure on purpose,
+  because asking everyone is often impossible (pp. 1106–1110). Any such claim has to answer that first.
+- **What the framework already offers toward a fix, without overreaching.** Concept 7's reserve: set aside
+  before the taking, per unit. And from this discussion: ask first wherever the bearer can be asked. Both are
+  things a user can do; neither is a claim about the whole economy.
+- Parked with the other "beyond the literature" claims, as he says.
