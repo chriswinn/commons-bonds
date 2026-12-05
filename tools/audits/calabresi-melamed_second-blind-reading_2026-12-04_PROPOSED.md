@@ -1358,3 +1358,87 @@ difference survives. The earlier advice was to rule first and read after. This d
 direction clearly enough to read against, and the reading will bear on how B1 to B6 are best ruled. The
 proposed kickoff is `tools/workstream-handoffs/literature-positioning-session-kickoff_2026-12-04_PROPOSED.md`;
 it would need section D and the find-list of 4.8 added before it runs.
+
+## 4.17 The seven points taken up (2026-12-05; his words as given; a draft and suggestions; NOTHING RULED YET)
+
+**His words:**
+
+> "1) let's just draft the translation of that part so it is settled. ; 2) What would you suggest? I'm tempted
+> to say the bearer has a veto and the line would stay open. But I'm not firm on this opinion and am open to
+> discussing it. ; 3) I feel the bearers informed and free agreement to the restitution would close the line. In
+> a perfect scenario that would mean no future generation would be bearing any additional cost. 4-7) what is
+> your suggestion here?"
+
+Numbers are those of 4.16 B. He asked for wording on point 1 only. The rest are points.
+
+### Point 1. Draft of the line ruling 20 owes the economic translation (PROPOSED; for his yes, no or rewording)
+
+It sits beside concept 3 and choice 1, not in the plain text. It holds only what is already ruled (rulings 20
+and 67) and his account of his meaning (4.13).
+
+> **Beside concept 3 and choice 1.** The "or" in both is inclusive. A cost may be covered by what is set against
+> it, by the bearer's agreement, or by both together, and either may cover only part. The two are different
+> things and neither stands in for the other: what is paid or set aside is shown as paid or set aside, and
+> whether the bearer agreed is shown separately.
+
+Left out on purpose, because they are points 2 to 4 and not yet decided: what a refusal does to the line; what
+closes a line after the fact; what holds for a bearer who cannot be asked.
+
+### Point 2. Whose figure, and what a refusal does (the session's suggestion; points)
+
+His leaning: "the bearer has a veto and the line would stay open." The session's suggestion is yes, with four
+guards.
+
+- The sourced figure is entered as a floor, with who set it. Money paid or set aside counts against that
+  figure, as ruling 67 has it.
+- Where the bearer has refused, the remainder is an open line with no number. The ledger never enters a sum the
+  bearer only states. This is what answers "a bearer could name anything".
+- The line shows the bearer's answer and, where known, what they ask for instead (a different form; a
+  different amount).
+- "Open: refused" is kept distinct from "open: no sourced figure", so a reader can tell a disputed line from an
+  unmeasured one.
+- This would fill the item ruling 67 left "not ruled": "that a court's figure could be entered as a floor with
+  the rest left open for good". It leaves ruling 67's ruled points as they are.
+- What it costs: a taker can no longer close such a line alone. That is the intended effect. It should be said
+  openly as following from choice 1, so that it reads as a consequence of a declared choice.
+
+### Point 3. What closes a line after the fact (his view; the session agrees, with three points)
+
+His view: "the bearers informed and free agreement to the restitution would close the line."
+
+- Concept 3's test should apply to that agreement as it does to agreement beforehand: at the table, able to see
+  the cost, free to refuse. After the fact "free to refuse" can only mean: able to say no and keep the claim.
+  His reason for ruling 67 (the money waits) is what makes that true.
+- It closes the line for what could be seen when it was agreed. A cost found later is a new line (concept 2:
+  "a cost not yet found is not a cost of zero"; ruling 37).
+- **On his second sentence.** A bearer's agreement is personal (ruling 36). It closes that bearer's line. It
+  does not close a line whose bearers are later people, who cannot have agreed. So "no future generation would
+  be bearing any additional cost" holds only if the restitution also covers or reserves for the costs that fall
+  on them. That is a condition on the restitution, not something the present bearers' agreement supplies.
+
+### Point 4. Bearers who cannot be asked (suggestion; points)
+
+- Keep ruling 27's note: for them, covering is what can be done.
+- The line reads as covered or set aside, with the agreement entry "cannot be asked". It never reads "agreed".
+- A bearer who later arrives and can be asked may accept or refuse, and from then the line is treated as in
+  point 2. This is his reason for ruling 67 made general.
+- A stand-in's agreement (a parent; a trustee; a government) is shown as a fact and not counted as the
+  bearer's, as ruling 36 does.
+- So "agreement is always needed" would read: needed wherever the bearer can be asked.
+
+### Point 5. The veil (suggestion; points)
+
+- A reason, stated beside choice 1 in the appendix. Not a test handed to users. The scope note stays as it is.
+- Written in only after Rawls and the dispute over the veil have been read.
+- In the book it could appear as a labelled thought experiment.
+
+### Point 6. A bearer who refuses every figure (suggestion; points)
+
+- No new rule. It is point 2's state: money set aside, refused, with what is asked for instead.
+- Concept 6 is left untouched. The Black Hills reads under point 2, not as a failure of concept 6.
+- "Who may say a loss cannot be priced" stays open; it is not needed for this.
+
+### Point 7. The few for the many (suggestion)
+
+- Stay parked for the literature session. Ruling 36 stands meanwhile. The Cyprus vote goes with it as a case
+  where each bearer was asked.
