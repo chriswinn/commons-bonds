@@ -821,3 +821,39 @@ The session had summed up T5 in chat as costs shifting "upward". That word was t
   life". "Without standing" is his word from 2026-12-03 for standing within the framework's accounting.
 - **Still a claim about a hypothetical society**, not about the cases. Usable as a labelled thought experiment
   (ruling 64).
+
+## 4.7 Whose decision it is to leave a cost where it lies (2026-12-05; his words as given; a remark)
+
+> "I'd argue against, "Leaving a cost where it lies is a decision for the taker". I'd argue that "leaving a cost
+> where it lies" is a decision for government and law & enforcement. Which is why the "veil of ignorance"
+> scenario where you don't know if you are the taker or the cost bearer is so interesting to me."
+
+**Correction of the session's wording.** The sentence in 4.5 B was badly put. It meant "a decision *in favour
+of* the taker", not "a decision that belongs to the taker". Read as he read it, it is wrong, and he is right.
+The article says what he says: the loss lies where it falls "because the state has granted the injurer an
+entitlement to be free of liability and will intervene to prevent the victim's friends, if they are stronger,
+from taking compensation" (p. 1091). The decision is the state's. Its effect favours the taker.
+
+**Sorted (the session's sorting; inference unless a page or ruling is given).**
+
+- **Beside the article: the same point.** The decider is whoever makes and enforces the rules.
+- **Why the veil fits here.** The article raises and sets aside the view that the state is "simply a larger
+  coalition of friends designed to enforce rules which merely accomplish the dominant coalition's desires", so
+  that law is "no more than 'might makes right' writ large" (n.3, p. 1090). His veil test is a way to check a
+  rule for exactly that: would it be chosen by someone who did not know which side they would be on? The
+  article offers no such check. Beyond the article; inside the contract tradition (unread).
+- **A case feature this brings out.** In the Black Hills the rule-maker and the taker were the same party: the
+  Court held that the 1877 Act itself "effected a taking" (extract on file, session-read). There the two
+  readings of the session's bad sentence coincide. Where the party that sets the rules is also the taker, no
+  one stands behind a veil. Whether that is true of other cases in the inventory has not been checked.
+- **Against the core.** Concept 7 leaves who answers to "law and politics, case by case". Ruling 36 shows a
+  government's agreement and does not count it as its people's. His thought sits at that same layer: the ledger
+  reports; the rules are made elsewhere.
+- **What it raises.** Two different uses of the veil argument, with different consequences:
+  1. As a *reason* for choice 1, given in the appendix. This changes nothing in the core.
+  2. As a *test the framework hands its users* for setting their own rules. That would be a second place where
+     the framework goes further than the ledger; the scope note names only one ("For that loss alone the
+     framework gives a rule for the decision"). A question about ruled text if he ever wants it; not now.
+- **His constraint on scale.** "Government and law & enforcement" has to be read wider for a family or a
+  colony: whoever sets and enforces the rules in that unit. The article's n.4 (pp. 1090–1091) allows for this:
+  absent the state, people "would probably agree on rules of behavior".
