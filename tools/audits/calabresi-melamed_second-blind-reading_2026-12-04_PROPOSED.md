@@ -948,3 +948,49 @@ is in 4.1, 4.3 and 4.5: he rejects it.
 
 **Nothing in the core has been struck or changed.** The core is ruled text and only he can change it. What he
 wants struck has to be settled first; put to him in chat.
+
+## 4.10 After the fact: weakness without the right, power with it (2026-12-05; his words as given; a remark)
+
+> "I'd argue that anytime you are seeking to recoup costs from a transaction already done or work already
+> completed you are negotiating from a point of weakness "unless you have a right to not bear costs you didn't
+> agree to" as you are just trying to get anything for the work and burden you already have. However if you have
+> a right to not bear costs you didn't agree to.. then you are arguing from a position of power and have the
+> ability to force restitution in a way and amount that you agree to."
+
+This does not say which of the two meanings of "strike it" (4.9) he intends; that stays open and is not pressed.
+
+**Sorted (the session's sorting; inference unless a page or ruling is given).**
+
+- **Beside the article: it is the article's observation, turned to the bearer's side.** After a harm, bargains
+  happen "largely because the alternative is the collective valuation of the damages" (p. 1109). What each side
+  can fall back on decides who is strong. The article also says where the entitlement sits changes who is
+  richer (p. 1095). He adds what the article does not draw out: after the fact the bearer has already carried
+  the cost, so without the right the fallback is nothing.
+- **What it adds to the framework.** It says what the right in choice 1 is *for* once the harm is done: not a
+  sum, but the position from which a sum, and a form, are agreed. "In a way and amount that you agree to" has
+  two parts:
+  - *amount*: the bearer's agreement to the figure (merged item 2);
+  - *way*: the form of what is given back. This is the first time in the discussion that form is the bearer's
+    to agree. It meets his remark with ruling 67 (the missing row for return in kind), the Black Hills, and the
+    Cyprus applicants' "Restitution … should be the primary remedy".
+- **What it may settle.** Merged item 3 (before and after). On this thought there are two different
+  agreements: before, agreement *to bear* the cost (concept 3); after, agreement *to the restitution*, its form
+  and amount. Concept 7 names restitution and says nothing of who agrees to it. A clarifying point may be all
+  this needs; his to decide when he chooses.
+- **What it raises.**
+  1. *After the fact there is no even ground.* Before a deal either side can walk away, which holds the price
+     in check. Afterwards the harm cannot be withdrawn. So whoever holds the fallback holds all of it: the
+     taker, if the cost lies where it fell or an outside figure closes the matter; the bearer, if only their
+     agreement closes it. A reader of the article will press the second: a bearer who can name any amount can
+     name one far above the cost (p. 1107, on the incentive to overstate). The article's answer is the outside
+     figure. A possible answer from inside the framework: the ledger enters the sourced figure as a floor,
+     shows whether the bearer has agreed, and does not itself close the line or set the higher sum.
+  2. *"Force."* The framework enforces nothing; who answers is "decided by law and politics, case by case"
+     (concept 7). His own distinction of 2026-12-03 applies: standing within the framework's accounting, not
+     legal standing. On the ledger the right can keep a line open and marked "not agreed". It cannot compel
+     payment. "A position of power" needs that qualification.
+  3. *Bearers who cannot agree afterwards either* (the dead; those not yet born): who agrees to the form and
+     amount for them (merged item 6).
+- **Bearing on 4.9.** If only the bearer's agreement closes a line after the fact, a payment at someone else's
+  figure is "paid, not agreed", which is the first of the two meanings in 4.9 carried one step further. Whether
+  that wants a change to choice 1's wording is still his to say.
