@@ -994,3 +994,47 @@ This does not say which of the two meanings of "strike it" (4.9) he intends; tha
 - **Bearing on 4.9.** If only the bearer's agreement closes a line after the fact, a payment at someone else's
   figure is "paid, not agreed", which is the first of the two meanings in 4.9 carried one step further. Whether
   that wants a change to choice 1's wording is still his to say.
+
+## 4.11 What 4.10 was answering (2026-12-05; his words as given; a remark)
+
+> "My previous comment is regarding the comment, "The argument leans on the outside figure falling short". I
+> give a reason it will always fall short unless you are granted a right to not bear costs you didn't agree to."
+
+So 4.10 is his reply to point 3 under "What needs refining" in 4.8. The session read it as a fresh thought and
+missed that. Re-sorted on that footing.
+
+**His reason, stated plainly.** After the fact, a bearer without the right is trying to get anything at all for
+a burden already carried. Whatever is agreed from that position is less than the cost.
+
+**How far it carries (the session's assessment; inference unless a page is given).**
+
+- **It supplies what point 3 said was missing.** The argument no longer rests on an unexplained shortfall. It
+  has a mechanism, and the article agrees with the mechanism: what is settled after a harm is shaped by "the
+  alternative" each side faces (p. 1109).
+- **It reaches two situations differently.**
+  1. *No right at all* (the cost lies where it fell). His reason holds in full. The fallback is nothing, so
+     anything recovered falls short.
+  2. *A right to an outside figure only* (the article's liability rule). The figure is set by a third body, not
+     bargained from weakness. His reason still bites one step down: a settlement is made in the shadow of that
+     figure and comes in at or under it, less the cost, delay and risk of going to the body that sets it. So
+     the outside figure becomes a ceiling on what is recovered, where the core means a sourced figure to be a
+     floor on what is owed. That contrast is his point put in the ledger's terms. [Inference.]
+- **"Always" is one step too far, on the article's own page.** An outside figure "may result in over or under
+  compensation" (p. 1108), and can be set high on purpose (n.61, p. 1121; n.71, p. 1126). A reader will cite
+  these.
+- **A form of the claim that survives them.** No arrangement produces the true figure. Under an outside figure
+  the error tends to land on the bearer, for three reasons now on file: the valuer cannot see what the thing is
+  worth to its holder (pp. 1108, 1125); the costs nobody has found are not in the figure (4.1, the inversion
+  test); and the bearer bargains from behind (4.10). Under the right, the error can run the other way (a
+  bearer may ask more than the cost, p. 1107). So the right does not make the figure accurate. It decides
+  *who carries the error*: the party whose act caused the cost, or the party who did not choose it.
+- **Why that form may be the stronger one for him.**
+  - It fits the veil: one is choosing who bears the mistake, not claiming any figure is right.
+  - It fits choice 4 as worded ("Each cost is charged to the party whose act causes it") if the error in
+    valuing is itself counted as a cost the taking causes. That step is the session's, not ruled, and would be
+    his to take or leave.
+  - The article takes the same side where the taker knew what he was doing: "we make sure that if we err we
+    will err on the side of overestimating the cost" (n.71, p. 1126).
+
+**Effect on 4.8.** Point 3 under "What needs refining" is answered in part: the mechanism is supplied. What is
+left of it is the word "always".
