@@ -1038,3 +1038,65 @@ a burden already carried. Whatever is agreed from that position is less than the
 
 **Effect on 4.8.** Point 3 under "What needs refining" is answered in part: the mechanism is supplied. What is
 left of it is the word "always".
+
+## 4.12 The wording reviewed at his request (2026-12-05; a review; nothing changed, nothing ruled)
+
+His request: "Let's review the wording that you took to mean, "a taker may pay and never ask." Let's revisit
+that text."
+
+**The ruled text, in the order it appears in the core.**
+
+1. Concept 1, third and fourth sentences: "On the other, put what the taker has covered: what the taker has
+   paid or set aside toward each cost, and what the person bearing a cost knowingly and freely agreed to bear.
+   What is left is the severed cost."
+2. Concept 3, whole: "A cost can be covered in only two ways: by what is set against it, or by the agreement of
+   the person who bears it. Agreement counts only if that person was at the table when the deal was made, could
+   see the cost, and was free to refuse it."
+3. Choice 1, whole: "The right not to bear a cost belongs to the person who would bear it. The taker must cover
+   the cost or have that person's knowing and free agreement."
+
+**What each does.**
+
+- Passages 1 and 2 are about the ledger. They say what goes on the covered side. They use "and" (concept 1)
+  and "or" (concept 3) to list two things that count. Neither says what a taker should or may do.
+- Passage 3 is the only one that speaks of what the taker "must" do, and it sits directly after the sentence
+  that gives the bearer a right. The session's reading came from this sentence, and from one word in it: "or".
+
+**Three ways that "or" can be read.**
+
+- **R1. The taker's choice.** Either will do, and the taker picks. This was the session's reading. It makes the
+  bearer's right a right to be paid.
+- **R2. Two routes for two situations.** Agreement where the bearer can be at the table; covering the cost
+  where the bearer cannot. The record of how the sentence was ruled supports this as its purpose. Ruling 27,
+  the session's note "which he did not change": "for people who come later only the first half can apply (they
+  cannot be at the table, so the taker must cover the cost)". On R2 the first half exists *because* some
+  bearers cannot agree, not as a way round those who can.
+- **R3. A statement of the ledger only.** The sentence restates concept 3 as a duty: the line must end up
+  covered, by one of the two things that count. It is silent on which the taker ought to seek.
+
+**What the record shows and does not show.**
+
+- The "or" was in the sentence from its first proposal, in his own first suggestion ("The taker must cover the
+  cost or have that bearer's agreement"), and through rulings 27 and 37. Ruling 37 changed only "knowing and
+  free".
+- Nothing in rulings 27 to 39 discusses whether a taker who *could* ask may pay instead. The question was not
+  raised, so it was not decided. R1 was never ruled. Neither was its opposite.
+- Ruling 67 is the nearest: money set aside "counts as set aside", the line says "set aside, not accepted", and
+  "Setting money aside is not the bearer's agreement".
+
+**Two smaller things the same sentence leaves open** (both already on the merged list).
+
+- "Cover the cost": at whose figure (item 2).
+- "Agreement": concept 3 places it "when the deal was made". The sentence does not say what an after-the-fact
+  yes is (item 3; his 4.10).
+
+**Where his discussion points (the session's reading of 4.1 to 4.11, for him to correct).** Against R1,
+plainly. Toward R2, with one addition of his own from 4.10: after the fact, what closes a line is the bearer's
+agreement to the restitution, its form and amount.
+
+**If he later wants to act on it, the kinds of step available (points, not wording).**
+
+- Leave the core as it is and state R2 in the appendix beside choice 1, on the pattern of ruling 36.
+- Add a clarifying point that paying is not agreeing, extending ruling 67 from money set aside to money paid.
+- Reword choice 1's second sentence so the two halves are tied to their situations. This alone changes ruled
+  text.
