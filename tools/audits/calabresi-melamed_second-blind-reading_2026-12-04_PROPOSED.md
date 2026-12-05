@@ -691,3 +691,98 @@ would choose "always ask" either, because they might be the one who needs the pa
 asked. The article's answer is the outside figure. The framework's possible answer is that it forbids nothing:
 it shows a cost as paid and not agreed, and leaves the decision to those deciding (scope note). Whether that is
 enough of an answer is his to think about.
+
+## 4.5 Discussion, 2026-12-05: the statement behind the veil, and an observation on three cases (remarks, not rulings)
+
+**His words, recorded as given:**
+
+> "Let's clarify the statement, "nobody would agree to live in a society where you were paid a figure you didn't
+> agree to and then forced to carry a burden associated with that payment." I think the veil of ignorance test
+> as an example of not knowing if you are the cost bearer or the taker in any scenario when setting the laws you
+> are agreeing to live under and adhere to is a useful thought experiment. ; I also find it interesting that
+> Darity's restitution, Lakota, and Cyprus has various groups struggling to recover costs that they have been
+> forced to carry. Just an observation, It feels like that commonality in these edge cases are illustrating that
+> society as is has been siding with the side of the takers. Perhaps without stating that, but by inference of
+> that."
+
+### A. The statement, taken apart (the session's sorting; inference throughout)
+
+The statement joins four things. Each can be present or absent, and the claim is only as strong as the
+combination.
+
+1. **Who decides that the taking happens.** The taker alone, or a body the bearer has a voice in.
+2. **Who sets the figure.** The taker, a body independent of the taker, or the bearer.
+3. **Whether the bearer could have been asked.**
+4. **Whether the figure can see the whole cost.** A valuer prices what it can see.
+
+**Where the plain statement is too strong.** People do live under rules that pay a figure they did not agree
+to and impose the burden: land taken for a road, a court's damages after an accident. The article's park
+(pp. 1106–1107) is the standard case. A reader will say that behind the veil one would accept these, since
+one might be the person who needs the road. So "nobody would agree" fails if it means every such rule.
+
+**What may survive, as candidate statements for him to weigh, not wording:**
+
+- (i) Nobody would agree to a rule under which *the taker alone* decides to take and need only pay a figure
+  the bearer had no part in, *where the bearer could have been asked*. This is the article's own line
+  (pp. 1126–1127) reached from a different premise.
+- (ii) Nobody would agree to treat such a payment as the end of the matter when the figure was set by someone
+  who does not bear the cost and *cannot see all of it*. This joins his earlier thought on the inversion test
+  (4.4, T1): the costs most likely to be missing from an outside figure are the ones nobody has yet found.
+- (iii) Where the bearer cannot be asked, one would accept an outside figure only on conditions: set by a
+  party independent of the taker; meant to be the full cost; the bearer's refusal kept on the record; the
+  line open to be revisited. Rulings 36 and 67 already do the third of these.
+
+**A weakness in the test itself that he should know of.** If a person behind the veil thinks it as likely
+they will be a taker as a bearer, and counts only averages, they might accept "take and pay" whenever takers
+gain more than bearers lose. That is the efficiency argument returning inside the veil. [From general
+knowledge and unread: this is a known dispute about what choosers behind a veil would choose; on the
+find-list.] His version needs a reason why the two positions are not symmetrical. He has supplied three in
+this session without calling them that: the bearer's costs are the unseen ones (T1); some losses cannot be
+made good (concept 6); and takers are few and repeat, bearers many and one-off (T4, his claim, untested).
+
+### B. The observation on three cases
+
+**Checked against what is on file** (the Black Hills opinion and the Cyprus texts are session-read extracts,
+not yet verified by him; nothing from Darity's call is used).
+
+- **Black Hills.** The Court held in 1980 that the 1877 Act "effected a taking … which taking implied an
+  obligation on the Government's part to make just compensation" (`research/citations/pilot-ledgers_source-extracts_2026-12-03.md`).
+  It set the figure: the 1877 value with interest. The refusal is not yet sourced (same file).
+- **Cyprus.** In *Demopoulos* the applicants argued that "Restitution was unavailable save in rare instances
+  whereas it should be the primary remedy" and that "accepting compensation only as a remedy would legitimise
+  the compulsory acquisition" (paragraph 67, as extracted in
+  `research/citations/cyprus-1974_annan-plan-2004_verification-and-quotes_2026-12-03.md`). The court held
+  owners must first apply to the commission.
+- **The claim Darity and Mullen make.** No payment has been made. No extract is quoted here.
+
+**What the cases show on the article's terms, more exactly than "siding with the takers".** [Inference.]
+
+1. In two of the three, the deciding body said the bearers were owed. It did not side with the taker on
+   *whether*. It sided on *how*: the bearers asked for the thing, and were offered money at a figure set by
+   someone else, after the fact. In the article's words that is an entitlement in the bearer "protected only
+   by … a liability rule", and the *Demopoulos* applicants made the property-rule objection almost in the
+   article's terms.
+2. In the third, nothing has been paid. The article has a sentence for that, and it supports his "without
+   stating that, but by inference": "When a loss is left where it falls … it is not because God so ordained
+   it. Rather it is because the state has granted the injurer an entitlement to be free of liability"
+   (p. 1091). Leaving a cost where it lies is a decision for the taker. The article also names an entitlement
+   that exists in name only, in a state that "will not intervene to enforce" it (p. 1091).
+3. So a narrower statement than his holds on the page: in these three cases the bearer's right was either left
+   unenforced, or answered after the fact with a figure the bearer did not set, where the bearer asked for
+   something else.
+
+**Limits.**
+
+- Ruling 40: the finding "claims no pattern across the cases"; "the cases were chosen, not sampled: they show
+  that this happens, not how often". Three cases chosen because the dispute is still alive cannot show what
+  "society as is" does. They can show that it happens, and what form it takes.
+- The book holds cases that run the other way (Norway's fund; the Alaska vote), and one where a large payment
+  was made (Deepwater).
+- "Edge cases": these three share something the mine and the spill do not. In each the bearers want the thing
+  back, or say no sum answers. That is merged item 4 (a bearer who refuses every figure), which neither the
+  core nor ruling 67 yet names.
+
+**Where this goes.** Adds: a sharper reading of three cases already in the inventory, and a use for the
+article's vocabulary in the appendix's case sections. Raises: item 4; and whether the finding may say something
+about the *form* an answer took (a fact of each case) without claiming a pattern. Beside existing work: the
+article's p. 1091 is direct support. Beyond: untested.
