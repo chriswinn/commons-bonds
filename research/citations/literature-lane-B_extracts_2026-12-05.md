@@ -652,9 +652,9 @@ checked against Rawls; for Lane C**).
 
 | File as uploaded | What it is | Consequence |
 |---|---|---|
-| `児玉1.pdf` | A 16-slide presentation in Japanese about Arrow and Fisher (1974). Its first slide gives the article's title, authors, journal and pages. It is not the article | Arrow and Fisher is still not obtained |
+| `児玉1.pdf` | A 16-slide presentation in Japanese about Arrow and Fisher (1974). Its first slide gives the article's title, authors, journal and pages. It is not the article | Arrow and Fisher is still not obtained. **Deleted from Drive by the author, 2026-12-07** (Drive id `1bJI6KfunSk17OkAsDVXtYnVkpb3rjacK`; 1,336,465 bytes; `da5e18e0525759041de56289c8ddd3398861629f2f57d2a8a2adc7219e25d717`). Nothing in the lane's files quotes it |
 | `Graham-JournalWildlifeManagement-1953.pdf` | Edward H. Graham's two-page review of Ciriacy-Wantrup's *Resource Conservation* (*Journal of Wildlife Management* 17(2), April 1953: 231–232). It confirms the book: University of California Press, 1952, 395 pp., and that the book defines a "critical zone" below which a decrease in a flow is "economically irreversible" (the reviewer's summary) | A review, not the book. The book is still not obtained |
-| `Control of cape tulip.pdf` | An article from the *Journal of the Department of Agriculture, Western Australia* on a weed | Unrelated to this project, as far as this session can tell. The author to say whether it stays |
+| `Control of cape tulip.pdf` | An article from the *Journal of the Department of Agriculture, Western Australia* on a weed | Unrelated to this project. **Deleted from Drive by the author, 2026-12-07** (Drive id `1Z8EbxrTn0-w8ltNwwdMvZ6p3s_XbqQlz`; 8,585,017 bytes; `9c494c455a29e8260c9fa40bd7f00b300f0d8302c1f84beca2870bf0e3cc8e4b`). Nothing rests on it |
 
 ### 5.12 Suggested file names (not applied)
 
@@ -674,10 +674,14 @@ a later session to record in the index:
 | `9781035327898-9781035327898.pdf` | `Neumayer_2025_Weak-versus-Strong-Sustainability_5th-ed.pdf` |
 | `Solow-EconomistsApproachPollution-1971.pdf` | `Solow_1971_Economists-Approach-to-Pollution.pdf` |
 | `intergenerationa00solo.pdf` | `Solow_1973_Intergenerational-Equity_MIT-WP103.pdf` |
-| `児玉1.pdf` | `Kodama_nd_Slides-on-Arrow-Fisher-1974_JA.pdf` |
 | `Graham-JournalWildlifeManagement-1953.pdf` | `Graham_1953_Review-of-Ciriacy-Wantrup-Resource-Conservation.pdf` |
 | `SCOPE.pdf` | `Kapp_1950_Social-Costs-of-Private-Enterprise_Schocken-1971.pdf` |
 | `SCOBE_000.pdf` | `Kapp_1963_Social-Costs-of-Business-Enterprise_Spokesman-1978.pdf` |
 | `The_Economics_of_Biodiversity_The_Dasgupta_Review_Full_Report.pdf` | `Dasgupta_2021_Economics-of-Biodiversity_Full-Report.pdf` |
 | `g-accounting-worldbank.pdf` | `Ahmad-ElSerafy-Lutz_1989_Environmental-Accounting-for-Sustainable-Development.pdf` |
-| `Control of cape tulip.pdf` | (the author to decide) |
+
+**Deletions, 2026-12-07.** The author deleted `児玉1.pdf` and `Control of cape tulip.pdf` himself (this connector
+cannot trash files it did not create). This session looked at both before advising: the first pages are
+described in 5.11. A search of the folder afterwards found neither. They were never entered in
+`source-files-index.md`, so no index row needs removing; the merging session need not index them. The Graham
+review stays: 5.11 relies on it.
