@@ -517,3 +517,18 @@ of the 1974 article).
 **Refused routes added:** `https://www.elgaronline.com/downloadpdf/...9781035327898.pdf` (three forms tried for
 the open-access Neumayer): HTTP 405. Drive download of files over 10 MB: refused by the connector. Drive rename
 of the author's own uploads: not permitted to this connector (extracts file, 5.12).
+
+### 9.6 Arrow and Fisher (1974), read whole later the same day
+
+It confirms 9.1's distinction, in the authors' own words: "Just because an action is irreversible does not mean
+that it should not be undertaken. Rather, the effect of irreversibility is to reduce the benefits, which are
+then balanced against costs in the usual way" (p. 319). Theirs is a price adjusted for lost options; concept 6
+is a rule that stands where no price can be had. One sentence of theirs supports the suggestion recorded on
+2026-12-05 that, for bearers who cannot correct a figure, the error should lean one way: "we should err on the
+side of underinvestment, rather than overinvestment, since development is irreversible" (p. 317). Nothing in it
+changes the list in 9.3.
+
+**Find-list:** Arrow and Fisher is now read and off the list. The file uploaded as Ostrom's book is a 1992
+review of it by Susan J. Buck, not the book (extracts file, 5.14). Still wanted: Bromley (1989); the
+Ciriacy-Wantrup passage; an Ostrom case chapter. An interlibrary loan request for Bromley (1989) is the
+author's to submit; this session has no access to a library account and sends nothing.

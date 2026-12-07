@@ -685,3 +685,30 @@ cannot trash files it did not create). This session looked at both before advisi
 described in 5.11. A search of the folder afterwards found neither. They were never entered in
 `source-files-index.md`, so no index row needs removing; the merging session need not index them. The Graham
 review stays: 5.11 relies on it.
+
+### 5.13 Arrow and Fisher (1974), read whole (uploaded by the author later on 2026-12-07)
+
+**Citation.** Kenneth J. Arrow and Anthony C. Fisher, "Environmental Preservation, Uncertainty, and
+Irreversibility," *Quarterly Journal of Economics* 88, no. 2 (May 1974): 312–319. JSTOR copy (stable 1883074),
+9 pp.; 907,284 bytes; `5e7076049e69208cc646c30b2baf5c9a7b00b42599a3a612a2a683281f53dbe0`. As uploaded:
+`Arrow-EnvironmentalPreservationUncertainty-1974.pdf`. Read whole. (The equations did not survive text
+extraction and were not checked.)
+
+| Page | Their words | Bears on |
+|---|---|---|
+| 313 | "Burton Weisbrod first suggested that where there is uncertainty in demand for a publicly provided good or service, there may be a benefit ('option value') to the individual in addition to the conventional price-compensating consumer surplus." (The text layer drops letters in "uncertainty" and "a"; check the page.) | claim 12 (who said it first) |
+| 315 | "we discover, consistent with the continuing assumption of risk neutrality, a 'quasi-option value' having an effect in the same direction as risk aversion, namely, a reduction in net benefits from development." | claim 12 |
+| 317 | "if we are uncertain about the payoff to investment in development, we should err on the side of underinvestment, rather than overinvestment, since development is irreversible." | claim 12; the point about leaning the error toward the taker's side |
+| 319 | "Just because an action is irreversible does not mean that it should not be undertaken. Rather, the effect of irreversibility is to reduce the benefits, which are then balanced against costs in the usual way." | claim 12 (a price adjusted, not a rule) |
+| 319 | "the expected benefits of an irreversible decision should be adjusted to reflect the loss of options it entails." | claim 12 |
+
+**Not found:** who bears the loss; later generations as such; consent. It is a decision rule for one planner.
+
+### 5.14 A second file that is not the book: a review of Ostrom
+
+`Governing the Commons_ The Evolution of Institutions for Collecti.pdf` (282,337 bytes;
+`75dde6753d0957ccfafe4139b105209e8ffa0c2cd2e71088e4fd93b42d607e49`; 4 pp.) is Susan J. Buck's review of Ostrom's
+book in *Natural Resources Journal* 32, no. 2 (Spring 1992): 415 ff., from the University of New Mexico's
+repository. (The repository's cover sheet lists Ostrom as the author of the item; the review is signed by Buck.)
+It is not the book and is not used. It does confirm the book's details: Cambridge University Press, 1990, 280
+pages. Suggested name if kept: `Buck_1992_Review-of-Ostrom-Governing-the-Commons_NRJ.pdf`.
