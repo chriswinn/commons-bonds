@@ -18,7 +18,8 @@ section 6 lists what it did not reach.
 
 ## 1. The short version
 
-> **Read with section 8 (added 2026-12-07).** Two sources read since narrow items 3 and 7 below and the
+> **Read with sections 8 and 9 (added 2026-12-07). Section 9.3 is the current list of what looks distinctive.**
+> Earlier note: read with section 8. Two sources read since narrow items 3 and 7 below and the
 > "survives" verdicts on claims 1, 2 and 3. Section 8 says how. The text of sections 1 to 7 is left as written
 > on 2026-12-05.
 
@@ -382,3 +383,137 @@ property rights for later generations as the ground of a constraint (Daly 1995);
   and Lutz volume, which this session holds and has not read; the UN's 1993 handbook, Table 4.1, on costs
   caused and costs borne.
 - **Refused route added:** `web.archive.org` (one attempt, for the dead IARIW address): the connection closed.
+
+---
+
+## 9. Second addendum, 2026-12-07: the author's uploads
+
+Ten more sources read from the files the author added to Drive (extracts file, Part 5): Bromley (1978), Krutilla
+(1967), Weisbrod (1964) and Daly (1990) whole; Howarth and Norgaard (1990), Bishop (1978), Ekins and others
+(2003), Neumayer (2025), Solow (1971) and Solow's 1973 working paper in part. The lane has now read some
+twenty-seven sources. The limits of each reading are in the extracts file.
+
+### 9.1 What these change
+
+**Choice 1 has an exact precedent in this field, and it is not Kapp or Daly. It is Bromley (1978).** He brings
+Calabresi and Melamed's entitlements into environmental economics and states the first as: "A may not interfere
+with B without B's consent; B is protected by a property rule" (Table 1, p. 49; pp. 45–46), with "prior
+consent" and "the burden of proof … on them" (p. 46). Choice 1, with the note on agreement and money, is his
+Rule I taken as fixed. His Rule II, the liability rule, where the actor "proceeds, and a third party decides on
+a level of just compensation" (p. 47), is exactly what ruling 70's note says the core does not mean. So the
+right itself, and the contrast between agreement and payment at a third party's figure, are prior art in this
+field since 1978 (and in law since 1972; Lane A's ground).
+*What differs:* Bromley lays the rules side by side and declines to choose: "an absolute yes/no answer is not
+what the economist should provide" (p. 56). The core chooses, says it is a choice, and then keeps an account
+under it. No account appears in Bromley. He also supplies a sentence close to the author's remark of
+2026-12-05 that leaving a cost where it lies is itself a decision: "one policy is to do nothing, thereby
+allowing the current situation (most probably a type III property rule) to prevail" (p. 57).
+
+**Concept 6's rule, and its phrase, are in Bromley too.** "when certain actions precipitate irreversible effects
+upon unique environmental resources, an inalienability entitlement is most appropriate for keeping options open"
+(p. 54), tied to "all generations yet unborn" (p. 53) and to the safe minimum standard (p. 59, n. 5). Bishop's
+own statement is now read at the page: "adopt the safe minimum standard unless the social costs are unacceptably
+large" (1978, p. 13). Claim 12 is settled as prior art, with two sources for the wording.
+
+**Option value is a different thing from the rule.** Weisbrod's "option value" is a sum added to the benefit
+side; where benefits with it still fall short, "efficient resource allocation would require that operations be
+halted" (1964, p. 477). Concept 6 belongs to the rule tradition (Ciriacy-Wantrup, Bishop, Bromley), not the
+option-value tradition (Weisbrod, Krutilla, Arrow and Fisher). The appendix should not cite the second for the
+first.
+
+**Claim 2, no offsetting: prior art, form by form, for critical natural capital.** Neumayer: strong
+sustainability in its second interpretation "does not allow for any substitutability among different forms of
+'critical' natural capital" (p. 27); "An increase in the number of whales cannot substitute for a bigger hole in
+the ozone layer" (p. 122). Ekins and others compute a gap "for each function," and give a sum only "For every
+(non-irreversible)" gap (PDF p. 17), which is the open line by another route; they then add the gaps into one
+total (PDF p. 18). *What still differs:* these rules cover forms of natural capital, kept in physical terms.
+The core's rule covers every cost to a person on one ledger, including costs that are not environmental (a
+miner's years), and applies to what is paid as well as to what is lost.
+
+**Claim 5, a reserve for each unit, set before: prior art.** Solow, reporting Mills: "a materials-use fee on
+specified materials removed from the environment … set for each material to equal the social cost to the
+environment if the material were eventually returned to the environment in the most harmful way possible,"
+refunded on proof (1971, p. 502; read from an image, to be checked). Daly: extraction "must be paired with a
+compensating investment in a renewable substitute" (1990, p. 4). A charge per unit at the point of taking,
+sized to the harm, is at least fifty-five years old.
+
+**Claim 11, rights of later generations: an established question, with one mechanism close to the core's.**
+Howarth and Norgaard: economists "overlook potential improvements in social welfare achievable through the
+reassignment of property rights across generations" (1990, p. 1), and among the mechanisms, "hold mineral
+deposits in public trust for future exploitation" (p. 10). Krutilla opens with Pigou's "trustee for unborn
+generations" (p. 777). They credit Bromley (1989) with the start (p. 3); that paper is still not obtained.
+*Still not found:* later bearers accepting or refusing what is held.
+
+**Claim 6, whose figure: one strong support.** Krutilla: what people would pay to keep a thing "may be
+significantly less than the minimum which would be required to compensate such individuals" for losing it (pp.
+779–780). The figure depends on who holds the right. That supports recording who set a figure.
+
+**Claim 7: one near-instance, still no procedure.** Bromley's wetlands, whose draining went "from completely
+costless in a social sense, to slightly injurious of local aesthetics, to potentially serious in an ecological
+sense" as knowledge grew (p. 57). Costs found by learning, not by a stated test.
+
+### 9.2 Corrections to earlier sections
+
+- Section 1, item 3 and section 8.3, item 1 said the bearer's agreement "as one of two ways a cost is covered"
+  was not found. As an entitlement it is found (Bromley, Rule I). What is not found is agreement entered on an
+  account as a fact separate from money.
+- Section 3, claim 12, credited the keep-the-option wording to Bishop and Ciriacy-Wantrup. Add Bromley (1978,
+  p. 54), who uses the phrase.
+- Section 3, claim 5, gave Costanza and Perrings's roots as "Mill and Solow." It is Mills's proposal, reported
+  by Solow (1971, p. 502).
+- Section 8.1 said of claim 2 that "Ekins and Neumayer are still unread." Both are now read in part.
+
+### 9.3 What looks distinctive now (the session's reading; narrower again)
+
+Not found in any of the twenty-seven sources:
+
+1. **The combination as an account:** Bromley's Rule I taken as the premise of a ledger that reads, case by
+   case and for a named taker, what is owed to the people who bear each cost.
+2. **"Who pays matters":** another's payment leaves the taker's debt standing. The nearest account (Vanoli)
+   states the opposite.
+3. **Money and agreement as two recorded facts** (ruling 69): money set aside, held or received is shown and
+   marked by whether the bearer agreed. The literature has the two as alternative rules; none was found
+   recording both on one line.
+4. **The inversion test as a stated procedure.**
+5. **Acceptance or refusal by later bearers on arrival.**
+6. **No offsetting extended from forms of nature to every cost a person bears, and to what is paid.**
+7. **One ledger read both ways,** with a date dividing reserve from restitution. Each half exists; the lane
+   found no source joining them on one account. (Lane A may.)
+
+Everything else in the core that this lane tested has a named predecessor, and the appendix can say so with
+pages: Kapp (the shifted, unpaid cost; omission is not zero), Bromley (the right; keeping options open),
+Vanoli (paid subtracted from cost; the debt; per product), Daly and Neumayer (no substitution between kinds),
+Mills and Solow, Costanza and Perrings (the reserve before, repair after), Hotelling, Hartwick and the UN (rent),
+Bishop (the rule and its "unless").
+
+**The honest summary for a referee:** the framework's parts are established; its claim is the account that
+joins them, three or four conventions of that account (items 2, 3, 5, 6), and one procedure (item 4).
+
+### 9.4 One more question for the author
+
+10. **Bromley declines to choose; the core chooses.** His reason: which rule fits depends on the kind of harm,
+    and he would give a property rule where "only a few parties are involved," a liability rule where "a great
+    many individuals" are, and inalienability for irreversible harm (pp. 54–56). The core applies one rule to
+    all. Does the appendix owe an answer to the many-bearers case, where he and Calabresi and Melamed both say
+    prior agreement is impractical? This is parked point 7 again, now with the strongest version of the
+    objection in hand.
+
+### 9.5 The find-list after the uploads
+
+**Still not obtained:**
+
+| Source | Note |
+|---|---|
+| Bromley (1989), *JEEM* 17(2): 181–194 | The author could not get access. Howarth and Norgaard call it the start of the work on rights between generations. The most wanted item left |
+| Arrow and Fisher (1974), *QJE* 88(2): 312–319 | The file uploaded under this heading is a Japanese slide deck about the article, not the article |
+| Ciriacy-Wantrup, *Resource Conservation* (1952; rev. 1963) | A 1953 review was uploaded, not the book. Wanted: the passage on the safe minimum standard |
+| Ostrom, *Governing the Commons*, a case chapter | Not obtained |
+| Perrings (1989), *Ecological Economics* 1: 95–115; Norgaard and Howarth (1991); Vanoli (2015/2017); Pearce and Atkinson (1993); Mills (1972), *Urban Economics*, the passage Solow reports | Lower priority |
+
+**Now read, and off the list:** Bromley (1978); Howarth and Norgaard (1990); Daly (1990); Krutilla (1967);
+Weisbrod (1964); Bishop (1978); Ekins and others (2003); Neumayer; Solow (1971); Solow's working paper (in place
+of the 1974 article).
+
+**Refused routes added:** `https://www.elgaronline.com/downloadpdf/...9781035327898.pdf` (three forms tried for
+the open-access Neumayer): HTTP 405. Drive download of files over 10 MB: refused by the connector. Drive rename
+of the author's own uploads: not permitted to this connector (extracts file, 5.12).

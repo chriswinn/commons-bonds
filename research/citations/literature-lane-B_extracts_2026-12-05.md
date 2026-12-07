@@ -473,3 +473,211 @@ Two more files uploaded to "Commons Bonds - Sources," each downloaded and compar
 |---|---|---|---|
 | `Vanoli_2014_Degradation-des-actifs-naturels_ACN-texte-FR.pdf` | 182,390 | in 4.1 | `1Qn4mjAy8Ld-C6TwjbOIO-3hZhdX-qlI8` |
 | `Daly-Jacobs-Skolimowski_1995_Discussion-of-Beckerman_EnvValues.pdf` | 120,351 | in 4.2 | `1Jgw7_ufT6IWFJJMSR2-aY0WR5A2Hm6HV` |
+
+---
+
+## Part 5. The author's uploads of 2026-12-07, read the same day
+
+Seventeen files appeared in "Commons Bonds - Sources" at 21:15 UTC. Twelve were downloaded and fingerprinted
+here; four are the large free files of Part 3 (sizes match this session's copies to the byte; over the 10 MB
+download limit, so not compared byte for byte); one is the Neumayer book (13,827,356 bytes; over the limit; read
+through Drive's text rendering only). Page numbers are the journal's unless said.
+
+### 5.1 Bromley (1978), read whole
+
+**Citation.** Daniel W. Bromley, "Property Rules, Liability Rules, and Environmental Economics," *Journal of
+Economic Issues* 12, no. 1 (March 1978): 43–60. JSTOR copy (stable 4224664), 19 pp.; 617,720 bytes;
+`9dd735e51174dec87e563f0e84b53740167b74426b66a8385b105f338536d11d`. Read whole, notes included. Table 2 (p. 55)
+did not survive text extraction and was not read.
+
+| Page | His words | Bears on |
+|---|---|---|
+| 44 | "I attempt to fill this gap in the theory of environmental policy by presenting a taxonomy of entitlements ('property rights') developed by Guido Calabresi and A. Douglas Melamed [1972]. This important article seems to have gone unnoticed by economists" | choice 1 (who brought it into this field) |
+| 45–46 | "a type I entitlement is one in which individual A may not take actions which interfere with individual B without the latter's consent; B is protected by a property rule." | choice 1; claim 9 |
+| 46 | "In the type I case those who wish to interfere with me must obtain my prior consent—the burden of proof is on them that the hoped-for action will not be seriously detrimental to me." | choice 1; claim 9 |
+| 47 | "Instead, the fence builder proceeds, and a third party decides on a level of just compensation for having blocked my view." (the liability rule) | claim 6; ruling 69 |
+| 47 | "The structure of entitlements leads to alternative notions of the ideal outcome." | "choices, not findings" |
+| 48 | "If the action is characterized by irreversibilities, and if we are not certain of our benefit measures for such things into the future, the inalienability rule may be preferred." | claim 12 |
+| 50 | "under the liability rule, it is I (the 'injured' party) who must initiate action which will result in compensation; I must actively initiate the compensation process, even though I did not initiate the action for which compensation is to be paid." | claim 6 |
+| 52 | "If we undertake a benefit-cost assessment for the purpose of determining the greater harm, we introduce a market/monetary bias which seriously discounts nonmarket/nonmonetary aspects of the situation." | claim 12; the scope note |
+| 53 | "When wetlands are destroyed, … or when a species is eliminated, we extend the impact of our actions to all generations yet unborn." | claim 11 |
+| 54 | "when certain actions precipitate irreversible effects upon unique environmental resources, an inalienability entitlement is most appropriate for keeping options open." | claim 12 (concept 6's phrase) |
+| 56 | "To the extent that the former price was artificially low, reflecting nonpayment by the producer for a valuable input, then overall resource allocation is improved." | claim 3 |
+| 56 | "The essence of interdependence is the ability, and the presumed 'right,' of A to impose unwanted costs on B." | choice 1 |
+| 56 | "Is B's interest worthy of protection from this interference? … an absolute yes/no answer is not what the economist should provide." | choice 1 (he declines to choose) |
+| 57 | "one policy is to do nothing, thereby allowing the current situation (most probably a type III property rule) to prevail." | the author's remark of 2026-12-05 that leaving a cost where it lies is a decision |
+| 57 | "As a result of this progress in knowledge, acts by A to drain a wetland have changed from completely costless in a social sense, to slightly injurious of local aesthetics, to potentially serious in an ecological sense." | claim 7 |
+| 59, n. 5 | "This matter is closely related to the notion of a safe minimum standard of conservation whereby, in the presence of uncertainty and irreversibilities, we give the benefit of the doubt to preservation (over development)" | claim 12 |
+
+**Not found:** any account or ledger; any record of what was paid; later bearers accepting or refusing.
+
+### 5.2 Howarth and Norgaard (1990), read in part
+
+**Citation.** Richard B. Howarth and Richard B. Norgaard, "Intergenerational Resource Rights, Efficiency, and
+Social Optimality," *Land Economics* 66, no. 1 (February 1990): 1–11. 13 pp.; 297,814 bytes;
+`b61ec522eef8074cd3e847429e76a0e23cd4499c7bfd90b68f53e44186a59f42`. **Sections I, II and V (pp. 1–3, 9–10) read
+whole; the model (sections III and IV) not read.**
+
+| Page | Their words | Bears on |
+|---|---|---|
+| 1 | "resource economists have predominantly espoused particular use rules that guarantee efficiency but overlook potential improvements in social welfare achievable through the reassignment of property rights across generations." | claim 11; choice 1 |
+| 3 | "While Bromley (1989) has made an interesting start, the role of the intergenerational assignment of resource property rights in the determination of competitive equilibria has not undergone systematic analysis." | claim 11 (who said it first) |
+| 3 | "public debate over the intertemporal use of natural resources generally focuses on the rights of future generations to resources." | claim 11 |
+| 3 | "resource economists, by propagating 'optimal depletion' rules without addressing the question of intergenerational redistribution, are implicitly supporting the notion that only the current assignment is socially desirable." | choice 1 |
+| 10 | "If the public wants more resources saved for their grandchildren, would it be better to tax resource use, implement futures markets, hold mineral deposits in public trust for future exploitation, or subsidize resource owners to slow the rate of extraction?" | claim 11 (a reserve that waits) |
+
+### 5.3 Daly (1990), read whole
+
+**Citation.** Herman E. Daly, "Toward Some Operational Principles of Sustainable Development," *Ecological
+Economics* 2 (1990): 1–6. 6 pp.; 499,174 bytes;
+`2d153302354d7a10dbade54c4714d3bc3d210903b24a0c958df3e3c8fa9a6707`. Read whole. (Machine-read text; check
+quotations against the page.)
+
+| Page | His words | Bears on |
+|---|---|---|
+| 4 | "In the past era of 'empty-world economics' manmade capital was limitative. We are now entering an era of 'full-world economics' in which natural capital will be increasingly limitative." | claim 7 |
+| 4 | "any investment in the exploitation of a nonrenewable resource must be paired with a compensating investment in a renewable substitute (e.g., oil extraction paired with tree planting for wood alcohol)." | claims 5, 13 (a reserve tied to the taking) |
+| 4 | "Must the parallel renewable project be a close substitute for the nonrenewable, or could it be any renewable project that generates an equivalent value of sustainable consumption? Perhaps the less restrictive rule should be tried first." | claim 2 (in 1990 he leaves offsetting open; contrast 1995, pp. 50–51) |
+| 4 | "In the case of coal, for example, waste absorption capacity is more limiting than is the coal in the ground … The paired renewable investment should therefore be in expanding sink capacity." | concept 4 |
+
+### 5.4 Krutilla (1967), read whole
+
+**Citation.** John V. Krutilla, "Conservation Reconsidered," *American Economic Review* 57, no. 4 (September
+1967): 777–786. JSTOR copy (stable 1815368), 11 pp.; 1,604,088 bytes;
+`128268303797ebd1155b2f853049d17247048b7f97d5e28af5444ac5b6436c02`. Read whole.
+
+| Page | His words | Bears on |
+|---|---|---|
+| 777 | (epigraph, from Pigou) "It is the clear duty of Government, which is the trustee for unborn generations as well as for its present citizens, to watch over, and if need be, by legislative enactment, to defend, the exhaustible natural resources of the country from rash and reckless spoliation." | claim 11 |
+| 778, n. 3 | "with sufficient patience and perception nearly all of the argument for preserving unique phenomena of nature can be found in the classic on conservation economics by Ciriacy-Wantrup" | claim 12 (who said it first) |
+| 779–780 | "the area under the demand curve, which represents a maximum willingness to pay, may be significantly less than the minimum which would be required to compensate such individuals were they to be deprived in perpetuity of the opportunity to continue enjoying the natural phenomenon in question." | claim 6 (whose figure) |
+| 780 | "it is conceivable that the potential losers cannot influence the decision in their favor by their aggregate willingness to pay, yet the resource owner may not be able to compensate the losers out of the receipts from the alternative use of the resource." | claim 6; choice 1 |
+| 783 | "Natural environments will represent irreplaceable assets of appreciating value with the passage of time." | claim 12 |
+| 785 | "we need to consider what we need as a minimum reserve to avoid potentially grossly adverse consequences for human welfare." | claim 12 |
+
+### 5.5 Weisbrod (1964), read whole
+
+**Citation.** Burton A. Weisbrod, "Collective-Consumption Services of Individual-Consumption Goods," *Quarterly
+Journal of Economics* 78, no. 3 (August 1964): 471–477. JSTOR copy (stable 1879478), 8 pp.; 337,586 bytes;
+`b057005e8499b51834ee4dfb425f71955b977f16290c9e925209c93847160b66`. Read whole.
+
+| Page | His words | Bears on |
+|---|---|---|
+| 472 | "if these consumers behave as 'economic men' they will be willing to pay something for the option to consume the commodity in the future. This 'option value' should influence the decision of whether or not to close the park and turn it to an alternative use." | claim 12 |
+| 477 | "if the sum of user charges and the value of the option-demand falls short of costs (on a present-value basis), then efficient resource allocation would require that operations be halted or curtailed and resources shifted to alternative uses." | claim 12 |
+
+So option value, at its origin, is a sum added to the benefit side of a calculation. It is not a rule that stands
+in place of a price.
+
+### 5.6 Bishop (1978), pp. 10 and 13 read from page images
+
+**Citation.** Richard C. Bishop, "Endangered Species and Uncertainty: The Economics of a Safe Minimum Standard,"
+*American Journal of Agricultural Economics* 60, no. 1 (February 1978): 10–18. JSTOR copy (stable 1240156),
+10 pp.; 1,859,670 bytes; `8ea6ae7bb0fbf5135bf26b2480da7ae483caed597b916707ba332310433535a7`. The text layer
+interleaves the two columns, so **pp. 10 and 13 were read as images; the rest was searched only.**
+
+| Page | His words | Bears on |
+|---|---|---|
+| 10 | "The SMS approach is based on game theory and calls for avoidance of extinction unless the social costs are unacceptably large. The level at which costs become excessive is a matter of intergenerational distribution." | claim 12 |
+| 13 | "a payoff matrix such as table 1 is static and ignores who will receive the gains and bear the losses of following the alternative strategies." | claims 2, 12 |
+| 13 | "electricity consumers will gain if E is chosen but at the expense of imposing uncertain but potentially large losses on future generations." | claim 11 |
+| 13 | "adopt the safe minimum standard unless the social costs are unacceptably large." | claim 12 (concept 6's rule) |
+| 13 | "this is a question of distribution with which economics is ill-equipped to deal." | claim 12 |
+
+This replaces the abstract-only entry in the rulings report, section 9.
+
+### 5.7 Ekins and others (2003), read in part
+
+**Citation.** Paul Ekins, Sandrine Simon, Lisa Deutsch, Carl Folke and Rudolf De Groot, "A framework for the
+practical application of the concepts of critical natural capital and strong sustainability," *Ecological
+Economics* (volume and pages not on the copy; 44 (2003): 165–185 per a search record). 22 pp.; 365,360 bytes;
+`406b6aac0047ed7aa2cecdeca224888395d2ba6c6ef327d43cae2043fe783303`. **This copy is not paginated as the journal;
+pages below are the PDF's.** Abstract read; the rest searched, passages read in context.
+
+| PDF page | Their words | Bears on |
+|---|---|---|
+| 1 | "The difference between the current situation and these standards is termed the sustainability gap." | claims 1, 3 |
+| 5 | "'Critical natural capital' may then be defined as natural capital which is responsible for important environmental functions and which cannot be substituted in the provision of these functions by manufactured capital." | claim 2 |
+| 10 | "Although techniques of monetary valuation can capture some environmental values, both the techniques and the numbers they produce remain contested and fraught with problems of interpretation." | claim 12 |
+| 17 | "For every (non-irreversible) SGAP, therefore, there will in principle be a sum of money corresponding to the least cost, using currently available technologies, of reducing the physical SGAP to zero. This cost, for each function, may be termed the monetary SGAP or M-SGAP." | claim 2 (line by line; the irreversible given no sum) |
+| 18 | "Because the M-SGAPs for different functions are all expressed in the same unit, they can be aggregated to compute an overall Gross SGAP or G-SGAP, for the economy as a whole." | claim 2 |
+
+### 5.8 Neumayer, *Weak versus Strong Sustainability*, 5th edition (2025), searched
+
+**Citation.** Eric Neumayer, *Weak versus Strong Sustainability: Exploring the Limits of Two Opposing Paradigms*,
+fifth edition (Cheltenham: Edward Elgar, 2025), open access (CC BY-NC-ND), ISBN 9781035327898. The author's
+file is 13,827,356 bytes; too large to download here, so **no fingerprint, and the text was read through
+Drive's rendering, which stopped at PDF page 148.** Searched for the definitions; passages read in context.
+Printed page = PDF page less 15, from the running heads.
+
+| Page | His words | Bears on |
+|---|---|---|
+| 17 | "This fundamental asymmetry puts the present generation into a strong position of dominance: it is an inter-temporal dictator, not even by its own choice" | claim 11 |
+| 26 | "the essence of SS is that it regards natural capital as fundamentally non-substitutable through other forms of capital. I therefore call SS the 'non-substitutability paradigm'. There are two differing interpretations of SS in the literature." | claim 2 |
+| 27 | "SS is not defined in value terms but calls for the preservation of the *physical* stock of those forms of natural capital that are regarded as non-substitutable (so-called critical natural capital) (see, for example, Ekins 2003; Ekins et al. 2003). Also note that this interpretation does not allow for any substitutability among different forms of 'critical' natural capital." | claim 2 (no offsetting, form by form) |
+| 28 | "SS holds that rising consumption cannot compensate future generations for rising environmental degradation" | claims 2, 11 |
+| 122 | "An increase in the number of whales cannot substitute for a bigger hole in the ozone layer, for example." | claim 2 |
+
+### 5.9 Solow (1971), p. 502 read from a page image
+
+**Citation.** Robert M. Solow, "The Economist's Approach to Pollution and Its Control," *Science* 173, no. 3996
+(6 August 1971): 498–503. JSTOR copy (stable 1732233), 7 pp., an image scan with no text layer; 1,762,002
+bytes; `0bd9c2125b8f5c6b79c2757306df52fe0f2f1aac465b3b7624435dd631bf38e2`. **Only p. 502 was read, by eye from
+a rendered image; check every word against the page before printing.** (The title is as on the JSTOR cover;
+Costanza and Perrings print it shorter.)
+
+- p. 502: "Mills has recently proposed a scheme that is worth describing … In principle, this proposal is that
+  the government collect a materials-use fee on specified materials removed from the environment. The fee would
+  have to be paid by the original producer or importer of raw materials. It would be set for each material to
+  equal the social cost to the environment if the material were eventually returned to the environment in the
+  most harmful way possible. The fees would be refunded to anyone who could certify that he had disposed of the
+  material, with the size of the refund depending on the method of disposal."
+- p. 502: "the burden of proof is placed on the individual, not on the pollution-control agency."
+
+So the idea is Mills's, reported by Solow; his note 4 gives the source and was not read.
+
+### 5.10 Solow's working paper (1973), opening searched
+
+**Citation.** Robert M. Solow, "Intergenerational Equity and Exhaustible Resources," Working Paper no. 103,
+Department of Economics, MIT, February 1973 (the Internet Archive's scan; the paper later appeared in *Review of
+Economic Studies* 41, 1974). 42 pp.; 1,833,372 bytes;
+`107975d32e3258f130831f19f71c413fe60f27365d127ea876b1ab1605ad2bd3`. The text layer is poor. Read: the opening
+(PDF pp. 9–12). One sentence is clean enough to quote (PDF p. 11): "My purpose in this article is to explore the
+consequences of a straight forward application of the max-min principle to the intergenerational problem of
+optimal capital accumulation." He takes the principle from Rawls and quotes Rawls's passage that "We can do
+something for posterity but it can do nothing for us" (PDF pp. 10–11; **Rawls's words as Solow gives them, not
+checked against Rawls; for Lane C**).
+
+### 5.11 Files that are not what their place on the list suggests
+
+| File as uploaded | What it is | Consequence |
+|---|---|---|
+| `児玉1.pdf` | A 16-slide presentation in Japanese about Arrow and Fisher (1974). Its first slide gives the article's title, authors, journal and pages. It is not the article | Arrow and Fisher is still not obtained |
+| `Graham-JournalWildlifeManagement-1953.pdf` | Edward H. Graham's two-page review of Ciriacy-Wantrup's *Resource Conservation* (*Journal of Wildlife Management* 17(2), April 1953: 231–232). It confirms the book: University of California Press, 1952, 395 pp., and that the book defines a "critical zone" below which a decrease in a flow is "economically irreversible" (the reviewer's summary) | A review, not the book. The book is still not obtained |
+| `Control of cape tulip.pdf` | An article from the *Journal of the Department of Agriculture, Western Australia* on a weed | Unrelated to this project, as far as this session can tell. The author to say whether it stays |
+
+### 5.12 Suggested file names (not applied)
+
+Drive reports these files as not editable through this connector (it can change only files it created), so
+nothing was renamed. Suggested names, in the pattern already used in the folder, for the author to apply or for
+a later session to record in the index:
+
+| As uploaded | Suggested |
+|---|---|
+| `Bromley-PropertyRulesLiability-1978.pdf` | `Bromley_1978_Property-Rules-Liability-Rules-Environmental-Economics.pdf` |
+| `HowarthNorgaardLandEcon90.pdf` | `Howarth-Norgaard_1990_Intergenerational-Resource-Rights.pdf` |
+| `Commentary_TOWARD_SOME_OPERATIONAL_PRINC.pdf` | `Daly_1990_Operational-Principles-of-Sustainable-Development.pdf` |
+| `Krutilla-ConservationReconsidered-1967.pdf` | `Krutilla_1967_Conservation-Reconsidered.pdf` |
+| `Weisbrod-CollectiveConsumptionServicesIndividualConsumption-1964.pdf` | `Weisbrod_1964_Collective-Consumption-Services.pdf` |
+| `Bishop-EndangeredSpeciesUncertainty-1978.pdf` | `Bishop_1978_Endangered-Species-and-Uncertainty.pdf` |
+| `CRITINC_Framework_for_Pract._App.EcolEcon.pdf` | `Ekins-et-al_2003_Critical-Natural-Capital-Framework_manuscript.pdf` |
+| `9781035327898-9781035327898.pdf` | `Neumayer_2025_Weak-versus-Strong-Sustainability_5th-ed.pdf` |
+| `Solow-EconomistsApproachPollution-1971.pdf` | `Solow_1971_Economists-Approach-to-Pollution.pdf` |
+| `intergenerationa00solo.pdf` | `Solow_1973_Intergenerational-Equity_MIT-WP103.pdf` |
+| `児玉1.pdf` | `Kodama_nd_Slides-on-Arrow-Fisher-1974_JA.pdf` |
+| `Graham-JournalWildlifeManagement-1953.pdf` | `Graham_1953_Review-of-Ciriacy-Wantrup-Resource-Conservation.pdf` |
+| `SCOPE.pdf` | `Kapp_1950_Social-Costs-of-Private-Enterprise_Schocken-1971.pdf` |
+| `SCOBE_000.pdf` | `Kapp_1963_Social-Costs-of-Business-Enterprise_Spokesman-1978.pdf` |
+| `The_Economics_of_Biodiversity_The_Dasgupta_Review_Full_Report.pdf` | `Dasgupta_2021_Economics-of-Biodiversity_Full-Report.pdf` |
+| `g-accounting-worldbank.pdf` | `Ahmad-ElSerafy-Lutz_1989_Environmental-Accounting-for-Sustainable-Development.pdf` |
+| `Control of cape tulip.pdf` | (the author to decide) |
