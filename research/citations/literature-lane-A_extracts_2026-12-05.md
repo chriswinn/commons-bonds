@@ -489,3 +489,154 @@ All on 2026-12-05, general web search; results are leads unless a source above i
 | "inversion test" / "reversal test", economics, ethics | A "reversal test" by Bostrom and Ord (*Ethics*, 2006) is reported, a test for bias toward the status quo. Not read. Belongs to Lane C. |
 | "commons bond" / "commons bonds", finance, environment, law | No use of the phrase found. Neighbours returned: green bonds; environmental impact bonds (Balboa 2016 is already held). |
 | "open line", accounting, ledger, law | No use as a term found. The standing accounting term returned is "open item": a ledger entry not yet settled or cleared (software makers' manuals; not read beyond the search summary). |
+
+---
+
+# Additions of 2026-12-07
+
+The author uploaded files to Drive and asked the session to fetch the remaining sources it could reach. Each
+source below was fetched and read by this session on 2026-12-07; no sub-agents were used. Quotations were
+checked against the held copy with the same script as before.
+
+## A1. The author's uploads that bear on this lane
+
+| Drive file | What it is | Check |
+|---|---|---|
+| `Wambaugh - The Study of Cases.pdf` | the 1894 second edition, the same scan this lane read | downloaded and compared with the lane's copy: identical (8,041,668 bytes; `df0b9f22855bd26c`) |
+| `Pigou - The Economics of Welfare.pdf` | the 1920 first edition | 51,570,245 bytes, the same size as the lane's copy. It is over the connector's 10 MB limit for downloads, so it could not be compared byte for byte |
+| `AdamSmith_WealthofNations.pdf` | an electronic edition (Pennsylvania State University, Electronic Classics Series, ed. Jim Manis), 786 pp.; 2,085,380 bytes; `0f7fa091bd00286b` | the two passages quoted in section 18 are at pp. 86 and 99 of this edition. It is a reading edition, not a scholarly one; cite Smith by book and chapter (I.x) |
+| `Bromley-PropertyRulesLiability-1978.pdf` | Bromley, "Property Rules, Liability Rules, and Environmental Economics," *Journal of Economic Issues* 12(1) (1978): 43–60; 617,720 bytes; `9dd735e51174dec8` | read whole by Lane B (see `literature-lane-B_extracts_2026-12-05.md`). This lane read pp. 43–49; rows below |
+
+**Still not in Drive, and still unread:** Kaplow and Shavell (1996); Krier and Schwab (1995).
+
+## A2. Bromley (1978), pp. 43–49 (this lane's rows; Lane B holds the full reading)
+
+| Page | His words | Bears on |
+|---|---|---|
+| 44 | Calabresi and Melamed's "important article seems to have gone unnoticed by economists" | the history of the idea |
+| 46 | under the first rule, those who would interfere "must obtain my prior consent-the burden of proof is on them" | claim 9; choice 1 |
+| 47 | "The structure of entitlements leads to alternative notions of the ideal outcome." | choice 1 as a choice; the answer to Coase (question 1 of the findings) |
+| 47 | under a liability rule "the fence builder proceeds, and a third party decides on a level of just compensation for having blocked my view" | claim 6 |
+| 48 | "If the action is characterized by irreversibilities, and if we are not certain of our benefit measures for such things into the future, the inalienability rule may be preferred." | claim 12; concept 6 |
+
+## A3. *Amchem v. Windsor*, 521 U.S. 591 (1997), in the U.S. Reports
+
+Fetched from the Library of Congress (tile.loc.gov, `usrep521591.pdf`; 51 pp.; 1,559,822 bytes;
+`9e695a795e864998`). Printed page = 590 + PDF page. **This replaces the Part labels in section 16**, which
+were the sub-agent's placing and were partly wrong. The opinion's Parts begin: I at 597 (B 599, C 601, D 605);
+II at 612; III at 613; IV at 619 (A 622, B 625, C 628); V at 628.
+
+| Section 16 row begins | Page in the U.S. Reports |
+|---|---|
+| "counsel for masses of inventory plaintiffs endeavored to represent …" | 601 |
+| "Class members are to receive no compensation for certain kinds of claims …" | 604 |
+| "Class members, in the main, are bound by the settlement in perpetuity …" | 604–605 |
+| "… judgments binding all class members save those who affirmatively elected to be excluded" | 614–615 |
+| "Federal courts, in any case, lack authority to substitute …" | 622 |
+| "for the currently injured, the critical goal is generous immediate payments …" | 626 |
+| "The settling parties, in sum, achieved a global compromise with no structural assurance …" | 627 |
+| "… except by consents given by those who understand that their role is to represent solely …" | 627 |
+| "Many persons in the exposure only category …" | 628 |
+| "future spouses and children of asbestos victims--could not be alerted …" | 628 |
+| "we recognize the gravity of the question whether class action notice …" | 628 |
+| "The argument is sensibly made that a nationwide administrative claims processing regime …" | 628–629 |
+
+The final text hyphenates what Cornell's copy did not ("exposure-only", "inflation-protected",
+"class-action"); otherwise the checked passages read the same.
+
+**Justice Breyer, concurring in part and dissenting in part (joined by Justice Stevens), pp. 629–641.** Read
+by this session, pp. 629–632 and 636–641.
+
+| Page | His words | Bears on |
+|---|---|---|
+| 631 | "Some of those who suffer from the most serious injuries, however, have received little or no compensation." | claim 9 (the cost of requiring each person's own suit) |
+| 637 | on the conflict between present and future claimants: "I agree that there is a serious problem, but it is a problem that often exists in toxic tort cases." | claims 11, 14 |
+| 637 | "it is a problem that potentially exists whenever a single defendant injures several plaintiffs, for a settling plaintiff leaves fewer assets available for the others" | claims 4, 11 (later bearers and a taker's limited assets) |
+| 638 | the District Court found that future plaintiffs gain "some assurance that there will be funds available if and when they get sick" | claim 5; ruling 69, statement 4 |
+| 640 | "the settlement has been endorsed as fair and reasonable by the AFL-CIO (and its Building and Construction Trades Department), which represents a 'substantial percentage' of class members" | claim 14 (a union's yes offered as the many's) |
+| 640 | "over six million" individuals "received actual notice materials" (quoting the District Court) | claim 9 ("knowing") |
+
+His point against the Court is one of procedure (the trial court's findings deserve deference), and of fact
+(without a settlement many of the worst injured get nothing). He does not say each bearer's own agreement is
+unnecessary in principle; he says a supervised class settlement may serve later bearers better than waiting.
+
+## A4. *Boomer v. Atlantic Cement*, 26 N.Y.2d 219 (1970), confirmed
+
+Fetched from Harvard's Caselaw Access Project (static.case.law, `ny-2d/26`, case 0219-01; 54,850 bytes;
+`242eba5e868d698d`), a scan of the official reports with page marks. All eight quotations in section 14 were
+checked against it: each is present and on the page given there (223, 225, 226, 226, 228; dissent 230, 230,
+231). The caution in section 14 about the Wikisource transcription is lifted for those eight.
+
+## A5. The collateral source rule in the Restatement, as a court quotes it: *Howell* (Cal. 2011)
+
+*Howell v. Hamilton Meats & Provisions, Inc.*, 52 Cal.4th 541 (2011), from Stanford's California reports
+(scocal.stanford.edu; 228,461 bytes; `d84a2bd0001f5797`). The copy does not mark reporter pages. Read: the court's statement of the rule
+only.
+
+- The court quotes the Restatement: "Payments made to or benefits conferred on the injured party from other
+  sources [i.e., those unconnected to the defendant] are not credited against the tortfeasor's liability,
+  although they cover all or a part of the harm for which the tortfeasor is liable." (Rest.2d Torts, § 920A,
+  subd. (2); the bracketed words are the court's.)
+- **What this settles:** the section number (920A) and the black-letter rule, which is concept 4's last
+  sentence in the law's own words (claim 3). **Not seen:** the Restatement's comments; § 920 (the rule on
+  setting a benefit against a harm), for which a search found no open opinion quoting it.
+- The same opinion limits what counts as the harm: it holds the plaintiff may recover what the insurer
+  actually paid, not the larger sum billed. That holding was not read closely and is noted as a lead.
+
+## A6. Giving up gains as well as paying for loss: *Kansas v. Nebraska*, 574 U.S. 445 (2015)
+
+Fetched from the Library of Congress (`usrep574445.pdf`; 49 pp.; 414,647 bytes; `135be59f3f5cb58e`). Printed
+page = 444 + PDF page. Read by this session: the syllabus and pp. 461–464 of the opinion (Kagan, J.); one
+passage of the dissent at p. 483.
+
+| Page | Words | Bears on |
+|---|---|---|
+| 461 | "After determining that Kansas lost $3.7 million from Nebraska's breach, the Special Master considered the case for an additional monetary award." Nebraska's reward "was 'much larger than Kansas' loss, likely by more than several multiples.'" The Master "thought that Nebraska should have to disgorge part of that additional gain, to the tune of $1.8 million." | concept 7: loss and gain shown as two separate sums |
+| 463 | "awarding actual damages for a compact's infringement may be inadequate, because that remedy alone 'would permit [an upstream State] to ignore its obligation to deliver water as long as it is willing' to pay that amount" (quoting *Texas v. New Mexico*) | **claim 9; ruling 69, statement 2** |
+| 463 | "'[i]t is important that water flows down the river, not just money.'" (the Solicitor General at argument, quoted by the Court) | claim 12; return in kind |
+| 463 | Nebraska "can take water that under the Compact should go to Kansas, pay Kansas actual damages, and still come out ahead. That is nearly a recipe for breach" | claim 9 |
+| 461–462 | the Restatement (Third) of Restitution and Unjust Enrichment § 39(1), as the Court quotes it: disgorgement where "a deliberate breach of contract results in profit to the defaulting promisor"; and its "conscious wrongdoing" is acting "despite a known risk that the conduct . . . violates [another's] rights" (§ 39, Comment f; § 51(3)) | what "restitution" means in the Restatement |
+| 483 | (Thomas, J., dissenting in part) of § 39: "This Court, however, has never before relied on § 39 nor adopted its proposed theory of disgorgement. And for good reason: It lacks support in the law." | the other side |
+
+The scan drops the letters "fi" in places ("proft", "fnding"); the quotations above restore them.
+**What this settles:** in the Restatement and in this Court, giving up profits is a remedy separate from
+paying for the loss, and it is measured by the wrongdoer's gain. **Not seen:** the Restatement itself.
+
+## A7. The name "inversion test" in use
+
+**Read at source:** N. L. Rajah, "The creeping presence of the Inversion Test," *Bar & Bench* (an Indian
+legal news site), 30 July 2020 (barandbench.com; 690,832 bytes; `dfede118644a399c`). A column, not a
+judgment or a textbook.
+
+- "The inversion test was first propounded by Professor Eugene Wambaugh, a professor at The Harvard Law
+  School." It then quotes the passage from Wambaugh given in section 19 above, and says the Supreme Court of
+  India "introduced the facility of the 'inversion test', through its judgment in State of Gujarat and others
+  v. Utility Users Welfare Association and others".
+- **Seen in a search listing only (not read):** Indian Kanoon's results for "inversion test" Wambaugh list
+  recent High Court judgments whose excerpts speak of "'the Inversion Test' propounded inter alia by Eugene
+  Wambaugh" and "the 'Wambaugh Test' or 'the Inversion Test'".
+- **What this settles:** the name is in current use by lawyers and, on the column's account, by a supreme
+  court, for Wambaugh's test of precedent. **Still not read:** the Indian Supreme Court's judgment itself; any
+  textbook (Cross and Harris); Goodhart (1930).
+
+## A8. Files added to Drive on 2026-12-07, each downloaded again and compared byte for byte (all five identical)
+
+| File name in Drive | Bytes | SHA-256 (first 16) |
+|---|---|---|
+| `Amchem-v-Windsor_1997_521-US-591_US-Reports_LOC.pdf` | 1,559,822 | `9e695a795e864998` |
+| `Kansas-v-Nebraska_2015_574-US-445_US-Reports_LOC.pdf` | 414,647 | `135be59f3f5cb58e` |
+| `Boomer-v-Atlantic-Cement_1970_26-NY2d-219_case-law.html` | 54,850 | `242eba5e868d698d` |
+| `Howell-v-Hamilton-Meats_2011_52-Cal4th-541_SCOCAL.html` | 228,461 | `d84a2bd0001f5797` |
+| `Rajah_2020_Creeping-Presence-of-the-Inversion-Test_BarAndBench.html` | 690,832 | `dfede118644a399c` |
+
+## A9. Routes that refused or failed on 2026-12-07
+
+| Address | What came back |
+|---|---|
+| openyls.law.yale.edu/server/api/discover/search/… (search for Goodhart 1930) | 403 |
+| classic.austlii.edu.au/au/journals/ResJud/1950/2.pdf | 403 |
+| austlii.edu.au/au/journals/MULR/2010/17.html | 403 |
+| open.edu/openlearn/…/judicial-decision-making/content-section-9.1 | 403 |
+| hcourt.gov.au/assets/publications/speeches/…/2014 38 melbourne law review 525.pdf | no connection |
+| supremecourt.gov/opinions/14pdf/126orig_olq2.pdf; law.cornell.edu/supremecourt/text/126orig | 404 (the case was then read at the Library of Congress) |
+| Drive download of the Pigou upload (51.6 MB) | refused: over the connector's 10 MB limit |

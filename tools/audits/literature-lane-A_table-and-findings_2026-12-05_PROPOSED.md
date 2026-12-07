@@ -309,3 +309,62 @@ property rules, not as a veil.
 - This lane touched no file but its own two.
 - The sub-agents' full reports hold more quotations than the extracts file prints. Only quotations this session
   checked against the held copy are printed.
+
+---
+
+## 9. Additions of 2026-12-07 (after the author's uploads and a second fetch; still PROPOSED; nothing ruled)
+
+Sources and pages: the extracts file, "Additions of 2026-12-07" (A1 to A9). Nothing above this line is changed;
+where a point below alters one above, it says so.
+
+**What changed in the evidence.**
+
+1. **The Restatement's rule is now confirmed in its own words** (through a court that quotes it): "Payments made
+   to or benefits conferred on the injured party from other sources are not credited against the tortfeasor's
+   liability, although they cover all or a part of the harm for which the tortfeasor is liable" (Restatement
+   (Second) of Torts § 920A(2), quoted in *Howell*, Cal. 2011). This firms up claim 3's finding: concept 4's last
+   sentence is the collateral source rule. § 920, on setting a benefit against a harm, is still unread.
+2. **"Inversion test" is confirmed as a name in use** for Wambaugh's test of precedent: in an Indian legal
+   column that credits the Supreme Court of India with adopting it, and in search listings of recent Indian High
+   Court judgments (the judgments themselves not read). Question 3 of section 5 now stands on a read source, a
+   weak one. No United States or English court or textbook using the name has been read.
+3. **"Restitution" (question 2 of section 5) has a second, stronger source.** In *Kansas v. Nebraska* (2015) the
+   Court ordered both: $3.7 million for Kansas's loss, and $1.8 million of Nebraska's gain given up on top
+   (p. 461). The law there keeps the two as separate sums with separate names. This supports showing both on
+   the ledger, as concept 7's last sentences already allow ("who bears the cost and who holds what was
+   gained"). It also sharpens the question of which of the two the core means by "restitution".
+4. **A Supreme Court statement of ruling 69's second statement, from an unexpected quarter.** Damages alone
+   "would permit [an upstream State] to ignore its obligation to deliver water as long as it is willing" to pay;
+   Nebraska could "pay Kansas actual damages, and still come out ahead. That is nearly a recipe for breach"
+   (p. 463). And: "it is important that water flows down the river, not just money" (p. 463, the Court quoting
+   counsel). Add to the "same" column of section 4, statement 2. Note the ground is a compact both States had
+   agreed to: the right was already fixed by agreement, which is the easy case for the point.
+5. **Justice Breyer's opinion in *Amchem* is the best statement read so far of the other side on later
+   bearers.** Without a settlement that binds them, "a settling plaintiff leaves fewer assets available for the
+   others" (p. 637), and a supervised settlement gave future claimants "some assurance that there will be funds
+   available if and when they get sick" (p. 638). This is an argument that a reserve agreed by others can serve
+   later bearers better than waiting for each one's own yes. It bears on ruling 69's fourth statement and on
+   4.20 B of the Calabresi file; it is the case the book should be able to answer. Add to section 4,
+   statement 4, "opposite" column.
+6. **Bromley (1978) supplies a ready answer to Coase from inside economics** (question 1 of section 5): "The
+   structure of entitlements leads to alternative notions of the ideal outcome" (p. 47). That is, what counts as
+   the efficient result depends on who was given the right first. Lane B read the article whole; see its file.
+7. ***Amchem* and *Boomer* now have official pages.** The Part labels in the table's *Amchem* row and in
+   claims 9, 11 and 14 above are superseded by the page numbers in extracts A3. The *Boomer* pages stand.
+
+**What did not change.** The five points of section 1 stand. Kaplow and Shavell (1996) and Krier and Schwab
+(1995) are still unread, so the finding on claim 9's strongest opponent still rests on a 14-page reply.
+
+**The find-list now** (replacing section 6 where they differ):
+
+| Still needed | Who |
+|---|---|
+| Kaplow and Shavell (1996); Krier and Schwab (1995) | the author (library) |
+| Restatement (Second) of Torts § 920 and the comments to § 920A; Restatement (Third) of Restitution, the opening sections and §§ 39 and 51 with comments | the author (a law library) |
+| Cross and Harris, *Precedent in English Law*, on Wambaugh's test; or any American or English source using the name "inversion test" | the author (library) |
+| *State of Gujarat v. Utility Users' Welfare Association* (Supreme Court of India), the passage adopting the test | a session can try the court's own site |
+| Goodhart, "Determining the Ratio Decidendi of a Case," *Yale Law Journal* 40 (1930): 161 | a session can try again (Yale's repository search refused; the file itself may not) |
+| Pigou, 4th ed. (1932); Polinsky (1980); Moore and Viscusi (1990); Posner on compensation as consent | as in section 6 |
+
+**Done, and off the list:** *Amchem* in the U.S. Reports with Breyer's opinion; *Boomer* in an official report;
+the section number and text of § 920A(2).
