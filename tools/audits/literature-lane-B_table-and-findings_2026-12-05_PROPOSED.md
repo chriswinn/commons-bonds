@@ -18,6 +18,10 @@ section 6 lists what it did not reach.
 
 ## 1. The short version
 
+> **Read with section 8 (added 2026-12-07).** Two sources read since narrow items 3 and 7 below and the
+> "survives" verdicts on claims 1, 2 and 3. Section 8 says how. The text of sections 1 to 7 is left as written
+> on 2026-12-05.
+
 1. **Kapp (1950) is the nearest ancestor of concept 1, and the core does not yet answer to him.** He defines
    social costs as losses "suffered by third persons or the general public," says they are "shifted to, and
    ultimately borne by, third persons or by the community as a whole," calls the result "an economy of unpaid
@@ -275,3 +279,106 @@ Perrings (but for its last paragraph) and Hotelling's first section were read wh
   read here does is record what was paid against a cost." The UN's central framework does record who financed
   environmental protection, by sector (para. 4.86). It does not set that spending against the harm. The
   sentence would be safer as "No source read sets what was paid against the cost it answers, cost by cost."
+
+---
+
+## 8. Addendum, 2026-12-07: what two more sources change
+
+The author kept the lane open. Since 2026-12-05 this session has read Vanoli's full 2014 paper (in French; main
+text whole), Daly (1995) whole, and the reference list of Costanza and Perrings. Extracts with pages: extracts
+file, Part 4. Translations of Vanoli are the session's.
+
+### 8.1 Corrections to what sections 1 to 3 said survives
+
+**Claim 3 and short-version item 3, "a record of what was actually paid against each cost": narrowed.**
+Vanoli defines the unpaid ecological cost as the degradation "qui n'a pas été évitée ou réparée par des coûts
+internalisés" (that has not been avoided or repaired by internalised costs, p. 6), and records restoration as a
+transfer that reduces the debt (p. 8). So subtracting what was paid, and carrying the remainder as a debt, is in
+print in national accounting. *What still differs:* (a) for him it does not matter who paid: costs borne
+"collectivement, en particulier via les administrations publiques" count as paid (p. 6), where concept 4 says
+"who pays matters"; (b) one debtor, "l'Economie," and one creditor, "la Nature" (p. 7); (c) no agreement by
+anyone. The sentence "the taker's debt does not shrink when someone else pays" is still not found, and Vanoli
+states the opposite convention.
+
+**Claim 1, "at the scale of a unit or a case": narrowed.** Vanoli proposes estimating unpaid costs "par type
+d'actifs naturels et par produit" (by type of natural asset and by product, p. 9), traced through trade to the
+final buyer, and reports a French proposal for a double label showing a product's price beside "les coûts
+écologiques cachés engendrés en amont par l'ensemble de la chaîne d'élaboration de ce produit" (p. 9). A
+per-product unpaid cost, followed along the chain, has therefore been proposed. He doubts it can be built at
+full scale (p. 9). *What still differs:* the core reads a case and a named taker, and counts costs to people.
+
+**Claim 2, no offsetting: narrowed.** Daly: "Strong sustainability requires that manmade and natural capital
+each be maintained intact separately … weak sustainability requires that only the sum of the two be maintained
+intact" (1995, p. 53). And a set-aside from petroleum "should be invested in new energy supplies … but not in,
+say, law schools, medical research" (pp. 50–51). That is a rule against offsetting, with a reserve that counts
+only against the loss it answers, stated for two kinds of capital. Vanoli's table by type of natural asset is a
+second partial instance. *What still differs:* the core's rule is line by line, cost by cost, within a case;
+Daly's is between two aggregates. The gap named in section 3 is half closed: Ekins and Neumayer are still unread.
+
+**Claim 11: one addition.** Daly: strong sustainability "is a way of implicitly providing property rights in the
+resource base to future generations" (p. 53). Choice 1 applied to later people has this precedent in this field.
+He also says their welfare "is beyond our control and fundamentally none of our business"; what can be passed on
+is "physical requirements" (p. 50). That is close to ruling 27's note (for later people the taker can only
+cover) and gives no place to their acceptance or refusal, which is still not found.
+
+**Claim 7: one more statement of the premise.** Daly's "empty world" and "full world" (p. 50). Still no
+procedure.
+
+**Claim 8: the nearest synonym has an author and a definition.** "Coûts écologiques non payés" (Vanoli, p. 6),
+accumulating as "la dette écologique" (p. 7). He chose "ecological" over "environmental" "pour bien marquer
+qu'il s'agit des coûts à la nature" (p. 7).
+
+### 8.2 The sharpest contrast found so far, and it favours the core's distinctness
+
+Vanoli leaves harm to people out on purpose: his framework does not "couvrir les dommages environnementaux aux
+populations et à leurs biens" (p. 8; again p. 14, where he says the UN's 2012 system does not either). Choice 2
+is the reverse: "A cost is counted only if someone bears it … A harm to a place is counted through those it
+leaves with less." The nearest published relative of "severed cost" measures what is owed to nature and sets
+aside what is owed to people; the core measures what is owed to people and counts a place through them. That is
+a difference of design, stated on both sides.
+
+### 8.3 The session's revised reading of what is distinctive (a reading, not a claim)
+
+After these two sources, what was not found anywhere in this lane is narrower and clearer:
+
+1. The bearer's knowing and free agreement as one of two ways a cost is covered, and ruling 69's four statements.
+2. "Who pays matters": a payment by someone other than the taker leaves the taker's debt standing. The nearest
+   source states the opposite.
+3. A debt owed to the people who bear the cost, read case by case with a named taker, where the nearest source
+   owes it to nature and assigns it to the final buyer.
+4. The inversion test as a stated procedure.
+5. A reserve that later bearers may accept or refuse on arrival.
+6. No offsetting carried down to each line of one ledger.
+
+What should now be treated as prior art, with credit: the unpaid cost as shifted cost (Kapp 1950); subtracting
+what was paid and carrying the rest as a debt (Vanoli 2014); the unpaid cost per product along the chain
+(Vanoli, as a proposal); keeping kinds of loss separate so that one cannot make up for another (Daly 1995);
+property rights for later generations as the ground of a constraint (Daly 1995); bond before and repair after
+(Costanza and Perrings 1990; the UN 2012).
+
+### 8.4 Two more questions for the author
+
+8. **Nature or people.** Does the book say, where it meets the UN accounts and Vanoli, that it counts the other
+   half on purpose: the cost to people, which they leave out?
+9. **Who pays.** Vanoli counts a cost as paid whoever paid it. Concept 4 does not. This is now the plainest
+   point at which the core departs from the nearest account. Does the economic translation owe a sentence
+   defending the departure (ruling 39 already requires the point be covered)?
+
+### 8.5 Changes to the find-list
+
+- **B8, Vanoli:** the 2014 paper is read. The UN's "Vanoli (2015)" is "The Future of the SNA in a Broad
+  Information System Perspective" (IARIW-OECD conference, Paris, April 2015); its address
+  `http://iariw.org/papers/2015/vanolikn.pdf` is dead. Published, per a search record, in *Review of Income and
+  Wealth* 63 (2017): S238–S265. Wanted only if the English wording is to be quoted.
+- **B9, Daly:** Daly (1995) is read. Daly (1990), "Toward Some Operational Principles of Sustainable
+  Development," *Ecological Economics* 2(1): 1–6, is still to re-read with pages.
+- **B13:** identified from the reference list. "Mill, E.S., 1972. Urban Economics. Scott Foresman" (as
+  printed) and "Solow, R.M., 1971. The economist's approach to pollution control. Science, 173: 498-503." Add
+  Perrings, "Environmental bonds and environmental research in innovative activities," *Ecological Economics* 1
+  (1989): 95–115, the companion paper on the bond itself.
+- **New leads from these sources (unread):** Norgaard and Howarth, "Sustainability and Discounting the Future,"
+  in Costanza, ed., *Ecological Economics* (Columbia University Press, 1991), cited by Daly for ownership
+  between generations; Peskin, "A proposed environmental accounts framework," pp. 65–78 of the Ahmad, El Serafy
+  and Lutz volume, which this session holds and has not read; the UN's 1993 handbook, Table 4.1, on costs
+  caused and costs borne.
+- **Refused route added:** `web.archive.org` (one attempt, for the dead IARIW address): the connection closed.

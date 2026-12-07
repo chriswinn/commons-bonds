@@ -382,3 +382,94 @@ confirm the copies match.
 
 **Already held and identical:** Ostrom's lecture. **Not uploaded, not needed:** a 2001 reprint of Hardin (the
 author's *Science* copy is the one read).
+
+---
+
+## Part 4. Additions of 2026-12-07 (the lane kept open at the author's word)
+
+### 4.1 Vanoli (2014), the full paper, in French
+
+**Citation.** André Vanoli, "Dégradation des actifs naturels par les activités économiques et cadre central de
+comptabilité nationale" (Association de comptabilité nationale, October 2014; paper for the 15th colloquium,
+19–21 November 2014). 29-page PDF from INSEE:
+`https://www.insee.fr/fr/statistiques/fichier/2387327/ACN2014-Session1-4-texte.pdf`; 182,390 bytes;
+`678b9075d46c9737f300e2805e20dc669e55415d151d0d2dc233f43c89b9eed0`. **Main text, pp. 1–15, read whole; the three
+annexes (pp. 16–29) not read.** This replaces the abstract in 1.4 as the source. Quotations are his French; the
+English beneath each is this session's translation, not a published one. PDF page = printed page.
+
+| Page | His words | In English (session's translation) | Bears on claim |
+|---|---|---|---|
+| 6 | "La demande finale des comptes nationaux … est valorisée in fine par l'ensemble des coûts économiques payés que ceux-ci aient été supportés directement par les utilisateurs des biens et services ou collectivement, en particulier via les administrations publiques." | Final demand is valued by all the economic costs paid, whether borne directly by users or collectively, in particular through government | 3 |
+| 6 | "la valeur estimée de la dégradation des actifs naturels due aux activités économiques qui n'a pas été évitée ou réparée par des coûts internalisés. Cette valeur de la dégradation est appelée ici « coûts écologiques non payés »" | the estimated value of the degradation of natural assets due to economic activities that has not been avoided or repaired by internalised costs. This value is here called "unpaid ecological costs" | 1, 3, 8 |
+| 7 | "pour bien marquer qu'il s'agit des coûts à la nature" | to make clear that these are costs to nature | choice 2 |
+| 7 | "L'assignation des coûts écologiques non payés à la demande finale fait intervenir un principe de responsabilité (ici, finale) de la dégradation causée aux actifs naturels. La notion de responsabilité est prise ici au sens objectif d'assignabilité, d'affectabilité, sans connotation morale." | Assigning unpaid ecological costs to final demand brings in a principle of responsibility (here, final) … taken in the objective sense of assignability, with no moral connotation | 4; choice 4 |
+| 7 | "même entendue de cette manière, la remise en état n'est parfois pas envisageable." | even so understood, restoration is sometimes not possible | 12 |
+| 7 | "quel état initial des actifs naturels faudrait-il prendre comme point de départ … ? … La réponse ne peut être que conventionnelle." | which initial state of natural assets should be the starting point? The answer can only be a convention | 6 (who sets the figure) |
+| 7 | "L'accumulation de cette dégradation, et donc des CENP correspondants, constitue la dette écologique de l'Economie envers la Nature." | The accumulation of this degradation, and so of the corresponding unpaid costs, is the ecological debt of the Economy to Nature | 3, 8 |
+| 8 | "ni de couvrir les dommages environnementaux aux populations et à leurs biens." | nor to cover environmental damage to people and their property | choice 2 |
+| 8 | "il s'agit d'une sorte de reconnaissance de responsabilité (de dette non financière) de l'Economie envers la Nature ; si, de diverses manières, l'Economie restaure des actifs naturels dégradés, un transfert en capital est enregistré dans l'autre sens, de l'Economie à la Nature" | a kind of acknowledgement of responsibility (of non-financial debt) of the Economy to Nature; if the Economy restores degraded natural assets, a capital transfer is recorded the other way | 3, 5 |
+| 9 | "l'estimation des CENP par la demande finale résidente d'un pays par type d'actifs naturels et par produit (biens et services) composant cette demande finale" | estimating unpaid costs for a country's final demand by type of natural asset and by product | 1, 2 (unit; line) |
+| 9 | "un double affichage, d'une part pour le prix du marché d'un produit, celui que l'acquéreur doit payer, d'autre part … pour les coûts écologiques cachés engendrés en amont par l'ensemble de la chaîne d'élaboration de ce produit, où qu'elle prenne place" | a double label: the market price of a product, which the buyer pays, and the hidden ecological costs generated upstream along the whole chain that makes it, wherever that takes place | 1, 4 (the unit through every hand) |
+| 14 | "Ni l'approche CENP, ni le SEEA 2012 ne se fixent l'objectif d'observer et de mesurer les dommages environnementaux aux populations et à leurs biens économiques" | Neither the unpaid-costs approach nor SEEA 2012 sets out to observe and measure environmental damage to people and their economic property | choice 2 |
+| 14 | "un tableau type (Tableau 4.1 …) des coûts environnementaux effectifs d'une part, imputés d'autre part, dans lequel figuraient les coûts causés et les coûts supportés." (of the UN's 1993 handbook) | a standard table of environmental costs, actual on one side and imputed on the other, showing costs caused and costs borne | 3 (a lead: SEEA 1993, not read) |
+
+**What this changes in Part 1.** (a) Vanoli does subtract what was paid: the unpaid cost is what "has not been
+avoided or repaired by internalised costs." (b) For him it does not matter who paid: costs borne "collectively
+… through government" count as paid. (c) He proposes the figure by product and by type of natural asset, and
+reports a French proposal to print it on a product's label beside the price. (d) His cost is to nature and
+expressly leaves out harm to people; his debtor is "the Economy," assigned in the end to the final buyer.
+
+**The UN volume's "Vanoli (2015)" identified.** Its reference list reads: "Vanoli, A. (2015). The Future of the
+SNA in a Broad Information System Perspective. Paper Prepared for the IARIW-OECD Special Conference: 'W(h)Ither
+the SNA?' Paris, France, April 16-17, 2015. http://iariw.org/papers/2015/vanolikn.pdf". That address now returns
+the association's "Page not found" page. A search record gives the published version as *Review of Income and
+Wealth* 63 (2017): S238–S265 (not opened; paywalled). Not read.
+
+### 4.2 Daly (1995), read whole
+
+**Citation.** Herman E. Daly, "On Wilfred Beckerman's Critique of Sustainable Development," in Daly, Jacobs and
+Skolimowski, "Discussion of Wilfred Beckerman's article 'Sustainable Development: Is it a Useful Concept?'"
+*Environmental Values* 4, no. 1 (1995): 49–70; Daly's part is pp. 49–55. 22-page PDF from the publisher's
+archive:
+`https://www.environmentandsociety.org/sites/default/files/key_docs/ev_4no.1_dalyherman__michael_jacobs__henryk_skolimowski.pdf`;
+120,351 bytes; `a7fd1fb712f2896d284e53df6ac5fd5517e3b8c1db6bf5dfdbdb68c5fa73ab3c`. **Daly's part read whole,
+notes included.** Jacobs and Skolimowski not read.
+
+| Page | His words | Bears on claim |
+|---|---|---|
+| 50 | "Historically, in the 'empty world' economy, manmade capital was limiting and natural capital superabundant. We have now, due to demographic and economic growth, entered the era of the 'full world' economy, in which the roles are reversed." | 7 |
+| 50 | "the welfare of future generations is beyond our control and fundamentally none of our business. As any parent knows, you cannot bequeath welfare. You can only pass on physical requirements for welfare." | 11 |
+| 50 | "Our obligation therefore is not to guarantee their welfare but their capacity to produce, in the form of a minimum level of natural capital, the limiting factor." | 11, 12 |
+| 50 | "(b) For nonrenewable inputs the rate of depletion should be equal to the rate at which renewable substitutes can be developed." | 13 |
+| 50–51 | "Weak sustainability would imply acceptance of any asset with the required rate of return. Strong sustainability requires a real rather than a merely financial substitute – e.g., a capital set-aside from petroleum depletion should be invested in new energy supplies, including improvements in energy efficiency, but not in, say, law schools, medical research, or MacDonald's Hamburger franchises." | 2, 13; concept 4 |
+| 53 | "The key question is the given distribution of ownership between different generations, which are different people." | 11; choice 1 |
+| 53 | "Strong sustainability as a constraint is a way of implicitly providing property rights in the resource base to future generations. It says they have ownership claims to as much natural capital as the present" | 11; choice 1 |
+| 53 | "Strong sustainability requires that manmade and natural capital each be maintained intact separately, since they are considered complements: weak sustainability requires that only the sum of the two be maintained intact, since they are presumed to be substitutes." | 2 (no offsetting) |
+
+He cites "Norgaard and Howarth 1991" for the point about ownership between generations (p. 53, n. 6) and "El
+Serafy 1988" for rule (b) (p. 50, n. 1). **Not found:** "consent"; any account of what was paid; any rule finer
+than the two kinds of capital.
+
+**Daly (1990)** is "Toward Some Operational Principles of Sustainable Development," *Ecological Economics* 2,
+no. 1 (1990): 1–6 (the project bibliography's entry). Still not re-read here.
+
+### 4.3 Costanza and Perrings's reference list (pp. 74–75), read
+
+From the author's held copy. Their two sources for the bond's root:
+
+- "Mill, E.S., 1972. Urban Economics. Scott Foresman, Glenview, IL." (As printed. The author's surname may be
+  Mills; not checked.)
+- "Solow, R.M., 1971. The economist's approach to pollution control. Science, 173: 498-503." (Title as printed.)
+
+Also there, and bearing on claim 5: "Perrings, C.A., 1989a. Environmental bonds and environmental research in
+innovative activities. Ecol. Econ., 1: 95-115." The last paragraph of the article (p. 73) was also read; it adds
+nothing to the table. The article is now read whole.
+
+### 4.4 Drive, 2026-12-07
+
+Two more files uploaded to "Commons Bonds - Sources," each downloaded and compared byte for byte: both identical.
+
+| File name in Drive | Bytes | SHA-256 | Drive file id |
+|---|---|---|---|
+| `Vanoli_2014_Degradation-des-actifs-naturels_ACN-texte-FR.pdf` | 182,390 | in 4.1 | `1Qn4mjAy8Ld-C6TwjbOIO-3hZhdX-qlI8` |
+| `Daly-Jacobs-Skolimowski_1995_Discussion-of-Beckerman_EnvValues.pdf` | 120,351 | in 4.2 | `1Jgw7_ufT6IWFJJMSR2-aY0WR5A2Hm6HV` |
