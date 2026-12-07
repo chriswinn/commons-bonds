@@ -711,4 +711,4 @@ extraction and were not checked.)
 book in *Natural Resources Journal* 32, no. 2 (Spring 1992): 415 ff., from the University of New Mexico's
 repository. (The repository's cover sheet lists Ostrom as the author of the item; the review is signed by Buck.)
 It is not the book and is not used. It does confirm the book's details: Cambridge University Press, 1990, 280
-pages. Suggested name if kept: `Buck_1992_Review-of-Ostrom-Governing-the-Commons_NRJ.pdf`.
+pages. **Deleted from Drive by the author, 2026-12-07** (Drive id `1HT7iD3q0DurE0er6_X5hh5Ib8jj9aGTl`). This session looked at it first (above); a search of the folder afterwards did not find it. It was never entered in `source-files-index.md`, so no index row needs removing. Nothing in the lane's files quotes it.
