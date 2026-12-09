@@ -401,6 +401,40 @@ to defend to an economist.
 | Payment cannot replace what has no substitute | No substitution between kinds: Daly and Neumayer (Lane B, 9.3). Kant, "admits of no equivalent" (Lane C) | The point made as a reply to Kaplow and Shavell | Kaplow and Shavell's own treatment of irreplaceable things |
 | The off-world cases already in the inventory | S1, S5 and S8 (sketch ledgers, 3.2). None has takers from outside and bearers who live on the resource | — | Chapter 7 as it stands (quarry) |
 
+### 6.6 The Earth version (2026-12-09, third exchange; his words as given)
+
+> "The earth version of the colony miners is essentially different groups of miners deciding to sell or not sell
+> the water and the effect is there is less of the commons being used for this, and every other generation."
+
+**How this session reads it (for him to confirm).** On Earth there are many groups, each deciding for itself
+whether to sell. Each sale leaves less of the commons for the other groups, for this generation and for every
+later one. "being used for" is read as "left for".
+
+**Sort.** It answers the question left open in 6.3 with a third premise, better than either offered there. On
+the asteroid the colony that sells is the colony that loses: seller and bearer are one. On Earth the group that
+sells is only one of the bearers. Its yes covers itself and no one else.
+
+**What the core already says of it (quoted, not patched).**
+- The taker is a role filled by "whoever takes it, handles it, **sells it** or uses it". A group that sells is
+  in the taker's role toward everyone else its sale leaves with less.
+- Ruling 36: agreement is personal and cannot be given on another's behalf. The seller's agreement is shown and
+  counts on the seller's line only.
+- Later generations: the note on agreement and money, fourth statement ("the line says they could not be
+  asked"), and the note to concept 2 ("only rent saved for those who come later covers it").
+
+**What it does for the gap in 6.3.** Each group is left with less by every other group's sale. So each seller is
+also a bearer, and this is the mutual position that C11 supposed, in a concrete form. It reaches groups of like
+standing. It still does not reach a party that sells on every line and depends on none, or people not yet born.
+
+**Checked against what was read. This step is the oldest part of the whole idea, and should be credited as
+such.** Hardin (p. 1245) and Gordon, "free goods for the individual and scarce goods for society" (p. 135)
+(Lane B, short version, item 5); Locke's condition of "enough, and as good, left" (Lane C); rent saved for those
+who come later (Hotelling, Hartwick; Lane B, 9.3); Paine's fund for those born after the taking (Lane C, claim
+11). **Not found in what was read:** the ledger's treatment of it, where a seller's agreement is recorded and
+counted for the seller alone and every other bearer's line stays open. That is candidate 6 of the nine and Lane
+B's item 3 again, not a new candidate. **Not checked:** Ostrom's book on groups that govern a commons among
+themselves; Lane B holds only a review of it.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
@@ -413,6 +447,8 @@ given only to help find the thing. Nothing is to be cited from this list.
   This belongs to Lane B's shelf.
 
 **Lane B (resource and environmental economics)**
+- For 6.6: Ostrom, *Governing the Commons* (1990), if Lane B's own list does not already ask for it: the cases
+  where separate groups drawing on one stock reached agreement among themselves, and where they did not.
 - For C2: any study that compares cost estimates made before an activity with the cost found afterwards. A lead
   **(from memory)**: Harrington, Morgenstern and Nelson, "On the Accuracy of Regulatory Cost Estimates" (2000).
   A librarian's search on "ex ante ex post cost estimates" and on "reclamation bond shortfall" would do as well.
@@ -439,7 +475,7 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
-1. Which premise carries his step from "the cost is inside" to "it has to be agreed" (6.3, the first point
-   under "Where it stops"): that everyone is both taker and bearer, or that the alternative is war, or both.
+1. Whether 6.6 reads him rightly: a group's yes to a sale covers that group only, and the sale is a taking from
+   every other group and from those who come later.
 2. Whether section 2.2's lesson is how he sees the first attempt.
 3. Whether the land case (2.4) is a thing to take to the merging session as it stands.
