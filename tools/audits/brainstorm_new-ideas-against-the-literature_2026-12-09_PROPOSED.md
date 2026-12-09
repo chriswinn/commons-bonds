@@ -63,7 +63,7 @@ recorded in section 6 when it arrives. Nothing is supposed about it here.
 | "the guarantors of their security are also the ones that aren't giving up control of the land" (Cyprus) | Nothing. The lane read the European Court's property cases against Turkey and the 2004 plan's property scheme | **No source on file.** Who the guarantors are, and what land each holds, is to be sourced before use |
 | The guarantors "are looking to receive some of the oil, gas" | Nothing | **No source on file** |
 | The occupation is "condemned and found illegitimate by the E.U. & U.N.", so the holder cannot use what it holds | Nothing on the condemnation or on blocked use. *Demopoulos* and the later cases concern owners' remedies | **No source on file** |
-| "Darity's idea of restitution … differences in wages, life span, et al … paper from something like 2024" | The 2024 article is on file (Darity, Craemer, Berry and Francis, *RSF* 10, no. 2, pp. 1–28). Lane D's table gives its measure as "the present gap in mean wealth". The passages extracted (pp. 2–4, 14, 20–21) do not mention wages or life span | **Open.** The article was read by search, not whole. Wages and life span may be elsewhere in it, or in the 2026 *BMJ Global Health* paper, or in the book. **To check at the page before the idea is built on it** |
+| "Darity's idea of restitution … differences in wages, life span, et al … paper from something like 2024" | **Corrected 2026-12-09 (second exchange); this session had missed an extract already on file.** His memory is right. Darity, Craemer, Berry and Francis (2024), p. 20, price the gap in life span: five years at $140,845 a year, "$704,255" per person, "about $29 trillion", using a value of a statistical life of $10 million. They call it "rough and ready" and "an intriguing alternative to the racial wealth gap as a summary measure". **The idea is credited by them to Elizabeth Wrigley-Field (2024, same volume)**, who "argues that any reparations program should account for differences in lifespan". The wealth gap stays their target ("about $16.1 trillion"). Source: `research/citations/library-uploads_extracts_2026-11-24.md`, the section headed "FOUND: Darity's longevity-gap pricing". On income: the book lists "wealth, income, education, health" among the disparities restitution would eliminate (same file; ebook, no page) | **Sourced.** Wrigley-Field's own article is unread (find-list). What Darity said on the May 2026 call stays call material and needs his review |
 | Israel and Palestine as a land case | Nothing | Not a case in the inventory. No source on file |
 
 ---
@@ -275,18 +275,131 @@ confirm it and what would sink it.
 | C4 | The gap and the lines are two estimators of one debt, and the difference between them is a reading of the open lines | Darity's own view, when he is asked; one worked case | Darity and Mullen's objection holds: the line method mis-states a debt that is the nation's. Or the comparison group cannot be chosen without deciding the answer |
 | C5 | In a land case the thing itself is not estimated: four lines are kept apart (persons; use; the stock taken out; the thing) | The Black Hills cells that fail under concept 6 read cleanly this way; the Cyprus property cases read the same way | It needs a change to the core that he does not want; or bearers in some case do want the thing priced, and the reading has no place for that |
 | C6 | In a closed system a cost that is not covered has nowhere to go but onto someone inside; power decides who, not whether | His thought experiment (section 6) shows it; Rawls, section 24, and Harsanyi, once read, leave it standing | It is Boulding's point restated; or Hume's reply is fatal: the strong lose nothing by a fact on a ledger |
+| C8 | The difference between an open and a closed system is exit: where the taker cannot leave and the bearer cannot restart elsewhere, a cost that is not covered stays inside with both | The ice colony set beside Earth, with Boulding read whole and credited | Boulding already says it in full; then it is his, and the book says so |
+| C9 | A bearer's restart cost is a measure for what must be held back before a sale, and where no restart is possible the line passes to concept 6's rule | It can be estimated for one real case with somewhere to go; the handover reads cleanly for one with nowhere | The backstop literature already has it; or "restart" cannot be defined for a real community |
+| C10 | Where a commons has no substitute and no elsewhere, payment cannot stand in for agreement, because the money has nothing to buy | Kaplow and Shavell, read at the page, do not treat the case; an economist's referee read accepts it | They do treat it; or it is the strong-sustainability position restated (then cite Daly and Neumayer) |
+| C11 | In a closed system each person is taker and bearer at once on different lines, so the veil describes a fact and need not be supposed | Rawls, section 24, and Harsanyi leave it standing | A party who takes on every line and bears on none that matters; Hume's first passage, for those who cannot resist |
 | C7 | A gain held and not recognised is a reading of its own | Sources for Cyprus that say what he recalls; a second case | The facts are otherwise; or the law of recognition already has the idea complete |
 
 ---
 
-## 6. His thought experiment
+## 6. His thought experiment (2026-12-09, second exchange; his words as given)
 
-Not yet given. To be recorded here in his words when it arrives, then sorted and checked like the others.
+> "There are recent Darity articles in the source folder that talk about life span. Not sure if that originates
+> with Darity or someone else. My memory on it is fuzzy.; ok I have been thinking of the space colony as miners
+> with offworld entities that want the resources on the world, asteroid, moon, etc. And I have been thinking of
+> things from the cost bearers & takers separate perspectives. Let's say the resource was ice. Pure frozen water.
+> The resource would be intensely valuable as it could be turned into air to breath, water to drink or grow
+> plants. Even Hydrogen for fuel. The cost bearers wouldn't want to sell more than they can comfortably lose
+> without saving enough to leave the mining site and restart somewhere new. The taker would be perfectly happy to
+> strip every last ice crystal and move onto the next location as essentially a strip miner going from celestial
+> location to celestial location. However earth isn't a bunch of separate planets, moons, asteroids, and stars.
+> The earth is a closed system. So when Hume said there is no cost to the taker that is strong enough to take
+> that just isn't true. They are using the air, water, oil, and every other resource and simply shifting the cost
+> burden onto other people inside the same closed system. So that's why the cost can't be closed on the ledger it
+> has to be agreed by the cost bearers as we are all cost bearers inside this closed system. And if it was an
+> asteroid colony the colony would have to agree (total agreement or by representative government can be figured
+> out later in brainstorming) but anything other than agreement to sell would mean the colonist choice is have
+> their resources taken by force or go to war for their survival."
 
-For reference, the off-world cases already in the inventory (sketch ledgers, 3.2; all thought experiments): S1,
-Mars colony water; S5, a Mars colony mining its own rare earths; S8, the crew of twelve.
+The life-span question is answered in the table of section 1 (the idea is Wrigley-Field's by Darity's own
+account; the pricing is his and his co-authors').
 
----
+### 6.1 A correction first: what Hume says, on file
+
+"The strong lose nothing by it" was this session's gloss in chat, not Hume's sentence, and his remark builds on
+the gloss. What is on file (Lane C extracts, 1.4; *Enquiry*, III.1) is two different passages:
+
+1. Creatures "incapable of all resistance" would have a claim on our humanity and none of justice: "Our
+   permission is the only tenure, by which they hold their possessions".
+2. Justice arises only with scarcity: "Water and air, though the most necessary of all objects, are not
+   challenged as the property of individuals; nor can any man commit injustice by the most lavish use and
+   enjoyment of these blessings."
+
+His thought experiment answers the second passage better than the first, and it answers it on Hume's own
+ground. Hume makes "no injustice in lavish use" depend on "unlimited abundance". In a closed system the
+abundance is not unlimited. So Hume's own condition fails, and by his own argument justice applies to air and
+water. That is the inversion test (concept 2), and Lane C already noted Hume as its nearest earlier statement.
+The first passage is not answered by closure alone (6.3).
+
+### 6.2 Sort
+
+- **Adds to:** the book (a labelled thought experiment, of the kind chapter 7 already holds) and the argument
+  for choice 1. It also gives idea 1 something (6.4).
+- **Settles or raises:** it offers a second reason for choice 1 that does not need the veil. It raises the
+  parked point about the few and the many in its hardest form (6.3, point 3).
+- **Beside or beyond:** see 6.5.
+
+### 6.3 What the experiment shows, and where it stops (the session's reading, for him to correct)
+
+**What it shows.**
+
+1. **The difference between the two worlds is exit.** The strip miner's way of working depends on a next
+   asteroid. He leaves, and the cost stays behind with people he never meets again. On Earth there is no next
+   location. The taker stays in the room with the cost. This is sharper than "closed system" alone: it says
+   what closure removes.
+2. **The cost is real whoever is strong.** "simply shifting the cost burden onto other people inside the same
+   closed system" is concept 1's "the cost has moved, not gone", with the reason it cannot go anywhere else.
+3. **Without agreement there is only force.** His last sentence: anything other than agreement means "have
+   their resources taken by force or go to war for their survival". That is the right of choice 1 stated from
+   the bearer's side.
+
+**Where it stops.**
+
+1. **It does not yet show that the taker bears a cost.** His own sentence says the cost falls on "other
+   people". A strong taker inside a closed system can still keep a cost off himself for his own lifetime. So
+   the step from "the cost is inside" to "it has to be agreed" needs one more premise. Two are in his message
+   and either may be the one he means:
+   - *"we are all cost bearers"*: in a closed system everyone is a taker on some lines and a bearer on others.
+     The three positions of his veil stop being a supposition and become a description. No one has to imagine
+     not knowing which they are; each person is all of them at once, on different lines.
+   - *survival*: when what is taken is what the bearer lives on, the only alternative to agreement is war, and
+     war is a cost to the taker too.
+2. **It does not reach those who cannot resist.** The colonists can go to war. People not yet born cannot. That
+   is Hume's first passage, and Lane C's warning stands: "the insecurity of the strong does not reach people who
+   can never threaten anyone."
+3. **The colony is small, and that hides the hardest part.** A dozen colonists can all be asked. If "we are all
+   cost bearers" on Earth, agreement means everyone's, and the sourced replies are on file: Locke, "If such a
+   consent as that was necessary, man had starved"; Buchanan and Tullock, whose chooser accepts less than
+   unanimity because asking everyone costs too much. He has set this aside for later, and it is parked point 7.
+   It is noted here only because the comparison is fair on closure and not on numbers.
+4. **It is strongest for what cannot be replaced.** Ice that is air, water and fuel has no substitute. For a
+   cost that money can make good, the experiment argues less. The core applies choice 1 to every cost; Bromley
+   would not (Lane B, question 10). The experiment supports the core fully at the life-support end and leaves
+   the rest to the other reasons.
+
+### 6.4 What it gives the estimation model (idea 1)
+
+**The bearer states a figure, and it is a restart cost.** "wouldn't want to sell more than they can comfortably
+lose without saving enough to leave the mining site and restart somewhere new." That is a bearer's own rule for
+what must be held back before anything is sold: enough to leave and begin again. Lane D found that in no case
+read did the bearer set the figure. Here the bearer does, and the measure is one an engineer could estimate.
+
+**Then the closed system is the edge of that measure.** On the asteroid, "restart somewhere new" has a cost,
+because there is a somewhere. On Earth, for air and water, there is no somewhere, so the restart cost has no
+figure. By point B of 2.3 the line does not return a huge number; it changes reading. It becomes concept 6's
+line: it cannot be priced and cannot be undone, and "the choice passes to a rule: keep the option". So the
+experiment shows one measure working in the middle (a colony with somewhere to go) and handing over cleanly at
+the edge (a world with nowhere to go). That is what he asked idea 1 to do.
+
+**And it answers the strongest objection on file, at this edge only.** Kaplow and Shavell hold that taking and
+paying a court's figure is better than requiring agreement where bargaining is impossible (Lane A, short
+version, item 2). Payment works only if the money can buy back what was lost. Colonists paid for their last ice
+have money and nothing to breathe. Where a commons has no substitute and no elsewhere, payment cannot stand in
+for agreement because there is nothing for the payment to buy. This is narrower than choice 1 and may be easier
+to defend to an economist.
+
+### 6.5 Checked against what was read
+
+| Part of the experiment | Already in what was read | Not found in what was read | Not checked |
+|---|---|---|---|
+| Earth as a closed system; the spaceman against the cowboy | Boulding, p. 9 (Lane B). His strip miner moving from body to body is close to Boulding's cowboy | — | Boulding's essay read whole for whether he draws the point about exit |
+| Scarcity is the condition of justice | Hume, *Enquiry* III.1 (Lane C extracts, 1.4) | Hume's condition turned against "might makes right" by way of closure | — |
+| Agreement or force | The property rule (Calabresi and Melamed; Lane A). Rousseau I.3 and I.4 (Lane C) | — | Locke on the state of war (his chapter 3); the lane read other sections |
+| Everyone is taker and bearer at once, so the veil's positions are actual | Buchanan and Tullock's chooser is "uncertain as to what his own precise role will be" (Lane C) | The positions held at once, as a fact about a closed system | Rawls, section 24; Harsanyi |
+| The bearer's restart cost as what is held back | Bishop's rule and its "unless"; Bromley on keeping options open (Lane B, 9.3). The reserve before: Costanza and Perrings | A figure set by the bearer; restart cost as its measure | The economics of a "backstop" (named in the quarry's audit; no lane read it) |
+| Payment cannot replace what has no substitute | No substitution between kinds: Daly and Neumayer (Lane B, 9.3). Kant, "admits of no equivalent" (Lane C) | The point made as a reply to Kaplow and Shavell | Kaplow and Shavell's own treatment of irreplaceable things |
+| The off-world cases already in the inventory | S1, S5 and S8 (sketch ledgers, 3.2). None has takers from outside and bearers who live on the resource | — | Chapter 7 as it stands (quarry) |
 
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
@@ -294,7 +407,10 @@ The lanes' own find-lists stand. Titles marked **(from memory)** are this sessio
 given only to help find the thing. Nothing is to be cited from this list.
 
 **Lane A (law and economics)**
-- Nothing added.
+- For C10: Kaplow and Shavell, wherever they treat harm to things that cannot be replaced. Lane A holds the
+  reply at pp. 223 and 233; a session can check what else is on file first.
+- For C9: one standard source on the "backstop" in resource economics **(from memory: Nordhaus, early 1970s)**.
+  This belongs to Lane B's shelf.
 
 **Lane B (resource and environmental economics)**
 - For C2: any study that compares cost estimates made before an activity with the cost found afterwards. A lead
@@ -304,12 +420,14 @@ given only to help find the thing. Nothing is to be cited from this list.
   table in 2.3 that no lane read for.
 
 **Lane C (political philosophy)**
-- Nothing new. Rawls, section 24, and Harsanyi (Lane C find-list, items 1 and 2) now carry C6 as well as
+- For C8: Boulding's essay read whole (Lane B holds p. 9). Locke's chapter on the state of war.
+- Otherwise nothing new. Rawls, section 24, and Harsanyi (Lane C find-list, items 1 and 2) now carry C6 as well as
   ruling 71.
 
 **Lane D (reparations and return)**
-- For C4: the 2024 article read whole, for what it measures besides wealth (wages; life span), since his
-  recollection and the extract differ. On file already; no visit needed. A session can do it.
+- For C4: Elizabeth Wrigley-Field's article in the same 2024 issue of *RSF* (vol. 10, no. 2), the source Darity
+  and his co-authors credit for the life-span measure. Title and pages not on file; the issue is open access,
+  so a session can try before he does.
 - For the Cyprus remarks: the 1960 treaties that set up the guarantee and the bases **(from memory: a Treaty of
   Guarantee and a Treaty of Establishment)**; the UN Security Council's resolutions on the north **(from memory:
   1983 and 1984)**; one sourced account of the offshore gas dispute. Needed only if Cyprus becomes a full case.
@@ -321,6 +439,7 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
-1. The thought experiment (section 6).
+1. Which premise carries his step from "the cost is inside" to "it has to be agreed" (6.3, the first point
+   under "Where it stops"): that everyone is both taker and bearer, or that the alternative is war, or both.
 2. Whether section 2.2's lesson is how he sees the first attempt.
 3. Whether the land case (2.4) is a thing to take to the merging session as it stands.
