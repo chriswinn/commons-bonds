@@ -435,6 +435,73 @@ counted for the seller alone and every other bearer's line stays open. That is c
 B's item 3 again, not a new candidate. **Not checked:** Ostrom's cases of groups that govern a commons among
 themselves. Lane B holds her 2009 lecture and pp. 90–91 of the 1990 book; a case chapter is its find-list item B11.
 
+### 6.7 Fourth exchange (2026-12-09; his words as given), and the session's assessment at his request
+
+> "Regarding, "Lane D found no case where the bearer set the figure" that case is the asteroid miner case from
+> the book.; ok, how relevant / useful is this line of pondering in helping us flesh out the edge cases of the
+> framework and explore how useful it might be and how far it goes beyond the existing literature (if at all)?;
+> what's the best way to brainstorm a cost estimation model? We have something for life span, but what about
+> commons? What about commons that we use and can never replace? What about renewable commons extracted past
+> the point of replenishment? I guess my real question is what do we need to do (and can we do) in order to make
+> the framework & book go sufficiently beyond the existing literature to be useful?"
+
+**The asteroid miner.** Recorded. Two notes. Lane D's finding is about real cases; the book's case is a thought
+experiment, so it fills the gap as an illustration and not as evidence. And the inventory holds the asteroid in
+three forms (W5, S2, S8; observation 5 says "They should be one case"). This session has not read the chapters
+to see in which form the bearer sets the figure. The chapters are quarry in what they say of the framework.
+
+**A. How useful this line of thought has been (the session's assessment; a reading, not a finding).**
+
+- *For the edge cases: useful, and not yet tested.* It gave three things the first attempt lacked: an edge
+  changes a line's reading and never returns a wrong number (2.3 B); the land case splits into four lines, one
+  of them not estimated (2.4); and one measure, the restart cost, that works in the middle and hands over to
+  concept 6 at the edge (6.4). None has been run on a case.
+- *For the book: useful.* The ice colony set beside Earth is a clear thought experiment for a general reader,
+  and it gives choice 1 a reason that does not need the veil.
+- *For going beyond the literature: little, as ideas.* Closure is Boulding's. Many groups each selling from one
+  stock is Hardin's and Gordon's. Agreement or force is the property rule. Three pieces are not found in what
+  was read and are still only claims: the restart cost with its handover (C9); the reply to Kaplow and Shavell
+  where nothing can be bought back (C10); the hindsight test (C2). Each could fall to one source not yet read.
+
+**B. The kinds of commons he asks about, against the core as it stands.**
+
+| Kind | What the core already says | A borrowed measure to try | Where it runs out |
+|---|---|---|---|
+| A stock with an owner and a price, never replaced (oil, ore) | Note to concept 2: the unit itself at scarcity rent; "only rent saved for those who come later covers it" | Rent (Hotelling, Hartwick, the UN accounts; Lane B) | Where the loss may exceed the rent: "the rent is entered as a floor and the rest is left open" |
+| A commons used and never replaceable, with no price or owner | Note to concept 2: "If no rent can be measured, the line is left open"; open to all, "a rent of zero is not a loss of zero" | Where there is an elsewhere: the restart cost (C9), or the cost of the nearest substitute. **Not checked** in any lane | Where there is no elsewhere and no substitute: concept 6. No figure; the rule decides |
+| A renewable stock taken past what it replaces | Note to concept 2 covers it: "a stock taken faster than it can replace itself". The discussion of 2026-11-30 (rulings report, after section 16) worked it through: rent where there is an owner or a traded quota; open where the fishery is open to all | The yield lost until the stock recovers; the cost of the restraint that lets it recover (the sketch ledgers' "remedy" convention). Fisheries economics; only Gordon is on file | Past the point of no recovery it becomes the row above. Near collapse the loss per unit is not constant and "such a case is read as a whole" |
+| Years of life | Entered as a count; an open line where no figure is sourced | Darity and co-authors' arithmetic: years lost times a value per year of life (2024, p. 20). A gap measure, not a line | The value of a statistical life is one convention among several. **Not checked** |
+
+So the core is not silent on any of the three kinds of commons. What is missing is the middle column: the
+measures, read at the source. No lane was asked for them.
+
+**C. On the best way to brainstorm the model (a suggestion).** From cases, not from a formula. Take one edge
+case for each row above, plus the land case and the ice colony. For each, fill one grid: the kinds of line;
+back and ahead; the borrowed measure and its source; what the line reads at each edge. The empty cells are the
+work list. This is the cases-first build already on the current list, pointed at measurement.
+
+**D. On his real question: what would make the framework and the book useful beyond the literature (the
+session's view, as points; his to weigh).**
+
+1. *The four lanes agree on where the contribution is, and it is not in any one idea.* Lane B: "the
+   framework's parts are established; its claim is the account that joins them, three or four conventions of
+   that account … and one procedure." Lane A: the account is "the strongest candidate left standing". A further
+   search for a new idea is the least likely route to a contribution.
+2. *An account goes beyond the literature by being used.* What no source read has done is keep the same ledger
+   across many cases: owed, paid, by whom, at whose figure, agreed or not. The table of step 3 is the start of
+   that. What it shows across cases is a finding of the book's own, and it can be stated as counts (for example:
+   in how many cases any bearer agreed; in how many the bearer set the figure). Counts from the cases are harder
+   for a referee to dismiss than an argument.
+3. *One measured result would carry more than several arguments.* The hindsight test is the candidate: how far
+   short forecasts of cost have fallen, from real cases. It depends on the figure ledger having figures at both
+   dates, which is not yet known.
+4. *The names.* The Calabresi report's point (4.16 D, item 8): that article's lasting mark is its vocabulary,
+   and his success anchor is about vocabulary. None of the four names was found in use.
+5. *The book's own ground.* The cases read on one ledger and the first-person material (4.16 D, item 9).
+6. *What can be done now:* merge the lanes; read for the measures (a short reading task, proposed to him, not
+   begun); run the grid of C on a handful of cases; then put the pairing of gap and lines (C4) to Darity, with
+   him deciding what is sent.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
@@ -475,7 +542,7 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
-1. Whether 6.6 reads him rightly: a group's yes to a sale covers that group only, and the sale is a taking from
-   every other group and from those who come later.
-2. Whether section 2.2's lesson is how he sees the first attempt.
-3. Whether the land case (2.4) is a thing to take to the merging session as it stands.
+1. Whether to try the grid of 6.7 C on a handful of cases in this session, and which.
+2. Whether 6.6 reads him rightly.
+3. Whether section 2.2's lesson is how he sees the first attempt.
+4. Whether the land case (2.4) is a thing to take to the merging session as it stands.
