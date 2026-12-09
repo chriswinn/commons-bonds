@@ -539,6 +539,129 @@ where the lanes left the names standing (none of the four was found in use).
 - **Being argued with by name.** An economist disputes one of the framework's choices in print and calls it by
   the book's name for it. Calabresi and Melamed's mark was made this way.
 
+## 6A. The grid tried on four cases (2026-12-09, sixth exchange; at his instruction)
+
+> "Try the grid on Norway oil, the James River oyster reef, the Black Hills and the ice colony.; Save your
+> suggested success anchors and reasonings and flag that to discuss later."
+
+**What this is.** A trial of 6.7 C. It is not a ledger and it enters no new figure. Every figure named is
+quoted from the pilot ledgers of 2026-12-03 or from Lane D, as that file gives it; the figure ledger's Norway
+row is under the pilot's finding that it "does not survive the core", and nothing here relies on it. The three
+real cases rest on the pilot and sketch ledgers (PROPOSED reports). The ice colony is his thought experiment of
+6 and has no numbers.
+
+**The anchors.** Saved in 6.8 with the reasons. **FLAGGED to discuss later** (section 8, item 1; and the
+session's line in STATE.md).
+
+### 6A.1 Norway's oil and gas (a priced stock, never replaced; the middle of the range)
+
+| Kind of line | Looking back | Looking ahead | Borrowed measure | What the line reads; what is missing |
+|---|---|---|---|---|
+| The unit itself | Rent per barrel, filled as a proxy in the pilot (N1) | Rent expected on barrels in the ground; a standing savings rule | Scarcity rent | **A floor.** The cover is open: what share of the rent was saved needs "the deposits themselves, year by year" (pilot, finding 2). Later Norwegians cannot be asked, so the fund reads **held for; cannot be asked** |
+| Harm to persons: carbon from producing | Tonnage open | The same per barrel | The EPA's damage figure per ton (on the figure ledger) | **Open.** A carbon tax is paid by the taker toward this cost and goes to the treasury, "not to those the carbon harms" (pilot, N2). **No reading on the list fits that** |
+| Harm to persons: carbon from burning | Filled per barrel in the pilot (N3) | The same | As above | **Not Norway's line** under the core (the burner's). The damage figure is for carbon released now and most barrels were burned decades ago (pilot, finding 7) |
+| Repair: taking platforms apart | Open; no source | A provision during the field's life | The UN framework's "terminal costs" (Lane B) | **Open.** A source is missing, not a measure |
+| Loss of use | Not reached | | | |
+| The thing itself | Does not arise: the barrel is used up | | | |
+| Cannot be priced or undone | Not reached in the pilot | | | |
+
+*Edges.* Nothing taken: zero. The last barrel: the look ahead empties and the look back stands. A long time:
+two lines turn on how value is carried (rent saved then against the fund now; today's damage figure against
+barrels burned long ago). Refusal: none; the bearers cannot be asked.
+
+### 6A.2 The James River oyster reef (a renewable stock taken past what it could replace, then past recovery)
+
+| Kind of line | Looking back | Looking ahead | Borrowed measure | What the line reads; what is missing |
+|---|---|---|---|---|
+| The unit itself: oysters taken faster than the reef renewed | Open | Any harvest still to come | Rent, if the grounds had an owner | **Open.** "Whether the grounds were open to all is not on file"; if they were, a rent of zero is not a loss of zero |
+| The means of renewal: the shell, sold for roads (R2) | Open; the figure ledger rules that no figure is built from shell volume | | None of its own | **Inside the repair figure.** Rebuilding an acre puts the shell back, so a separate figure here would count one cost twice |
+| Repair: rebuilding the reef (R1) | What the public has spent, bay-wide; the river's share is not broken out | The cost of rebuilding an acre times the area lost (both on the figure ledger) | Cost of repair | **A floor, with an open cover.** The public paid, so by concept 4 the takers' debt for that part is owed to the public |
+| Loss of use: the fishery that would have been (R3) | "Open by design" on the figure ledger | | Yield lost until the stock recovers | **Open.** With no recovery the lost yield has no end date. The reading date can divide it: yield lost up to today is the look back; repair is the cost of stopping the loss from today |
+| The thing itself | Does not arise: the reef as it was is gone | | | |
+| Cannot be priced or undone | The reef as it was; what the watermen knew | | | **Open for good** |
+
+*Edges.* Harvest slower than the reef renews: no line for the unit (the discussion of 2026-11-30). Harvest
+equal to renewal: the point where the first attempt's formula divided by zero; here the line simply appears
+above it and not below. Near collapse: "such a case is read as a whole". Past recovery: the unit line becomes a
+damage line measured by repair.
+
+*Two things the grid could not fill.* The share of the loss that is the taking's and not disease or sediment:
+the appendix assigns all of it to harvest as "a stated assumption, not a finding". No kind of line on the table
+supplies a measure for dividing a loss among causes. And some takers are also bearers: the watermen's own
+dredges did the work. **This is his Earth version (6.6) in a real case:** separate groups each selling from one
+stock, each left with less by the others.
+
+### 6A.3 The Black Hills (land that still exists; the edge)
+
+No figure is entered. The court's sums are shown as the court's.
+
+| Kind of line | Looking back | Looking ahead | Borrowed measure | What the line reads; what is missing |
+|---|---|---|---|---|
+| Harm to persons | Not on file | | None tried | **Open** |
+| Loss of use since 1877 | The court's figure: the land's value in 1877 with 5 percent interest; the award of $105,994,430.52 (Lane D) | Holding is a continuing act, split at the reading date (ruling 23) | Income or rental value. The court's interest is a way of carrying a value, not a measure of use | **Held, not agreed; refused,** with whose figure it is (the court's). A fee of $10,595,943 was paid out of it to lawyers; Lane D notes that no reading covers money paid out of a bearer's fund to someone else |
+| The stock taken out: gold | Gold taken by trespassers before 1877 sat in an earlier award without interest (pilot, B2). Gold mined since: nothing on file | | Rent on what was mined | **Open.** The measure exists; the source does not. Whether the 1877 valuation counted the gold in the ground "is not in the passages read" |
+| The thing itself | Not estimated | The part of the holding still to come can be decided | None, by design | **Exists; refused; what is asked for instead on record** ("not for sale", Lane D, D3). This reading is not in the core: "how a return in kind is shown" was left unruled with ruling 67 |
+| Hunting rights; rights of way (B3, B4) | Open; valued by the Commission | | | Open |
+| Cannot be priced or undone | | | | **Not reached on this split** (below) |
+
+*On the one recorded failure.* The cells fail because concept 6 asks "who may say it cannot be priced" and the
+land "could be undone". On the four-line split, the land's own line never goes to concept 6: it is not a loss
+that cannot be undone, so the question is not asked. The court's figure sits on the use line as the court's,
+held and not agreed. So C5 is half confirmed: the cells stop failing, **but only with a reading the core does
+not state and he has not ruled.** That is a convention, like the 203 others, and it is his.
+
+### 6A.4 The ice colony (thought experiment; a stock with no substitute; no numbers)
+
+| Kind of line | Looking back | Looking ahead | Borrowed measure | What the line reads; what is missing |
+|---|---|---|---|---|
+| The unit itself | After a taking by force: the ice is gone | Rent on each ton sold: there is an owner and a bidder, so a price | Scarcity rent | **A floor.** The colony's loss is more than the rent, so "the rest is left open" |
+| What must be held back | | Ice kept in the ground, enough to leave and restart; then the cost of leaving and restarting | The restart cost, **set by the bearer** | **The bearer's figure. Unsourced as a measure.** It is first a quantity not sold and only then a sum of money |
+| Harm to persons | | The danger to the crew (the crew of twelve, S8) | As S8 | Covered person by person, by agreement (ruling 36) |
+| Later arrivals and children | | Their share of what is held back | | **Held for; cannot be asked** |
+| The thing itself | | Does not arise once sold: the ice is used up | | |
+| Cannot be priced or undone | If all is taken: open for good | If there is nowhere to restart: no figure; "keep the option" | Concept 6's rule | **The handover of 6.4.** The restart line has a figure while there is an elsewhere and passes to the rule when there is none |
+
+*Edges.* More ice than anyone could miss: every line reads zero, as asteroid iron does (S2). The colony refuses
+and is overridden: the whole line stands with no agreement. Several colonies on one body, each selling: 6.6.
+
+*A real case with a restart cost.* The inventory has one: Tangier and Smith Islands (C3-6), whose first line is
+"The land, the homes, and the cost of moving". Its figure is open.
+
+### 6A.5 What the trial shows (the session's reading)
+
+**What held.**
+1. **No edge asked for a number.** At zero, at the threshold, at exhaustion and on refusal, each line had a
+   reading. The threshold that broke the first attempt is passed without a formula.
+2. **The reading date kept costs apart** where they could have been counted twice (the reef: yield lost up to
+   today, repair from today).
+3. **Most empty cells are missing sources, not missing measures:** Norway's deposits by year, tonnage and
+   burners' payments; the gold mined since 1877; the river's share of restoration spending.
+
+**What the grid lacked. Each is a gap in the suggestion of 2.3, not in the core.**
+1. **A reading for a payment made toward a cost that does not reach the bearer.** It came up in three of four:
+   Norway's carbon tax, the fee paid out of the Black Hills fund, restoration money not broken out by river.
+   The pilot already called it observation 13.
+2. **A reading for a thing that exists and whose return is asked** (the Black Hills). Unruled.
+3. **A reserve that is a quantity not taken, before it is a sum.** The colony keeps ice. The sketch ledgers
+   found the same in the striped bass moratorium ("A repair in kind, by restraint"). The table in 2.3 treated
+   every look ahead as money.
+4. **A measure for dividing a loss among several causes** (the reef). No lane was asked; Lane A reports that
+   Coase denies harm has one cause.
+5. **A measure for harm to persons** was empty in two of the three real cases.
+6. **Carrying value through time** decided three lines in two cases. Point E of 2.3 is the busiest part of the
+   model and the least built.
+
+**On the claims of section 5.**
+- C1 (borrowed measures only; every edge a reading): **stood in this trial, with the five additions above owed.**
+  One double count was found and avoided (the shell inside the repair figure).
+- C2 (the hindsight test): **not testable on these four.** None has a forecast from its start date on file.
+- C5 (the land split): **half confirmed,** as in 6A.3.
+- C9 (the restart cost): one real case could carry it (Tangier), figure open.
+
+**Two counts across the three real cases, as an example of the finding 6.7 D suggests.** A bearer's agreement
+that the core would count: none of three. A figure set by the bearer: none of three. Three cases prove nothing;
+the same two columns run over the whole inventory would be a finding.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
@@ -579,7 +702,10 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
-1. Whether to try the grid of 6.7 C on a handful of cases in this session, and which.
-2. Whether 6.6 reads him rightly.
-3. Whether section 2.2's lesson is how he sees the first attempt.
-4. Whether the land case (2.4) is a thing to take to the merging session as it stands.
+1. **FLAGGED by him to discuss later (2026-12-09): the success anchors.** The session's suggestions and reasons
+   are in 6.8. The anchor stands unchanged until he takes it up.
+2. The five things the grid lacked (6A.5), in the order he chooses. The first two need him; the other three
+   need reading.
+3. Whether 6.6 reads him rightly.
+4. Whether section 2.2's lesson is how he sees the first attempt.
+5. Whether the land case (2.4, 6A.3) goes to the merging session as it stands.

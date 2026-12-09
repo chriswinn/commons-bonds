@@ -40,6 +40,7 @@ underneath it; for something current it reports what any current review of it re
    open but dormant until his library visit of 2026-12-10; not yet merged. The Calabresi discussion session is
    CLOSED. A brainstorming session is APPROVED (his go-ahead, 2026-12-09) to run beside the dormant lanes:
    `tools/workstream-handoffs/brainstorm-session-kickoff_2026-12-09_PROPOSED.md`.
+   **Brainstorming session, 2026-12-09 (OPEN; discussion only, no ruling):** his ideas, the checks against the lanes, a grid for cost estimation tried on four cases, and **suggested success anchors FLAGGED by him to discuss later** (section 6.8) are in `tools/audits/brainstorm_new-ideas-against-the-literature_2026-12-09_PROPOSED.md`, on branch `claude/cost-estimation-edge-cases-q3gy3c` until the session closes.
 3. The plan: `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 4. The case inventory: `tools/audits/case-inventory_cases-first-build_2026-12-03.md`.
 5. The register of working rules: `tools/audits/working-rules-register_2026-12-03.md`.
