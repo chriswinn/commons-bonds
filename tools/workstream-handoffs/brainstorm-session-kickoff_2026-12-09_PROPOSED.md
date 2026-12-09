@@ -1,7 +1,7 @@
 # Kickoff (PROPOSED): a brainstorming session on new ideas, checked against the literature already read
 
-**Date:** 2026-12-09. **Status:** PROPOSED; runs on the author's go-ahead (pasting the line at the foot is the
-go-ahead). **Standing:** current-side scaffolding, built on the core of 2026-12-02 as it stands today (with the
+**Date:** 2026-12-09. **Status:** APPROVED by the author 2026-12-09 ("Go ahead, I'll start the brainstorming
+session now"); the file keeps its name so the paste line holds. **Standing:** current-side scaffolding, built on the core of 2026-12-02 as it stands today (with the
 two provisional notes of 2026-12-05, rulings 69 to 71).
 
 ## What he asked for (his words, 2026-12-09)

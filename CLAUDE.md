@@ -73,6 +73,10 @@ what's waiting on the author · the exact next paste line.
 > anything; none seeks a ruling. No other session runs alongside them. One session, alone, then merges and
 > updates STATE.md. Limits in full:
 > `tools/workstream-handoffs/literature-reading_four-lanes_kickoff_2026-12-05_PROPOSED.md`.
+> **CONFIRMED by the author; the lanes are running (dormant until his library visit of 2026-12-10). ADDITION
+> (author's go-ahead 2026-12-09):** one brainstorming session may run beside the lanes. It writes only its own one
+> new file and one closing line in STATE.md, and reads the lanes' files without changing them. Kickoff:
+> `tools/workstream-handoffs/brainstorm-session-kickoff_2026-12-09_PROPOSED.md`.
 
 Live plan: [`tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md`](tools/workstream-handoffs/commons_bonds_work-plan_2026-10_to_2027-08_v1.0.7.md).
 

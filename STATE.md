@@ -38,7 +38,7 @@ underneath it; for something current it reports what any current review of it re
    outside the seven concepts. Its use is NOT decided; he decides after the reading. Rawls unread; nothing cited.
    **Status 2026-12-09:** literature lanes A to D have each filed extracts and findings (PROPOSED, on main) and are
    open but dormant until his library visit of 2026-12-10; not yet merged. The Calabresi discussion session is
-   CLOSED. A brainstorming session is PROPOSED to run beside the dormant lanes, on his go-ahead:
+   CLOSED. A brainstorming session is APPROVED (his go-ahead, 2026-12-09) to run beside the dormant lanes:
    `tools/workstream-handoffs/brainstorm-session-kickoff_2026-12-09_PROPOSED.md`.
 3. The plan: `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 4. The case inventory: `tools/audits/case-inventory_cases-first-build_2026-12-03.md`.
