@@ -502,6 +502,43 @@ session's view, as points; his to weigh).**
    begun); run the grid of C on a handful of cases; then put the pairing of gap and lines (C4) to Darity, with
    him deciding what is sent.
 
+### 6.8 Fifth exchange (2026-12-09; his words as given): the success anchors
+
+> "I'm curious, do you have any input on my success anchors? Would you suggest additional success anchors, or
+> completely different ones for this book/framework?"
+
+**The session's input, at his request (opinion; points, not wording; nothing ruled; the anchor stands as it is
+in STATE.md and his settings until he changes it).**
+
+*What the present anchor does well.* It is concrete, dated and observable, and it measures vocabulary, which is
+where the lanes left the names standing (none of the four was found in use).
+
+*Where it is thin.*
+1. It measures neither of his two goals directly. A word understood in a courtroom is not yet a later
+   generation paid more fairly or a person taking work with open eyes.
+2. It puts the test in a court. His own point of today is that at the edges the court belongs to the taker.
+3. It is thirteen years away and gives nothing to steer by before then.
+4. "Labor lawyer" fits goal 2 only. On his question of a restitution lawyer: Lane A found that "restitution" in
+   law is measured by the wrongdoer's gain, so that courtroom is where the framework's word would be most easily
+   misheard. Leaving the specialty out may serve better than changing it.
+5. The term named ("severed cost" in STATE.md; "the book's vocabulary" in his settings) should match ruling 47
+   when the anchor is reviewed. Already flagged in STATE.md.
+
+*Anchors he might add (suggested: keep his as the far one, add a near and a middle one, and no more).*
+- **Near (two to three years): the appendix survives a referee.** An economist with no tie to him reads it and
+  finds no predecessor uncredited and no convention unstated. This is the test he set on 2026-12-04, made an
+  anchor. Darity's candid read is the first instance.
+- **Middle (five to eight years): someone else keeps the ledger.** A person or group he has never met uses the
+  account on a case he did not write: a union researcher, a tribal office, a county, a reporter, a student. The
+  lanes found the account to be the candidate contribution, and an account is proved by use.
+- **A middle anchor for each goal, if he wants the goals measured.** Goal 1: a reserve per unit is set aside
+  against a named cost for people who come later, in a contract, permit or statute, by someone who traces the
+  idea to the book. Goal 2: a worker or a union puts a cost on the table before signing, using the ledger.
+- **A bearer's anchor, outside any court.** A group that bears a cost says in public that money is "held, not
+  agreed", or its equivalent, and is understood. It needs no forum, which is the point of 3.2.
+- **Being argued with by name.** An economist disputes one of the framework's choices in print and calls it by
+  the book's name for it. Calabresi and Melamed's mark was made this way.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
