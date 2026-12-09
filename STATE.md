@@ -36,6 +36,10 @@ underneath it; for something current it reports what any current review of it re
    **Ruling 71 (2026-12-05): the veil, on the middle course, is included in the core** as a provisional note
    beneath the choices: stated as a reason for choice 1; offered by the book as a labelled thought experiment,
    outside the seven concepts. Its use is NOT decided; he decides after the reading. Rawls unread; nothing cited.
+   **Status 2026-12-09:** literature lanes A to D have each filed extracts and findings (PROPOSED, on main) and are
+   open but dormant until his library visit of 2026-12-10; not yet merged. The Calabresi discussion session is
+   CLOSED. A brainstorming session is PROPOSED to run beside the dormant lanes, on his go-ahead:
+   `tools/workstream-handoffs/brainstorm-session-kickoff_2026-12-09_PROPOSED.md`.
 3. The plan: `tools/workstream-handoffs/cases-first-appendix-build-kickoff_2026-12-03.md`.
 4. The case inventory: `tools/audits/case-inventory_cases-first-build_2026-12-03.md`.
 5. The register of working rules: `tools/audits/working-rules-register_2026-12-03.md`.
