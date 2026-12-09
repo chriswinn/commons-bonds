@@ -432,8 +432,8 @@ such.** Hardin (p. 1245) and Gordon, "free goods for the individual and scarce g
 who come later (Hotelling, Hartwick; Lane B, 9.3); Paine's fund for those born after the taking (Lane C, claim
 11). **Not found in what was read:** the ledger's treatment of it, where a seller's agreement is recorded and
 counted for the seller alone and every other bearer's line stays open. That is candidate 6 of the nine and Lane
-B's item 3 again, not a new candidate. **Not checked:** Ostrom's book on groups that govern a commons among
-themselves; Lane B holds only a review of it.
+B's item 3 again, not a new candidate. **Not checked:** Ostrom's cases of groups that govern a commons among
+themselves. Lane B holds her 2009 lecture and pp. 90–91 of the 1990 book; a case chapter is its find-list item B11.
 
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
@@ -447,8 +447,8 @@ given only to help find the thing. Nothing is to be cited from this list.
   This belongs to Lane B's shelf.
 
 **Lane B (resource and environmental economics)**
-- For 6.6: Ostrom, *Governing the Commons* (1990), if Lane B's own list does not already ask for it: the cases
-  where separate groups drawing on one stock reached agreement among themselves, and where they did not.
+- For 6.6: Lane B's item B11 (a case chapter of Ostrom, *Governing the Commons*) now serves this as well: a case
+  where separate groups drawing on one stock reached agreement among themselves, and one where they did not.
 - For C2: any study that compares cost estimates made before an activity with the cost found afterwards. A lead
   **(from memory)**: Harrington, Morgenstern and Nelson, "On the Accuracy of Regulatory Cost Estimates" (2000).
   A librarian's search on "ex ante ex post cost estimates" and on "reclamation bond shortfall" would do as well.
