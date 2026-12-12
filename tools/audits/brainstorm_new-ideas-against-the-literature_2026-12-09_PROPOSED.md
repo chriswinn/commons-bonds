@@ -662,6 +662,34 @@ and is overridden: the whole line stands with no agreement. Several colonies on 
 that the core would count: none of three. A figure set by the bearer: none of three. Three cases prove nothing;
 the same two columns run over the whole inventory would be a finding.
 
+## 6B. Seventh exchange (2026-12-12; his words as given; the message breaks off)
+
+> "One thing that sticks out to me is I kind of just created this based on gut reactions to scenarios. And in
+> only the asteroid miner thought exercise were my choices based off of what would make logical sense for a
+> person / colony to do in a scenario. So I find myself wondering if the various stands on what counts, held for
+> not paid, and other points such as the huge one we haven't brainstormed yet (individual acceptance, vs.
+> government, vs. government you don't agree with.) really stand up as the right choices. I'm thinking if I des"
+
+**The message ends mid-word.** What he is thinking of doing is not known and is not supposed here. It is asked
+for in chat.
+
+**The session's first response to the part that is complete (points; nothing ruled).**
+
+1. *The core already says these are choices.* "These are the framework's choices, not its findings. A reader
+   who chooses differently will get a different ledger from the same facts." A choice cannot be proved right.
+   It can be given reasons, set beside its named alternative, and shown by what each does to real cases.
+2. *His gut landed where established work stands.* The lanes found each stand already held by someone with
+   reasons: the right not to bear a cost without agreement is the property rule (Lane A); "knowingly and
+   voluntarily accepts" is the UN's; closure as agreement is Darity and Mullen's (Lane D). That is evidence the
+   stands are not arbitrary. It is not evidence they are right, since the opposite stands are held too.
+3. *Each stand has a real alternative on file, which makes a test possible.* Held and not agreed, against
+   *Dann* ("it is of no consequence that the creditor refuses"). No offsetting, against the 1946 Act's set-offs.
+   Whose yes counts: four worked answers (Lane D, claim 14; Lane C, claim 14).
+4. *The asteroid exercise is a method, and it can be turned on the other stands.* Put a stand and its
+   alternative into one scenario. Ask what a person or a colony would sensibly accept from the bearer's seat,
+   then from the taker's. Lane C's caution applies: Buchanan and Tullock ran this kind of exercise and their
+   chooser accepted less than unanimity, so the method does not always return the answer one hopes for.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
@@ -702,6 +730,7 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
+0. **The rest of his message of 2026-12-12 (6B),** which broke off at "I'm thinking if I des".
 1. **FLAGGED by him to discuss later (2026-12-09): the success anchors.** The session's suggestions and reasons
    are in 6.8. The anchor stands unchanged until he takes it up.
 2. The five things the grid lacked (6A.5), in the order he chooses. The first two need him; the other three
