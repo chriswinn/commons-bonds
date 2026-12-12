@@ -1094,6 +1094,43 @@ appendix only. And not yet: three things need a source first.
    Kuşçu Bonnenfant (2020) on internally displaced persons; unread.
 3. The gas: one sourced account of what has been found, who claims it, and whether any fund is proposed.
 
+## 6F. Eleventh exchange (2026-12-12; his words as given): a fund for Cyprus
+
+> "I find myself wondering if Cyprus would be wise to establish a Norway like fund based on all gas/oil/energy
+> that went through it's pipelines. That could set Cyprus to have a massive fund like Norway eventually."
+
+**Sort.** It is the reserve that 6E.2 found missing (line C6), offered as an idea. It adds to the Cyprus test
+case, not to the core.
+
+**Two different things are in the sentence, and the core treats them differently (the session's reading).**
+
+1. *Gas taken from Cyprus's own fields.* This is Norway's case. Note to concept 2: the unit itself is a line,
+   and "only rent saved for those who come later covers it". A fund fed by that rent is the reserve form of
+   the commons bond (concept 7). On the framework this part is not merely wise; it is what covers the line.
+2. *Gas or power that only passes through* (the tool's options include a pipeline "from Israel via Cyprus to
+   Greece"). That gas is not Cyprus's stock. Its own line belongs to the people of the place it came from, and
+   its carbon to whoever burns it (the pilot's reading of Norway). What Cyprus could charge is a fee for
+   passage. On the ledger a fee is a gain, or it is set against the costs the pipeline itself puts on Cypriots
+   (the seabed, the risk of a spill). Saving it may be sound policy. It is not rent on a commons, and a fund
+   built on it would not be a Norway fund in the framework's sense.
+
+**Three cautions from what is on file.**
+- The pilot found that "Norway saved essentially all of the rent" is not established: by the bank's own
+  account, deposits "account for less than half the value of the fund". Norway is the best case on file and
+  still not a clean one.
+- A fund covers the line it is set against and no other (concept 4). It would not cover the property lines or
+  the carbon.
+- Whose fund. On a divided island the later Cypriots on line C6 are on both sides. A fund held by one
+  administration for one community would read differently from one held for both.
+
+**What is not on file, so nothing is said:** how much gas there is; who claims it; whether Cyprus already has
+such a fund (**a lead from memory, unverified: a law of about 2019 setting up a national investment fund for
+hydrocarbon revenue**); what any pipeline would carry. "massive like Norway" turns on the first of these.
+
+**One thing it suggests for the test case.** The tool's energy options are all things to build. A fund held
+for later Cypriots of both communities is an option the tool does not offer. Whether the researchers have asked
+about one is not known.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
@@ -1124,7 +1161,7 @@ given only to help find the thing. Nothing is to be cited from this list.
   does: Psaltis, Cakal, Loizides and Kuşçu Bonnenfant (2020), on what displaced people want (the study's
   reference list gives a London School of Economics, Hellenic Observatory address); the text of the UN
   Secretary-General's six points of 2017 (the "Guterres package"); who is to fund compensation; one sourced
-  account of the gas.
+  account of the gas; and whether Cyprus has already legislated a fund for hydrocarbon revenue (6F).
 - For C4: Elizabeth Wrigley-Field's article in the same 2024 issue of *RSF* (vol. 10, no. 2), the source Darity
   and his co-authors credit for the life-span measure. Title and pages not on file; the issue is open access,
   so a session can try before he does.
