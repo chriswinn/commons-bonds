@@ -690,6 +690,120 @@ for in chat.
    then from the taker's. Lane C's caution applies: Buchanan and Tullock ran this kind of exercise and their
    chooser accepted less than unanimity, so the method does not always return the answer one hopes for.
 
+## 6C. Eighth exchange (2026-12-12; his words as given): reasons for each divergence; Cyprus
+
+> "If I disagree with the standard economics way of doing things, then I really want to have a very thoroughly
+> thought out reason why for each point. And each point I Diverge from Darity's stance I have already flagged to
+> review and consider over at least one chat with him. I find myself curious if you have any suggestions on the
+> various points like that in the core. I don't might disagreeing with the standard viewpoint of economics. I
+> just want to make sure it's logical and is accomplishing something vs. just being contrarian. For example the
+> Cyprus problem, Lakota, and Descendants of Enslaved People restitution and reparations issue is convoluted as
+> they have already happened and the people are forced to seek restitution & reparations in the courts created
+> by their takers. In the Cyprus problem one of the big issues even now is the country would be funding the
+> solution itself, and the countries that have refused to leave Cyprus are still looking for the right to stay
+> indefinitely and Turkey, and Greece and Israel are looking to get gas pipelines from Cyprus as part of the
+> deal... but they aren't paying for the solution they are just looking to extract even more from the island. So
+> from the Northern or Southern sides perspective I can't imagine a reason to resolve the Cyprus problem except
+> in the name of just being frustrated with it and wanting to put it behind you. However it's honestly a
+> complicated thing. There is even a website we stumbled upon that let's you model the different government
+> systems debated, the different pipelines, and showing you how likely each side of the island would support it.
+> I'm curious for your input on the framework. And I'm curious for your suggestions on the Cyprus problem. And
+> I'm curious if you think the framework could be a useful way to look at the Cyprus problem, or if it's just a
+> bit too complicated for the simplified perspective of taker(s) vs. bearer(s)."
+
+This completes the message that broke off in 6B.
+
+### 6C.1 The session's input on the divergences (opinion at his request; points, not wording; nothing ruled; the core is not patched)
+
+**One test that sorts every divergence (a suggestion).** Ask of each stand: is it a convention of the account
+(what the ledger records and how), or a claim about which rule the world should adopt? Standard economics has
+little quarrel with the first kind: an account may record any fact it defines clearly. The quarrel is with the
+second kind, and each of those needs a full argument. Lane A already saw this: the account "is also what lets
+the framework stand aside from the dispute". Sorted that way:
+
+| Stand | The standard view it leaves, on file | Kind | The reason that holds, in the session's view | Where it is weak |
+|---|---|---|---|---|
+| Choice 1: the right not to bear a cost is the bearer's; cover it or have agreement | Coase: harm has no single cause and gains are weighed (Lane A). Kaplow and Shavell: take and pay a court's figure where bargaining is impossible. Buchanan and Tullock's chooser accepts less than unanimity (Lane C) | **A rule claim.** The largest real divergence | Two reasons of different reach. Wide: the veil (undecided; Rawls unread). Narrow and firmer: where nothing can be bought back, payment cannot replace agreement (C10) | The bearer who refuses every figure; many bearers (Bromley, Lane B question 10). As worded it reaches every cost, and the firm reason covers only some |
+| Choice 2: a cost counts only if someone bears it | None. This is the usual position in economics | No divergence from economics | | It leaves a place with no person bearing (the seabed) to a convention |
+| Choice 3: no offsetting | Weighing gains against harms; the 1946 Act's set-offs (Lane D); Vanoli's account (Lane B) | **Mostly a convention of the account** | The scope note already says it: the ledger "does not weigh benefits, and it does not say whether a taking was worth it." A gain to one person is not a payment to another unless it is paid. The ledger answers "what is owed and unpaid", which is a different question from "was it worth it" | If a reader takes it as a denial that benefits matter. The reply is the scope note, said early. **Not checked:** the economists' own long-standing objection to compensation that is possible but never paid (from memory; unread) |
+| Choice 4: each cost is charged to the party whose act causes it | Coase denies a single cause. Darity and Mullen choose one payer on purpose (Lane D, claim 4) | **A rule claim**, and it is also a divergence from Darity | It keeps the debt with the act when others pay. Concept 7 already leaves "who answers" to law and politics | **The weakest footing of the six, in the session's view.** Shared causes have no measure (the reef, 6A.2). Chains give results a reader may find wrong: the pilot's Norway finding, "The cleanest producer shows almost no carbon debt of its own" |
+| Choice 5: a cost from an act already done is counted now | None found. Provision for a cost to come is ordinary accounting (the UN framework, Lane B) | No divergence | | The divergence hides in how value is carried through time (2.3 E) |
+| Choice 6: no figure for a loss that cannot be priced or undone; a rule decides | Pricing it with an option value. But Bishop, and Arrow and Fisher, are on the framework's side (Lane B) | A small divergence, well supported | Credit the predecessors | Who may say a loss cannot be priced (the Black Hills) |
+| "Held, not agreed" (rulings 67, 69) | *Dann*: a refused deposit is payment and "a full discharge" | **A convention of the account**; a divergence from law more than from economics | It records two facts the law merges. Darity and Mullen's closure and the UN principles say the same (Lane D) | An economist's question it has not yet met: if payment never closes a line without agreement, what moves a taker to set money aside? Ruling 67 gives part of the answer (the money is shown and credited) |
+| Ruling 36: agreement is personal | Majority rule; representative government. Four worked answers on file (Lane D and Lane C, claim 14) | **A rule claim as it stands.** The one he calls huge | See 6C.2 | With many bearers almost no line can ever read "agreed", and a reading that never changes tells the reader little |
+
+**What the sorting suggests (for him to weigh).** Four of the eight are conventions or are not divergences at
+all. For those, the thorough reason is one sentence each, and it is already in the scope note: this is an
+account of what is owed and unpaid, not a test of whether a taking was worth it. Three are real claims: choice
+1, choice 4 and ruling 36. Those are where the thinking is owed, and two of the three are already on his list
+for Darity.
+
+**A point on being contrarian.** A stand accomplishes something if the ledger with it shows a fact the standard
+view hides, in a real case. By that test: "held, not agreed" passes on the Black Hills. No offsetting passes on
+the rations and on Norway's fund set against carbon. Choice 4 passes on Libby and is in doubt on Norway. Ruling
+36 has not been tested this way.
+
+### 6C.2 The one not yet brainstormed: whose yes counts (a first suggestion only; his three kinds)
+
+His three kinds: the individual; a government; a government one does not agree with. What is on file adds a
+fourth, between the first two: the bearers' own body acting by the bearers' own rule (the 1868 treaty's
+"three-fourths of all the adult male Indians"; the UN declaration's "their own representative institutions").
+
+**A suggestion in the same direction as the rest: the ledger records who said yes and by what rule, as a fact,
+before anything decides which yes counts.** Four entries would be distinguishable from the sources alone: each
+person asked; the bearers' own body by its own rule; a government that includes the bearers; a body of the
+taker's or of a third party. His "government you don't agree with" then has a test that does not depend on
+anyone's opinion: is the body the bearers' own, by a rule they set? This is not ruling 36 and does not replace
+it. It is a way to see what ruling 36 does to real cases before he decides whether it stands. Parked point 7
+remains parked.
+
+### 6C.3 Cyprus
+
+**Facts in his remarks, and what is on file.**
+
+| His remark | On file | Standing |
+|---|---|---|
+| "the country would be funding the solution itself" | Eichengreen and others (2004), p. vi, n. 2: the arrangements "in effect mainly provide for transfers from G/C taxpayers to G/C dispossessed owners" (Lane D) | **Supported as one side's analysis of an earlier version of the 2004 plan.** "even now" is not sourced |
+| Countries that "have refused to leave" seek "the right to stay indefinitely" | Nothing | No source on file |
+| "Turkey, and Greece and Israel are looking to get gas pipelines from Cyprus as part of the deal" and are not paying for the solution | Nothing | No source on file |
+| A website that models government systems and pipelines and each side's likely support | Nothing; its address is not on file | To be supplied by him |
+
+**Is the framework too simple for Cyprus? The session's view: two sides would be too simple, and the core is
+not two-sided.** "The taker" is "a role, filled by every party whose act causes a cost", and the ledger is
+"counted line by line". One party can be the taker on one line and a bearer on another. Cyprus needs exactly
+that, and the property commission's own practice points to it: it "weighs whether the claimant holds or earns
+from property in the south" (Lane D, D9).
+
+**What a ledger could show there, from what is on file.**
+1. *Property, owner by owner.* The use line priced and the title line refused (*Loizidou*); the figure set by a
+   body on the payer's side; those who applied, and those who "await a political solution".
+2. *Who funds a settlement.* His first point is concept 4 exactly. If the bearers fund their own compensation,
+   the cost has moved among bearers and nothing has been covered. Lane D put this as its question 4.
+3. *Gas, which has not been taken yet.* This is a look ahead, and every reparations source Lane D read "looks
+   back only". The framework's other half applies: a reserve for those who come later, on both sides of the
+   island, before a pipeline is built, with whoever takes the gas in the taker's role. Norway is the comparison
+   case already in the inventory.
+4. *A deal read before it is signed.* For each side: what it would bear, what is set against each cost, and by
+   whom. His intuition has a ledger form: a plan in which the bearers pay and outside parties gain covers
+   nothing.
+
+**What it cannot do there.** Security, recognition, the form of government and trade are not costs on a line.
+The scope note says the ledger "does not weigh benefits". So a side might sensibly accept a plan for what it
+gains, and the ledger would not show why. And the hardest question in Cyprus is the one not yet brainstormed:
+in 2004 each voter was asked, by community, and "75.8 percent of one side said no" (Lane D, D10). The framework
+would give a clear half of the picture: who is paying for what. It would not design a settlement.
+
+**On suggestions for the Cyprus problem itself.** The session has none of its own that would be worth his time:
+it is a live dispute between peoples, and nothing beyond Lane D's sources has been read. What the framework's
+lens offers is four questions to put to any plan, each drawn from the points above: who funds the compensation;
+whether each owner keeps the choice between return and money ("a free, informed, individual choice", UN
+principle 10.1); whether anything is reserved from the gas for later Cypriots before anyone outside is
+supplied; and whether each outside party that gains appears on the ledger for the costs its own acts cause.
+
+**As a case for the book.** Not in the inventory. Useful as a test of the framework at an edge. As a case in
+the book it would need every fact above sourced, and it is his decision whether a contested, living dispute
+belongs there.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
@@ -730,7 +844,9 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
-0. **The rest of his message of 2026-12-12 (6B),** which broke off at "I'm thinking if I des".
+0. Whether to source the Cyprus facts and sketch a ledger for it as a test case (6C.3). It needs the address of
+   the website he mentions.
+0a. Of the three real divergences (choice 1, choice 4, ruling 36), which to think through first (6C.1).
 1. **FLAGGED by him to discuss later (2026-12-09): the success anchors.** The session's suggestions and reasons
    are in 6.8. The anchor stands unchanged until he takes it up.
 2. The five things the grid lacked (6A.5), in the order he chooses. The first two need him; the other three
