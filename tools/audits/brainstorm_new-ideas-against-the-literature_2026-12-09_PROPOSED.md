@@ -804,6 +804,163 @@ supplied; and whether each outside party that gains appears on the ledger for th
 the book it would need every fact above sourced, and it is his decision whether a contested, living dispute
 belongs there.
 
+## 6D. Ninth exchange (2026-12-12; his words as given): the Cyprus web tool and two articles
+
+> "Here is the web app for configuring various options of resolution to the Cyprus problem. It is running slow at
+> the moment so not sure if it's doing background website upkeep at the moment or not.
+> https://cyprusconjointpredictions-knbomutrnxm22cyulm9bjq.streamlit.app"
+
+> "It's been almost 4 minutes and the web app still hasn't fully loaded in either my safari or google chrome
+> browsers. So perhaps it's down at the moment."
+
+> "https://policypress.cy/researchers-75-3-of-greek-cypriots-accept-federation/;
+> https://policypress.cy/greek-cypriot-and-turkish-cypriot-parties-call-on-un-to-restart-cyprus-talks-with-eu-backing/;"
+
+> "https://policypress.cy/ctp-victory-reshapes-turkish-cypriot-political-landscape/"
+
+### 6D.1 The web tool (read by the session 2026-12-12; not verified by him)
+
+It was not down. Opened in a headless browser, the page said: "This app has gone to sleep due to inactivity.
+Would you like to wake it back up?" The session pressed the button; after about ten minutes of "taking longer
+than normal" the tool loaded. **If it sleeps again, he presses "Yes, get this app back up!" and waits.**
+
+**What the tool says of itself (quoted from the page).**
+
+- Title: "Conjoint Analysis Predictions". Instruction: "Select one option from each attribute to build your
+  solution package and then press the button 'Check acceptability'." The test: "whether the package reaches the
+  55% acceptability goal in both communities."
+- "Greek Cypriot survey: Fieldwork was completed in the period 19/11/2024-19/01/2025 by the University Centre
+  for Field Studies (N=800)." "Turkish Cypriot survey: Fieldwork was completed in the period
+  26/09/2025-17/10/2025 by Lipa Consultancy (N=813)."
+- Research team, first two named: "Charis Psaltis (PI of Green Transition) — University of Cyprus";
+  "Neophytos Loizides (co-PI of Inclusive Peace) — University of Warwick". Seven more are listed.
+- Method: "Representative samples from both communities were shown pairs of hypothetical peace packages and
+  asked to choose between them." "Predictions use the first-stage forced-choice linear probability model
+  estimated from the raw conjoint exports for each community."
+- Its link to "previous published research of our team": `https://journals.sagepub.com/doi/10.1177/00220027221108221`
+  (**not opened**; the page says that study varied five attributes, and this tool has six).
+
+**The six attributes and every option under each (quoted).**
+
+| Attribute | Options |
+|---|---|
+| Political Structure | "Rotating presidency, cross-voting and veto power for co-chairs (presidential system)" · "Political parties according to electoral support, with at least one quarter of MPs from each community approving legislation (parliamentary system)" · "Political parties supported by a simple majority (parliamentary system)" · "Presidents elected separately by each community, with veto power (presidential system)" |
+| Territorial Arrangements | "Morphou stays under Turkish Cypriot administration" · "Plus Morphou" · "Plus Morphou, Rizokarpaso and Yialousa" · "Plus old Morphou, Rizokarpaso and Yialousa" · "Morphou and North Karpasia become Federal Areas" |
+| Compensation & Property | "50,000 Euros on average, depending on a fair UN-expert estimate of loss" · "150,000 Euros on average, …" · "200,000 Euros on average, …" · "300,000 Euros on average, …" · "300,000 Euros on average plus guaranteed housing anywhere in Cyprus" |
+| Security Guarantees | "UN with the three former guarantors Greece, Turkey and the United Kingdom" · "UN with a third party such as NATO" · "UN with EU countries such as Ireland, France and Germany" · "UN with third countries such as Japan, Australia and Canada" |
+| Judicial System | "Equal number of GCs and TCs with rotating chair" · "Equal number of GCs and TCs with a minority of judges appointed by the ECHR" · "Majority of judges appointed by the ECHR" · "Special international UN tribunal with headquarters in Cyprus" |
+| Energy Cooperation | "Natural gas pipeline from Cyprus to Turkey" · "Electricity interconnection from Israel via Cyprus to Greece" · "Joint solar park in the buffer zone with the other community" · "Natural gas pipeline from Israel via Cyprus to Greece (East Med)" · "Natural gas liquefaction station in cooperation with Israel in Vasiliko" |
+
+**One small run, by the session (2026-12-12).** The first option was chosen under every attribute, and then
+only the compensation option was changed. The tool's output, as displayed:
+
+| Compensation option | Greek Cypriot support | Turkish Cypriot support |
+|---|---|---|
+| "50,000 Euros on average" | not captured by the session's script | not captured |
+| "150,000 Euros on average" | 12.2% | 69.8% |
+| "200,000 Euros on average" | 14.0% | 66.8% |
+| "300,000 Euros on average" | 13.3% | 69.3% |
+| "300,000 Euros on average plus guaranteed housing anywhere in Cyprus" | 14.9% | 70.4% |
+
+For each of these the tool said: "Greek Cypriot Community is below target", and named as the "Likely bottleneck
+to explore" the choices under "Territorial Arrangements, Security Guarantees, Energy Cooperation" (the
+selections were "Morphou stays under Turkish Cypriot administration"; "UN with the three former guarantors
+Greece, Turkey and the United Kingdom"; "Natural gas pipeline from Cyprus to Turkey"). It also reported a
+package with the "Highest predicted support among Greek Cypriots", "estimated at 75.6%".
+
+Two cautions. The result panel shows "Sample: 775 | 7,750 profiles" and "Sample: 867 | 8,572 profiles", which
+differ from the survey note's N=800 and N=813; the session cannot say why. And this is one baseline and four
+readings from a model, not a finding of the study.
+
+### 6D.2 The three articles (session-read 2026-12-12 by plain request; not verified by him; news reports, not the study)
+
+**A. Policy Press (policypress.cy), "Researchers: 75.3% of Greek Cypriots accept federation"** (published
+2026-11-06 by the page's own date; page fingerprint `c18bd58ab7e97992`). It reports an event at the University of Cyprus on
+"Wednesday 28 October" and attributes its account to "the organisers" throughout.
+
+- "Acceptance of a bizonal, bicommunal federation (BBF) reached 75.3% among Greek Cypriot respondents to a July
+  2026 public opinion survey, surpassing acceptance of a unitary state for the first time on record, according
+  to researchers".
+- "Professors Charis Psaltis and Neophytos Loizides presented findings from earlier bicommunal studies and from
+  a public opinion survey conducted in the Greek Cypriot community in July 2026."
+- "The study, based on representative samples from both communities, identified 118 variants of the Guterres
+  Framework that, according to the model estimates, could receive a 'yes' vote from at least 55% of voters in
+  each community."
+- On the tool, described from a screenshot on the event poster: it is "titled 'Conjoint Analysis Predictions',
+  carrying the name of the University of Cyprus Genetic Social Psychology Lab". "Users choose one option for
+  each of six attributes: political structure, territorial arrangements, compensation and property, security
+  guarantees, the judicial system and energy cooperation."
+- On who is asked next: a "bicommunal committee on consultative assemblies", through which "randomly selected
+  citizens from both communities will be invited to discuss a range of issues and submit proposals to the two
+  leaders."
+
+**B. Policy Press, "Greek Cypriot and Turkish Cypriot parties call on UN to restart Cyprus talks with EU
+backing"** (published 2025-09-25; page fingerprint `57641e24cc085247`; sources named by the article: "CNA; Embassy of the Slovak
+Republic Nicosia"). A meeting of parties from both communities on "Wednesday, 24 September", with the next set
+for "5 November 2025".
+
+- "The parties reiterated that division can only be overcome with a comprehensive settlement based on UN
+  Security Council resolutions, with the EU's active support to ensure the full application of the acquis
+  communautaire across the entire island."
+- "It was noted that the Turkish Cypriot Democratic Party (DP) did not endorse the joint communiqué."
+
+**C. Policy Press, Bilun Gunes, "CTP victory reshapes Turkish Cypriot political landscape"** (published
+2026-12-07; page fingerprint `d61b522404433efc`). Preliminary results of elections held on 6 December 2026.
+
+- "Under the preliminary election results, the CTP and TDP collectively hold 28 of the 50 parliamentary seats,
+  while the UBP, YDP and DP hold the remaining 22."
+- "The CTP advocates a bizonal, bicommunal federation based on political equality." "The UBP, by contrast,
+  advocates a two-state solution … in line with the settlement policy supported by Ankara."
+- The article's own caution: "The distribution reflects the parties' respective settlement positions, rather
+  than a direct electoral mandate on the Cyprus Issue."
+- "The formation of a new parliamentary administration is distinct from the negotiating role of the Turkish
+  Cypriot leader." A meeting of the two leaders with the UN Secretary-General was set for 10 December.
+
+**What the tool and the three articles do and do not source, against his remarks in 6C.3.**
+
+| His remark | Now |
+|---|---|
+| The website | **Sourced and read** (6D.1) |
+| Pipelines involving Turkey, Greece and Israel | **Sourced only this far:** the tool offers respondents a gas pipeline "from Cyprus to Turkey" and one "from Israel via Cyprus to Greece (East Med)" as options of "Energy Cooperation". That shows these are live proposals put to voters. It does not show that those countries seek them "as part of the deal", or who would pay |
+| Countries seeking "the right to stay indefinitely" | **Sourced only this far:** the tool's first security option is "UN with the three former guarantors Greece, Turkey and the United Kingdom", which names the guarantors. Nothing read says what any of them seeks |
+| "the country would be funding the solution itself", "even now" | **Still as before** (one side's analysis of the 2004 plan). And see 6D.3, point 4: the tool is silent on who pays |
+
+### 6D.3 What the tool is, set beside the framework (the session's reading)
+
+1. **The tool and the ledger answer different questions, and they fit together.** The tool estimates whether
+   each community would prefer a package. The ledger would show, for the same package, who bears each cost and
+   who pays. One measures agreement; the other measures what is being agreed to. The framework's own two ways
+   of covering a cost are those two things.
+2. **Three of its six attributes are places a ledger has lines:** compensation and property; territory; energy.
+   The other three (political structure, security guarantees, the judicial system) are what 6C.3 said a ledger
+   cannot carry.
+3. **It is a worked answer to "whose yes counts", and a fifth one.** Lane D found four. This is a threshold in
+   each community separately, estimated from samples before any vote. It is neither each person's yes (ruling
+   36) nor one majority's. It also bears on his remark that he "can't imagine a reason to resolve the Cyprus
+   problem except" frustration: the researchers report 118 packages that their model puts above 55 percent on
+   both sides. That is evidence the other way, if the study holds up when read.
+4. **The tool names a sum and never says who pays it.** Every compensation option is an amount "on average,
+   depending on a fair UN-expert estimate of loss". No attribute asks who funds it. His own first point about
+   Cyprus (the bearers funding their own compensation) is the question the tool leaves out. On the framework,
+   that is the difference between a cost covered and a cost moved (concept 4). **This is the clearest thing the
+   ledger would add to the tool.**
+5. **Whose figure.** The options put the figure with a "UN-expert estimate". In Lane D's terms that is a body
+   above both sides. The bearer does not set it; the survey asks only which sum respondents prefer.
+6. **The energy options are all things to build. None is a reserve.** Pipelines, an interconnection, a solar
+   park, a liquefaction station. Nothing asks what is held back from the gas for Cypriots who come later. That
+   is the look ahead of 6C.3, point 3, and it is absent from the menu.
+7. **What it does not ask.** Whether the people a package puts a cost on are the ones saying yes. A package can
+   pass 55 percent in a community while the displaced owners inside it prefer another. That is the Black Hills
+   difficulty in another form (the tribe refuses; some members would accept).
+8. **In the one run made, doubling the sum moved predicted support by about three points; territory, the
+   guarantors and the pipeline were named as what held one side back.** If that holds across the study, it
+   agrees with his remark of 2026-12-09 that the land is "the sticking piece far beyond the restitution price
+   per person", and with Lane D's finding that bearers price use and refuse to price the thing. It is one run;
+   the published study has to be read before this is leaned on.
+9. **A use for it as a test, if he wants Cyprus as a test case.** Take two packages the tool rates differently.
+   Sketch each on a ledger. See whether support follows who bears the cost. It needs the published study read,
+   not the news report.
+
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
 The lanes' own find-lists stand. Titles marked **(from memory)** are this session's recollection, unverified,
@@ -830,6 +987,9 @@ given only to help find the thing. Nothing is to be cited from this list.
   ruling 71.
 
 **Lane D (reparations and return)**
+- For 6D: the study behind the Cyprus tool (Psaltis and Loizides; the University of Cyprus Centre for Field
+  Studies; title and place of publication not on file), and the text of the "Guterres Framework" the article
+  names. A session can search before he does.
 - For C4: Elizabeth Wrigley-Field's article in the same 2024 issue of *RSF* (vol. 10, no. 2), the source Darity
   and his co-authors credit for the life-span measure. Title and pages not on file; the issue is open access,
   so a session can try before he does.
@@ -844,8 +1004,8 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
-0. Whether to source the Cyprus facts and sketch a ledger for it as a test case (6C.3). It needs the address of
-   the website he mentions.
+0. Whether Cyprus becomes a test case: two packages from the tool, each sketched on a ledger (6D.3, point 5).
+   It needs the tool running and the study itself.
 0a. Of the three real divergences (choice 1, choice 4, ruling 36), which to think through first (6C.1).
 1. **FLAGGED by him to discuss later (2026-12-09): the success anchors.** The session's suggestions and reasons
    are in 6.8. The anchor stands unchanged until he takes it up.
