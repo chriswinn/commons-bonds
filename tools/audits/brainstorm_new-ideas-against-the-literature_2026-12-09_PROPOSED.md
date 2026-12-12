@@ -952,14 +952,147 @@ for "5 November 2025".
 7. **What it does not ask.** Whether the people a package puts a cost on are the ones saying yes. A package can
    pass 55 percent in a community while the displaced owners inside it prefer another. That is the Black Hills
    difficulty in another form (the tribe refuses; some members would accept).
-8. **In the one run made, doubling the sum moved predicted support by about three points; territory, the
-   guarantors and the pipeline were named as what held one side back.** If that holds across the study, it
-   agrees with his remark of 2026-12-09 that the land is "the sticking piece far beyond the restitution price
-   per person", and with Lane D's finding that bearers price use and refuse to price the thing. It is one run;
-   the published study has to be read before this is leaned on.
+8. **The one run is not to be leaned on (corrected the same day, after the study was read; see 6E.1).** In that
+   run the sum moved predicted support by about three points, and this file first read that as agreeing with
+   his remark that the land is "the sticking piece". The published study says otherwise for its own data: "the
+   implementation mechanism, territorial issue, and compensations emerge as equally important to both
+   communities" (p. 12). The run did not capture the lowest sum, and the tool now runs on later surveys.
 9. **A use for it as a test, if he wants Cyprus as a test case.** Take two packages the tool rates differently.
    Sketch each on a ledger. See whether support follows who bears the cost. It needs the published study read,
    not the news report.
+
+## 6E. Tenth exchange (2026-12-12; his words as given): the study read; two packages sketched on a ledger
+
+> "Yes, read the study and sketch two Cyprus packages on a ledger. I think we need to do that to figure out if
+> adding the Cyprus problem adds value to the book/framework by showing what it can illustrate."
+
+### 6E.1 The study (read whole by the session 2026-12-12; not verified by him)
+
+Neophytos Loizides, Charis Psaltis, Edward Morgan-Jones, Laura Sudulich, Raluca Popp and Tekin Baykiz, "Citizens
+and Peace Mediations in Divided Societies: Identifying Zones of Agreement through a Conjoint Survey Experiment,"
+*Journal of Conflict Resolution* 66, no. 9 (2022): 1619–1649, DOI 10.1177/00220027221108221. Open access
+(CC BY). The publisher's site refused the session (403). Read in the publisher's PDF as held by the University
+of Kent's repository: `https://kar.kent.ac.uk/95229/13/Loizides_Citizend%20and%20peace%20individe%20societies.pdf`
+(32 pages; fingerprint `07ad7bdab1ed3a61`). **Page numbers below are that copy's own, 1 to 31, not the journal's
+1619 to 1649.** Not uploaded to Drive and not entered in the source index: this session may not touch the
+index. For the merging session.
+
+- Design, p. 9: samples of "the Greek Cypriot population (n = 817)" and "the Turkish Cypriot population (n =
+  804)"; "Data collection took place from November 2019–March 2020"; five attributes, among them
+  "Compensations for users and owners of properties".
+- The compensation question as put to respondents, Table 2, p. 14: "Most TC users will keep current properties.
+  Users negatively affected will get" one of the five sums.
+- p. 5: "So far, the two communities (and foreign donors) seem to agree that the more compensation available
+  to owners and users, the better."
+- p. 6: "any return of land across the future border (to accommodate Greek Cypriot returnees) implies a
+  permanent loss for Turkish Cypriots."
+- p. 12: "Greek Cypriots are 11% less likely to support an arrangement if Morphou is not returned and Turkish
+  Cypriots are 11% more likely to support such an arrangement if Morphou is not returned to Greek Cypriots."
+- p. 12: "300,000 Euros (on average) plus guaranteed housing anywhere in Cyprus for owners and users adds 12%
+  for Greek Cypriots and 8% for Turkish Cypriots respectively."
+- p. 12: "the implementation mechanism, territorial issue, and compensations emerge as equally important to
+  both communities. The first two are issues of divergence, and the latter is an issue of convergence."
+- p. 15, on making Morphou and part of Karpasia federal areas: "The option would maximize the number of
+  returnees and minimize the number of current users to be relocated."
+- p. 18: "Such deals entail higher levels of compensations (usually supported by donor countries)".
+- Note 13: "One of the key failures of past negotiations was the lack of clarity as to levels of compensation.
+  Thus our figures on this dimension remain hypothetical."
+- p. 9, quoting an agreement between the two sides: a settlement needs "approval by separate simultaneous
+  referenda."
+
+**The two packages, from the study's Table 3, p. 16 (its own simulations; brackets are its intervals).**
+
+| | "Annan plan" | "New deal 1" |
+|---|---|---|
+| Federal executive | "Support of at least a quarter of MPs from each community" | "All parties in proportion to their seats in the assembly" |
+| Territory | "Plus Morphou" | "Morphou and North Karpasia to become federal areas" |
+| Compensation | "50,000 Euros (on average) depending on a fair UN-expert estimate of loss" | "300,000 Euros (on average) plus guaranteed housing anywhere in Cyprus" |
+| Implementation | "UN with the three former guarantors Greece, Turkey and the United Kingdom" | "UN with third countries such as Japan, Australia and Canada" |
+| Supreme court | equal numbers "with a minority of judges appointed by the ECHR" | "By a special international UN tribunal with headquarters in Cyprus" |
+| Overall support | "39% [36%–42%]" | "59% [55%–62%]" |
+| Greek Cypriots | "33% [28%–37%]" | "65% [61%–70%]" |
+| Turkish Cypriots | "46% [41%–50%]" | "53% [48%–57%]" |
+
+### 6E.2 The two packages on one ledger (a sketch; structure only; no figure is entered by this ledger)
+
+**How this is run.** As the pilot ran the Black Hills. The sums are the study's hypothetical options, shown as
+the study's. **Kind:** real. **Unit:** the whole. **Reading date:** 2026-12-12. **Look back:** the
+dispossessions; the date and the acts are not sourced on file beyond the European Court's cases. **Look ahead:**
+either package, not signed.
+
+**The takers.** Only one is sourced: Turkey, as the respondent in the European Court's property cases (Lane D,
+D9). Whether there are others, on which lines, is not on file, and it is contested. This sketch does not fill
+it in.
+
+| # | The cost | Who bears it | Under the "Annan plan" package | Under "New deal 1" | What the line reads in both |
+|---|---|---|---|---|---|
+| C1 | The home or land itself, for an owner kept from it | Displaced owners. The commission's practice implies owners on both sides (Lane D, D9) | Return for those in the villages returned "plus Morphou". For the rest: not stated | More return, by a different route: federal areas, to "maximize the number of returnees" | **Return in kind for some; for the rest, no reading.** What an owner who does not get the property back receives is not in either package as described. Whether each owner chooses is not stated (UN principle 10.1 asks for "a free, informed, individual choice") |
+| C2 | Loss of use since the dispossession | The same owners | Not in the package | Not in the package | **Open.** The commission in the north does pay it (Lane D, D9) |
+| C3 | Having to leave a home one has lived in: a cost caused by the remedy | Current users, "negatively affected" | "50,000 Euros (on average)" | "300,000 Euros (on average) plus guaranteed housing" | **A sum named; the payer not named; whose figure: "a fair UN-expert estimate".** See finding 1 |
+| C4 | Territory given up for good | Turkish Cypriots, in the study's words "a permanent loss" | Morphou returned | Morphou a federal area, not returned to either | **Open; nothing is set against it in either.** The second package makes the loss smaller in kind |
+| C5 | Whatever funding the sums costs | Not known: donors, or the island's own taxpayers, now and later | Not stated | Not stated; six times the sum per user, with housing | **Open, and it decides what C3 means** |
+| C6 | Gas not yet taken | Cypriots who come later, on both sides | Not in the study | Not in the study | **Open. No reserve in either.** The tool's later "Energy Cooperation" options are all things to build |
+
+**Beside the rows (not costs on a line).** Who monitors and guarantees; the executive; the court. In the study
+these move support as much as anything: replacing the guarantors with the UN and EU countries "adds 15% more
+support in the Greek Cypriot community and takes 8% away from the Turkish community" (p. 12).
+
+**Agreement.** Neither package has been put to anyone. The study estimates that a majority of each community
+would prefer the second and of neither the first. Under ruling 36 an estimate for a community is shown and is
+not the agreement of the owners on C1 or the users on C3. The study does not report those groups apart.
+
+### 6E.3 What the sketch shows (the session's reading)
+
+1. **The two packages differ by twenty points of support and not at all in what the taker covers.** Everything
+   that lifts the second package is either a larger sum whose payer is not named or a change of guarantor. On
+   the ledger the taker's column is empty in both. If donors pay, concept 4 reads it: "when someone other than
+   the taker pays for repair, the harm shrinks but the taker's debt does not." If the island's taxpayers pay,
+   the cost has moved among the bearers. The study's own phrase for the better package is "win-win"; the ledger
+   would ask who the third party is that makes it so. **This is the clearest thing the framework says about
+   Cyprus that the study does not.** It depends on the one thing this sketch could not fill: who the takers
+   are.
+2. **Agreement moves with what is given.** Twelve points and eight points for the highest sum. That is the
+   second statement of ruling 69 ("What is given is part of what is agreed to") measured in a survey. It is the
+   only measurement of that statement the session has met.
+3. **The cost of a remedy is a real line here, and someone has put sums on it.** The step 3 report's unstated
+   "remedy" convention, Lane D's question 5, and the sketch ledgers' moratorium years are the same thing. Cyprus
+   is the case where it is central.
+4. **The better package repairs in kind before it pays.** Federal areas "maximize the number of returnees and
+   minimize the number of current users to be relocated". That is the grid's third gap (6A.5): a remedy that is
+   an arrangement of the thing itself before it is a sum.
+5. **Three of six lines read open in both packages:** loss of use; what funding costs and to whom; the gas.
+   A settlement could pass in both communities with all three open.
+6. **What the ledger does not reach** is the part that moves Greek Cypriot support most: who guarantees.
+
+### 6E.4 Does Cyprus add value to the book or the framework? (the session's view, as he asked; his decision)
+
+**As a test of the framework: yes.** It is the first case tried where the framework said something specific
+that the case's own best literature does not say (finding 1), and where one of ruling 69's statements has a
+measurement (finding 2). It also exercised three of the grid's five gaps.
+
+**What it would illustrate that no case in the inventory does.**
+- Roles that are not two-sided: each community holds bearers on some lines, and a remedy for one line puts a
+  cost on the other community's members.
+- The difference between a settlement people would vote for and a cost that has been covered.
+- A look back and a look ahead in one case: the property, and the gas.
+
+**What it would cost.**
+- The takers cannot be named from what is on file, and naming them is the contested heart of the dispute. A
+  case whose first column the book cannot fill is weak as a case and strong as an example of the difficulty.
+- It is a living dispute between peoples, with talks under way. The no-invented-claims rule and the rule on
+  living people both bite.
+- The book's cases are commons that were drawn down. This is land and displacement. It sits beside the Black
+  Hills, not beside coal or oil.
+
+**A suggestion.** Not a chapter case. Either a short passage paired with the Black Hills, where the point is
+that agreement and payment are two facts and here someone has measured the first; or an edge case in the
+appendix only. And not yet: three things need a source first.
+
+1. Who is to fund compensation under the framework now on the table (the study says only "usually supported by
+   donor countries").
+2. What displaced owners and current users themselves prefer. The study cites Psaltis, Cakal, Loizides and
+   Kuşçu Bonnenfant (2020) on internally displaced persons; unread.
+3. The gas: one sourced account of what has been found, who claims it, and whether any fund is proposed.
 
 ## 7. Find-list for the library visit of 2026-12-10 (additions from this session only; by lane)
 
@@ -987,9 +1120,11 @@ given only to help find the thing. Nothing is to be cited from this list.
   ruling 71.
 
 **Lane D (reparations and return)**
-- For 6D: the study behind the Cyprus tool (Psaltis and Loizides; the University of Cyprus Centre for Field
-  Studies; title and place of publication not on file), and the text of the "Guterres Framework" the article
-  names. A session can search before he does.
+- For 6E: the study behind the Cyprus tool is now read (6E.1). Still wanted, and a session can search before he
+  does: Psaltis, Cakal, Loizides and Kuşçu Bonnenfant (2020), on what displaced people want (the study's
+  reference list gives a London School of Economics, Hellenic Observatory address); the text of the UN
+  Secretary-General's six points of 2017 (the "Guterres package"); who is to fund compensation; one sourced
+  account of the gas.
 - For C4: Elizabeth Wrigley-Field's article in the same 2024 issue of *RSF* (vol. 10, no. 2), the source Darity
   and his co-authors credit for the life-span measure. Title and pages not on file; the issue is open access,
   so a session can try before he does.
@@ -1004,8 +1139,8 @@ given only to help find the thing. Nothing is to be cited from this list.
 
 ## 8. Open with him (one at a time; none is a request for a ruling)
 
-0. Whether Cyprus becomes a test case: two packages from the tool, each sketched on a ledger (6D.3, point 5).
-   It needs the tool running and the study itself.
+0. Whether Cyprus goes further: the three sources of 6E.4, then his decision on a short passage, an appendix
+   edge case, or neither.
 0a. Of the three real divergences (choice 1, choice 4, ruling 36), which to think through first (6C.1).
 1. **FLAGGED by him to discuss later (2026-12-09): the success anchors.** The session's suggestions and reasons
    are in 6.8. The anchor stands unchanged until he takes it up.
